@@ -5,6 +5,7 @@ Fails (exit 1) when:
   own forbidden-claims section), or
 - README claims P9 results while FACTS.md records none.
 """
+
 import re
 import sys
 from pathlib import Path
@@ -13,8 +14,10 @@ ROOT = Path(__file__).resolve().parent.parent
 FORBIDDEN = [
     (r"4/4 abstention", "superseded P6/P7 abstention claim (corrected: P7 3/4, P6 0/4)"),
     (r"92\.3%", "recall figure requires its post-hoc-tuning caveat"),
-    (r"reranking (improves|boosts|raises).*Project 9|Project 9.*reranking (improves|boosts)",
-     "reranking is credited to P7, never re-claimed by P9"),
+    (
+        r"reranking (improves|boosts|raises).*Project 9|Project 9.*reranking (improves|boosts)",
+        "reranking is credited to P7, never re-claimed by P9",
+    ),
 ]
 RESULT_CLAIM = re.compile(r"recall@10\s*(of|is|=|:)?\s*0\.\d+", re.I)
 
@@ -31,7 +34,9 @@ def main() -> int:
             if re.search(pattern, text, re.I):
                 problems.append(f"{path.name}: forbidden claim /{pattern}/ — {why}")
         if not has_results and RESULT_CLAIM.search(text):
-            problems.append(f"{path.name}: numeric recall@10 claim before any sealed P9 result exists")
+            problems.append(
+                f"{path.name}: numeric recall@10 claim before any sealed P9 result exists"
+            )
     if problems:
         print("CLAIMS CHECK FAILED")
         for p in problems:
