@@ -19,7 +19,7 @@ FORBIDDEN = [
         "reranking is credited to P7, never re-claimed by P9",
     ),
 ]
-RESULT_CLAIM = re.compile(r"recall@10\s*(of|is|=|:)?\s*0\.\d+", re.I)
+RESULT_CLAIM = re.compile(r"recall@10\s*(of|is|=|:)?\s*0\.\d+", re.IGNORECASE)
 
 
 def main() -> int:
@@ -31,7 +31,7 @@ def main() -> int:
             continue
         text = path.read_text(encoding="utf-8")
         for pattern, why in FORBIDDEN:
-            if re.search(pattern, text, re.I):
+            if re.search(pattern, text, re.IGNORECASE):
                 problems.append(f"{path.name}: forbidden claim /{pattern}/ — {why}")
         if not has_results and RESULT_CLAIM.search(text):
             problems.append(
