@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.pytest-tmp*/
+*.pyc
+.venv/
+data/
+corpus/
+reports/raw/
+*.pdf
+.env

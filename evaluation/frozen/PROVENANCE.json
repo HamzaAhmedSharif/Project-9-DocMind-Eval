@@ -1,0 +1,27 @@
+{
+  "vendored_at": "2026-12-03",
+  "vendored_by": "Sol (E0 scaffold)",
+  "rule": "Read-only. Any hash mismatch halts the run. Changes are Class C (Hamza only).",
+  "files": [
+    {
+      "file": "holdout_questions.jsonl",
+      "sha256": "43B7637E2841B81EEF50E8745B7275F2ABEADAEC5AF975C3423E631A5BE6A8B3",
+      "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-8-DocMind-FineTune\\evaluation\\holdout\\holdout_questions.jsonl"
+    },
+    {
+      "file": "heldout_manifest.json",
+      "sha256": "909253FE35904AA6AAEF2057F08D3B4B045C6FE1C7A9D4B19D0492D230E0B9B0",
+      "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-7-DocMind-Service\\evaluation\\heldout\\manifest.json"
+    },
+    {
+      "file": "p7_questions.py",
+      "sha256": "9D3E33F659BED00A373555C2C08135A4305C620A75C3D451680D74FCDDF0564E",
+      "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-7-DocMind-Service\\evaluation\\questions.py"
+    },
+    {
+      "file": "p7_scoring.py",
+      "sha256": "5B9CEA9904AAA420900447E99E40FDFD5319A5E8866F3CB8DF6BCA58E6EEA99D",
+      "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-7-DocMind-Service\\evaluation\\scoring.py"
+    }
+  ]
+}
