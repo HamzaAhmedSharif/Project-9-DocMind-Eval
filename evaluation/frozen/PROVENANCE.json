@@ -10,7 +10,7 @@
     },
     {
       "file": "heldout_manifest.json",
-      "sha256": "909253FE35904AA6AAEF2057F08D3B4B045C6FE1C7A9D4B19D0492D230E0B9B0",
+      "sha256": "300D78A5CBDC9A2EC5BEC54E8E706C9F66489A8AAC91062B9649D3E8B0B0D57C",
       "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-7-DocMind-Service\\evaluation\\heldout\\manifest.json"
     },
     {
@@ -23,5 +23,6 @@
       "sha256": "5B9CEA9904AAA420900447E99E40FDFD5319A5E8866F3CB8DF6BCA58E6EEA99D",
       "source": "A:\\HDD\\Work\\VS Code - Python\\GitHub\\Project-7-DocMind-Service\\evaluation\\scoring.py"
     }
-  ]
+  ],
+  "hash_basis": "git blob bytes (LF-normalized per .gitattributes); regenerate only via this procedure"
 }
