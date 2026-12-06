@@ -1,2 +1,2 @@
-evaluation/frozen/* text eol=lf
-*.jsonl text eol=lf
+evaluation/frozen/* -text
+*.jsonl -text
