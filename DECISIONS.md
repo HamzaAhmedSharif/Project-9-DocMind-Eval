@@ -19,3 +19,26 @@ pre-registration DRAFT land before any measurement code.
 Pre-registration binds only when Hamza confirms the lock; until
 then docs/PREREGISTRATION.md carries DRAFT status and no run may
 cite it as locked.
+
+## D6 — Master plan confirmed with Sol amendments (2026-12-16)
+
+Claude's P9 Master Plan v1.0 (proposal, relayed by Hamza 2026-12-16)
+was verdicted claim-by-claim by Sol and **confirmed by Hamza**
+("Confirm plan, Sol applies the amendments"). The plan binds with
+these factual amendments, recorded here instead of a Claude v1.1:
+
+1. E0 scaffold was already pushed with CI green on 2026-12-06
+   (head 3b05feb, CI run 47623533651); the plan's Dec 12 target and
+   repo-creation hands-on step are history.
+2. D1 erratum was already issued 2026-12-03 (pushes verified
+   2026-12-07); the plan's approval recommendation is moot.
+3. Peking Master's is paused (2026-12-07); no Dec 25 pressure.
+   Schedule re-baselined: pre-registration lock + E1 fetch/health
+   in Sol-only time this week; Hamza's E1 audit after the thesis
+   first draft (due 2026-12-20); E2 gate run late December;
+   E3-E7 January per plan.
+4. Panel A P9 rungs are plotted from measured control presence,
+   never assumed flat at 26/26.
+5. Generator arms approved (docmind-ft q8_0 + matched base q8_0;
+   registry pull of the base tag approved, ~3.4 GB, at E5 prep).
+   RAGAS local-judge sample approved. Groq arm: default no.

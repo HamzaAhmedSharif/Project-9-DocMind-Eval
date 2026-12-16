@@ -1,0 +1,10 @@
+Project 9 code is MIT-licensed (see LICENSE).
+
+The 24 held-out papers are fetched from arXiv by the frozen
+manifest (evaluation/frozen/heldout_manifest.json) and are never
+committed or redistributed by this repository; each paper carries
+its own license (CC BY 4.0 or arXiv non-exclusive, per manifest).
+
+The docmind-ft generator artifact derives from Llama 3.2 3B
+Instruct and carries the Llama 3.2 Community License; it is not
+distributed by this repository.
