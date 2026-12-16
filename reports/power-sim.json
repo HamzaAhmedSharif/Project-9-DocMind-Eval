@@ -1,0 +1,7 @@
+{
+  "discordance_0.05": NaN,
+  "discordance_0.1": 0.09,
+  "discordance_0.15": 0.11,
+  "n_facts": 85,
+  "note": "MDE at 80% power, paired paper-cluster bootstrap"
+}

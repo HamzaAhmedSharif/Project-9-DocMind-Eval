@@ -1,0 +1,15 @@
+{
+  "locked": "2026-12-16",
+  "seed": 20261211,
+  "prereg_md_sha256": "DAFC5A5D24183CD177298BF8C80AA52EB1F623414238FC3B95EB62F57B112184",
+  "hold_sha256": "43B7637E2841B81EEF50E8745B7275F2ABEADAEC5AF975C3423E631A5BE6A8B3",
+  "manifest_sha256": "909253FE35904AA6AAEF2057F08D3B4B045C6FE1C7A9D4B19D0492D230E0B9B0",
+  "delta_recall": 0.03,
+  "hy2_floor": 0.1,
+  "hy4_floor": 0.05,
+  "hy5_floor": 0.15,
+  "bootstrap_resamples": 10000,
+  "n_facts": 85,
+  "n_answerable": 84,
+  "n_papers": 24
+}
