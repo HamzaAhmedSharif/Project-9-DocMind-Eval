@@ -37,7 +37,8 @@ def mde(n_facts: int, discordance: float, rng) -> float:
 
 
 def main() -> None:
-    prereg = json.loads(open("evaluation/prereg.json").read())
+    with open("evaluation/prereg.json", encoding="utf-8") as f:
+        prereg = json.load(f)
     rng = np.random.default_rng(SEED)
     out = {f"discordance_{d}": mde(prereg["n_facts"], d, rng) for d in (0.05, 0.10, 0.15)}
     out["n_facts"] = prereg["n_facts"]
