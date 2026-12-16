@@ -1,0 +1,12 @@
+{
+  "n_papers": 24,
+  "hold_chunks_r0": 1459,
+  "control_chunks_r0": 49,
+  "embedding_shape": [
+    1459,
+    384
+  ],
+  "deterministic": true,
+  "control_annotated": "26/26",
+  "chunks_sha256": "18705c1528c78ee479cbf9160d4e5ac70ebc2779b417db1fb8fa583c47f9bff0"
+}
