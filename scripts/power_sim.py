@@ -5,6 +5,7 @@ assumed discordance rates; reports the smallest true delta whose
 95% cluster-bootstrap CI excludes 0 in >= 80% of simulations.
 Committed at E0 before any HOLD result exists (plan E0.4).
 """
+
 import json
 
 import numpy as np
@@ -38,8 +39,7 @@ def mde(n_facts: int, discordance: float, rng) -> float:
 def main() -> None:
     prereg = json.loads(open("evaluation/prereg.json").read())
     rng = np.random.default_rng(SEED)
-    out = {f"discordance_{d}": mde(prereg["n_facts"], d, rng)
-           for d in (0.05, 0.10, 0.15)}
+    out = {f"discordance_{d}": mde(prereg["n_facts"], d, rng) for d in (0.05, 0.10, 0.15)}
     out["n_facts"] = prereg["n_facts"]
     out["note"] = "MDE at 80% power, paired paper-cluster bootstrap"
     print(json.dumps(out, indent=2))

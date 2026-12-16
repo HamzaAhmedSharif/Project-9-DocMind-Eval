@@ -1,11 +1,11 @@
 """Fail if a ledger run lacks hashes or a rung has an
 unlabelled second version (plan E0.5 / risk R10)."""
+
 import json
 import sys
 from pathlib import Path
 
-REQUIRED = {"run_id", "rung", "arm", "set", "code_hash",
-            "config_hash", "output_hash", "utc"}
+REQUIRED = {"run_id", "rung", "arm", "set", "code_hash", "config_hash", "output_hash", "utc"}
 
 
 def main() -> int:
@@ -20,8 +20,7 @@ def main() -> int:
         if missing:
             problems.append(f"line {i}: missing {sorted(missing)}")
         key = (row.get("rung"), row.get("arm"), row.get("set"))
-        if key in seen and seen[key] != row.get("output_hash") \
-                and not row.get("version"):
+        if key in seen and seen[key] != row.get("output_hash") and not row.get("version"):
             problems.append(f"line {i}: unlabelled second version of {key}")
         seen.setdefault(key, row.get("output_hash"))
     for p in problems:
