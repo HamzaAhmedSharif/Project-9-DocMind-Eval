@@ -1,0 +1,42 @@
+{
+ "R0_presence": {
+  "point": 0.8353,
+  "ci95": [
+   0.7582,
+   0.908
+  ],
+  "hits": 71,
+  "n": 85
+ },
+ "R0_bearing": {
+  "point": 0.6235,
+  "ci95": [
+   0.5111,
+   0.7381
+  ],
+  "hits": 53,
+  "n": 85
+ },
+ "R0_gap_ret": 0.2118,
+ "R1_presence": {
+  "point": 0.8941,
+  "ci95": [
+   0.8315,
+   0.9524
+  ],
+  "hits": 76,
+  "n": 85
+ },
+ "R1_bearing": {
+  "point": 0.7294,
+  "ci95": [
+   0.6136,
+   0.8415
+  ],
+  "hits": 62,
+  "n": 85
+ },
+ "R1_gap_ret": 0.1647,
+ "bearing_discordance_R0_R1": 0.1529,
+ "batching_agreement": 0.975
+}
