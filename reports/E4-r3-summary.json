@@ -1,0 +1,69 @@
+{
+ "chunking": {
+  "chunks": 1511,
+  "oversize_sentences": 7,
+  "words_mean": 161.9,
+  "words_p95": 198
+ },
+ "sensitivity_100w": {
+  "presence_hits": 83,
+  "bearing_hits": 80,
+  "label": "exploratory, never selecting"
+ },
+ "sensitivity_200w": {
+  "presence_hits": 81,
+  "bearing_hits": 80,
+  "label": "exploratory, never selecting"
+ },
+ "R3_presence": {
+  "hits": 82,
+  "n": 85,
+  "point": 0.9647,
+  "ci95": [
+   0.9268,
+   1.0
+  ]
+ },
+ "R3_bearing": {
+  "hits": 77,
+  "n": 85,
+  "point": 0.9059,
+  "ci95": [
+   0.8313,
+   0.9663
+  ]
+ },
+ "R3_minus_R2_bearing": {
+  "point": 0.0706,
+  "ci95": [
+   0.0,
+   0.1477
+  ]
+ },
+ "R3_minus_R2_presence": {
+  "point": 0.0,
+  "ci95": [
+   -0.0349,
+   0.0345
+  ]
+ },
+ "HY3": "INCONCLUSIVE",
+ "ctx_tokens": {
+  "R2_mean": 2409.2,
+  "R2_p95": 2726,
+  "R3_mean": 2641.5,
+  "R3_p95": 3093
+ },
+ "control_R3": {
+  "presence_hits": 25,
+  "bearing_hits": 21,
+  "n": 26
+ },
+ "E6_trigger": {
+  "non_bearing_facts": 8,
+  "low_overlap_facts": 7,
+  "share": 0.875,
+  "questions": 7,
+  "triggered": false
+ }
+}
