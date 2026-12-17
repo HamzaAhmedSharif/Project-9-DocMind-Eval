@@ -136,10 +136,6 @@ def split_sentences(text):
     ]
 
 
-def load_jsonl(p):
-    return [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
-
-
 def pages_of(pdf):
     return [(pg.extract_text() or "") for pg in PdfReader(str(pdf)).pages]
 
