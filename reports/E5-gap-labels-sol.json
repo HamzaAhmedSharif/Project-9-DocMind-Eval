@@ -1,0 +1,177 @@
+[
+ {
+  "case": 1,
+  "rung": "R3",
+  "qid": "h35",
+  "fact": 0,
+  "sol_label": "bearing-not-answered"
+ },
+ {
+  "case": 2,
+  "rung": "R1",
+  "qid": "h11",
+  "fact": 0,
+  "sol_label": "bearing-not-answered"
+ },
+ {
+  "case": 3,
+  "rung": "R3",
+  "qid": "h21",
+  "fact": 0,
+  "sol_label": "bearing-not-answered"
+ },
+ {
+  "case": 4,
+  "rung": "R3",
+  "qid": "h59",
+  "fact": 0,
+  "sol_label": "present-not-bearing"
+ },
+ {
+  "case": 5,
+  "rung": "R1",
+  "qid": "h78",
+  "fact": 0,
+  "sol_label": "absent"
+ },
+ {
+  "case": 6,
+  "rung": "R1",
+  "qid": "h43",
+  "fact": 0,
+  "sol_label": "absent"
+ },
+ {
+  "case": 7,
+  "rung": "R1",
+  "qid": "h01",
+  "fact": 0,
+  "sol_label": "present-not-bearing"
+ },
+ {
+  "case": 8,
+  "rung": "R1",
+  "qid": "h75",
+  "fact": 0,
+  "sol_label": "bearing-not-answered"
+ },
+ {
+  "case": 9,
+  "rung": "R1",
+  "qid": "h73",
+  "fact": 0,
+  "sol_label": "other"
+ },
+ {
+  "case": 10,
+  "rung": "R1",
+  "qid": "h51",
+  "fact": 0,
+  "sol_label": "present-not-bearing"
+ },
+ {
+  "case": 11,
+  "rung": "R1",
+  "qid": "h86",
+  "fact": 0,
+  "sol_label": "present-not-bearing"
+ },
+ {
+  "case": 12,
+  "rung": "R1",
+  "qid": "h62",
+  "fact": 0,
+  "sol_label": "other"
+ },
+ {
+  "case": 13,
+  "rung": "R1",
+  "qid": "h17",
+  "fact": 0,
+  "sol_label": "bearing-answered"
+ },
+ {
+  "case": 14,
+  "rung": "R3",
+  "qid": "h88",
+  "fact": 0,
+  "sol_label": "other"
+ },
+ {
+  "case": 15,
+  "rung": "R3",
+  "qid": "h25",
+  "fact": 0,
+  "sol_label": "bearing-answered"
+ },
+ {
+  "case": 16,
+  "rung": "R3",
+  "qid": "h69",
+  "fact": 0,
+  "sol_label": "absent"
+ },
+ {
+  "case": 17,
+  "rung": "R1",
+  "qid": "h59",
+  "fact": 0,
+  "sol_label": "present-not-bearing"
+ },
+ {
+  "case": 18,
+  "rung": "R3",
+  "qid": "h91",
+  "fact": 0,
+  "sol_label": "bearing-answered"
+ },
+ {
+  "case": 19,
+  "rung": "R1",
+  "qid": "h55",
+  "fact": 0,
+  "sol_label": "bearing-not-answered"
+ },
+ {
+  "case": 20,
+  "rung": "R3",
+  "qid": "h57",
+  "fact": 0,
+  "sol_label": "other"
+ },
+ {
+  "case": 21,
+  "rung": "R1",
+  "qid": "h50",
+  "fact": 0,
+  "sol_label": "bearing-answered"
+ },
+ {
+  "case": 22,
+  "rung": "R1",
+  "qid": "h37",
+  "fact": 0,
+  "sol_label": "other"
+ },
+ {
+  "case": 23,
+  "rung": "R1",
+  "qid": "h60",
+  "fact": 0,
+  "sol_label": "absent"
+ },
+ {
+  "case": 24,
+  "rung": "R1",
+  "qid": "h69",
+  "fact": 0,
+  "sol_label": "absent"
+ },
+ {
+  "case": 25,
+  "rung": "R1",
+  "qid": "h10",
+  "fact": 0,
+  "sol_label": "bearing-answered"
+ }
+]

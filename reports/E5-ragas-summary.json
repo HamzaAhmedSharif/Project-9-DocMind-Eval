@@ -1,0 +1,34 @@
+{
+ "n_samples": 48,
+ "metrics": {
+  "faithfulness": {
+   "mean_run1": 0.9062,
+   "mean_run2": 0.8983,
+   "kappa_binarized": 0.2821,
+   "nan_run1": 4,
+   "nan_run2": 5,
+   "mean_R1": 0.8693,
+   "mean_R3": 0.9432
+  },
+  "llm_context_precision_with_reference": {
+   "mean_run1": 0.7862,
+   "mean_run2": 0.8158,
+   "kappa_binarized": 0.6954,
+   "nan_run1": 3,
+   "nan_run2": 4,
+   "mean_R1": 0.7586,
+   "mean_R3": 0.8125
+  },
+  "context_recall": {
+   "mean_run1": 0.9792,
+   "mean_run2": 0.9583,
+   "kappa_binarized": 0.6571,
+   "nan_run1": 0,
+   "nan_run2": 0,
+   "mean_R1": 1.0,
+   "mean_R3": 0.9583
+  }
+ },
+ "min_kappa": 0.2821,
+ "reliable": false
+}
