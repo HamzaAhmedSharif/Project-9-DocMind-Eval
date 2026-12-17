@@ -1,0 +1,217 @@
+{
+ "rungs": {
+  "ft_R0": {
+   "presence": {
+    "hits": 71,
+    "n": 85,
+    "point": 0.8353
+   },
+   "bearing": {
+    "hits": 53,
+    "n": 85,
+    "point": 0.6235
+   },
+   "answered": {
+    "hits": 58,
+    "n": 85,
+    "point": 0.6824
+   },
+   "gap_ret": 0.2118,
+   "gap_gen": -0.0589,
+   "gap_gen_ci95": [
+    -0.1667,
+    0.0482
+   ],
+   "bleed": 1
+  },
+  "ft_R1": {
+   "presence": {
+    "hits": 76,
+    "n": 85,
+    "point": 0.8941
+   },
+   "bearing": {
+    "hits": 62,
+    "n": 85,
+    "point": 0.7294
+   },
+   "answered": {
+    "hits": 58,
+    "n": 85,
+    "point": 0.6824
+   },
+   "gap_ret": 0.1647,
+   "gap_gen": 0.047,
+   "gap_gen_ci95": [
+    -0.0581,
+    0.1477
+   ],
+   "bleed": 1
+  },
+  "ft_R2": {
+   "presence": {
+    "hits": 82,
+    "n": 85,
+    "point": 0.9647
+   },
+   "bearing": {
+    "hits": 71,
+    "n": 85,
+    "point": 0.8353
+   },
+   "answered": {
+    "hits": 63,
+    "n": 85,
+    "point": 0.7412
+   },
+   "gap_ret": 0.1294,
+   "gap_gen": 0.0941,
+   "gap_gen_ci95": [
+    0.0,
+    0.1928
+   ],
+   "bleed": 0
+  },
+  "ft_R3": {
+   "presence": {
+    "hits": 82,
+    "n": 85,
+    "point": 0.9647
+   },
+   "bearing": {
+    "hits": 77,
+    "n": 85,
+    "point": 0.9059
+   },
+   "answered": {
+    "hits": 63,
+    "n": 85,
+    "point": 0.7412
+   },
+   "gap_ret": 0.0588,
+   "gap_gen": 0.1647,
+   "gap_gen_ci95": [
+    0.0805,
+    0.2558
+   ],
+   "bleed": 1
+  },
+  "base_R1": {
+   "presence": {
+    "hits": 76,
+    "n": 85,
+    "point": 0.8941
+   },
+   "bearing": {
+    "hits": 62,
+    "n": 85,
+    "point": 0.7294
+   },
+   "answered": {
+    "hits": 66,
+    "n": 85,
+    "point": 0.7765
+   },
+   "gap_ret": 0.1647,
+   "gap_gen": -0.0471,
+   "gap_gen_ci95": [
+    -0.1395,
+    0.0366
+   ],
+   "bleed": 0
+  },
+  "base_R3": {
+   "presence": {
+    "hits": 82,
+    "n": 85,
+    "point": 0.9647
+   },
+   "bearing": {
+    "hits": 77,
+    "n": 85,
+    "point": 0.9059
+   },
+   "answered": {
+    "hits": 69,
+    "n": 85,
+    "point": 0.8118
+   },
+   "gap_ret": 0.0588,
+   "gap_gen": 0.0941,
+   "gap_gen_ci95": [
+    0.0,
+    0.1954
+   ],
+   "bleed": 1
+  }
+ },
+ "HY4": {
+  "gap_ret_R1": 0.1647,
+  "ci95": [
+   0.0723,
+   0.2651
+  ],
+  "verdict": "CONFIRMED"
+ },
+ "HY5": {
+  "pooled_R0_R3": true,
+  "n_bearing": 263,
+  "n_pnb": 48,
+  "answered_rate_bearing": 0.7947,
+  "answered_rate_pnb": 0.625,
+  "diff": 0.1697,
+  "ci95": [
+   -0.0577,
+   0.4272
+  ],
+  "verdict": "INCONCLUSIVE"
+ },
+ "HY2": {
+  "control_coverage": "5/26",
+  "control_rate": 0.1923,
+  "hold_coverage": "1/85",
+  "hold_rate": 0.0118,
+  "diff": 0.1805,
+  "ci95": [
+   0.0298,
+   0.3347
+  ],
+  "verdict": "CONFIRMED"
+ },
+ "abstention": {
+  "ft_R0": {
+   "hold_absent": "1/12",
+   "control_absent": "0/4"
+  },
+  "ft_R1": {
+   "hold_absent": "1/12",
+   "control_absent": "0/4"
+  },
+  "ft_R2": {
+   "hold_absent": "1/12",
+   "control_absent": "0/4"
+  },
+  "ft_R3": {
+   "hold_absent": "1/12",
+   "control_absent": "0/4"
+  },
+  "base_R1": {
+   "hold_absent": "9/12",
+   "control_absent": "4/4"
+  },
+  "base_R3": {
+   "hold_absent": "11/12",
+   "control_absent": "4/4"
+  }
+ },
+ "control_answered": {
+  "ft_R0": "19/26",
+  "ft_R1": "24/26",
+  "ft_R2": "23/26",
+  "ft_R3": "18/26",
+  "base_R1": "25/26",
+  "base_R3": "23/26"
+ },
+ "prompt_eval_count_max": 5005,
+ "determinism": "20/20"
+}
