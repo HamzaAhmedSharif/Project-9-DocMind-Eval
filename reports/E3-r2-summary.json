@@ -1,0 +1,43 @@
+{
+ "R2_presence": {
+  "hits": 82,
+  "n": 85,
+  "point": 0.9647,
+  "ci95": [
+   0.9259,
+   1.0
+  ]
+ },
+ "R2_bearing": {
+  "hits": 71,
+  "n": 85,
+  "point": 0.8353,
+  "ci95": [
+   0.7558,
+   0.9101
+  ]
+ },
+ "R2_minus_R1_bearing": {
+  "point": 0.1059,
+  "ci95": [
+   0.0506,
+   0.1573
+  ]
+ },
+ "HY1": "CONFIRMED",
+ "sensitivity_k20": {
+  "presence_hits": 82,
+  "bearing_hits": 71,
+  "label": "exploratory, never selecting"
+ },
+ "sensitivity_k100": {
+  "presence_hits": 82,
+  "bearing_hits": 71,
+  "label": "exploratory, never selecting"
+ },
+ "control_R2": {
+  "presence_hits": 26,
+  "bearing_hits": 23,
+  "n": 26
+ }
+}
