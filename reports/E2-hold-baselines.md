@@ -37,3 +37,9 @@ simulation's 15% row: minimum detectable effect about 0.11 recall
 for paired rung comparisons. R2/R3 gains below that will land
 "inconclusive" by the three-valued rule — expected, and stated
 up front in the plan.
+
+## Generation pace probe (E2.6, 2026-12-18)
+10 R1-context prompts through docmind-ft (Ollama): mean 1.99 s/gen
+(range 1.65-2.29 with warm model; first-ever load 10.15 s in an
+aborted first attempt). E5 estimate: 768 generations x 1.99 s =
+about 0.42 h â€” far under the 6 h budget, no cuts from plan 2.7.
