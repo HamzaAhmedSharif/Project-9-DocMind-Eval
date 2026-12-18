@@ -65,11 +65,17 @@ evaluation)** → Project 10 capstone.
 
 ## Reproduce
 
-```powershell
-python -m pytest --basetemp=B:\p9\pytest-tmp-fresh
-python scripts\check_claims.py
-python scripts\make_figure.py
+```bash
+pip install pytest ruff
+python -m pytest
+python scripts/check_claims.py
+python scripts/make_figure.py
 ```
+
+The test suite, claims check, and figure regeneration run anywhere
+with Python 3.10+. Full measurement reproduction additionally needs
+the local corpus (not redistributed; see License) and Ollama models,
+as documented in `reports/` and `DECISIONS.md`.
 
 ## Limitations
 
