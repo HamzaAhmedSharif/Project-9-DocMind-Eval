@@ -22,10 +22,36 @@ scripts/check_claims.py enforces the allowed/forbidden lists.
 | P7.2 frozen ceiling C | 23/26 | P7 docs/FACTS.md |
 | P7 S2 absent (corrected rule) | 3/4 (erratum pending Hamza approval) | P6-P7 erratum drafts, 2026-12-01 |
 
-## P9 results
+## P9 results (sealed 2026-12-18; 85 facts, 84 answerable questions)
 
-None yet. Rows land here only from sealed run outputs, with run
-IDs, after the pre-registration locks.
+| Rung | Presence | Bearing | Gap_ret | FT answered |
+|---|---|---|---|---|
+| R0 dense | 71/85 | 53/85 | 0.212 | 58/85 |
+| R1 +rerank (P7 baseline) | 76/85 | 62/85 | 0.165 | 58/85 |
+| R2 +hybrid BM25/RRF | 82/85 | 71/85 | 0.129 | 63/85 |
+| R3 +sentence-aligned chunks | 82/85 | 77/85 | 0.059 | 63/85 |
+
+Sources: reports/E2-hold-baselines.md, E3-r2-hybrid.md,
+E4-r3-chunking.md, E5-answerability.md; traces and generations in
+evaluation/results/; ledger reports/ledger.jsonl.
+
+Hypotheses (pre-registered, evaluation/PREREG.md):
+HY1 hybrid bearing +0.106 [0.051, 0.157] CONFIRMED.
+HY2 closed-book control 5/26 vs HOLD 1/85, diff 0.181
+[0.030, 0.335] CONFIRMED.
+HY3 chunking bearing +0.071 [0.000, 0.148] INCONCLUSIVE.
+HY4 Gap_ret at R1 0.165 [0.072, 0.265] CONFIRMED.
+HY5 pooled diff 0.170 [-0.058, 0.427] INCONCLUSIVE.
+HY6 not run: E6 trigger did not fire (7 questions < 8).
+
+Generators on identical contexts: base llama3.2:3b answered
+66/85 (R1), 69/85 (R3); fine-tuned 58/85, 63/85. FT abstention
+on absent HOLD questions 1/12; base 9/12 (R1), 11/12 (R3).
+Exploratory post-hoc qwen3:8b arm: 66/85 (R1), 72/85 (R3) —
+labelled exploratory, never a verdict
+(reports/E5-qwen-exploratory.md).
+RAGAS capped sample dropped as unreliable by pre-registered rule
+(min binarized kappa 0.282 < 0.80; reports/E5-ragas-addendum.md).
 
 ## Forbidden claims (claims check enforces)
 
