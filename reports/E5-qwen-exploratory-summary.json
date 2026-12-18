@@ -1,0 +1,16 @@
+{
+ "R1": {
+  "facts": 85,
+  "presence": 76,
+  "bearing": 62,
+  "answered": 66,
+  "bleed": 1
+ },
+ "R3": {
+  "facts": 85,
+  "presence": 82,
+  "bearing": 77,
+  "answered": 72,
+  "bleed": 1
+ }
+}
