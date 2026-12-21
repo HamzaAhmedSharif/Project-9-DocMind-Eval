@@ -1,16 +1,29 @@
 # Present but Not Answerable — Retrieval Quality vs Answerability, Measured
 
-**Project 9 (DocMind-Eval).** When a RAG system answers wrong, was
-the fact missing from the retrieved context — or present and still
-not answered? This repo separates those two failure layers on 24
-papers published after the generator's knowledge cutoff, so model
-memory cannot inflate answer scores. The same ladder runs on the
-famous Transformer paper as a contaminated control, making the
-contamination effect itself measurable.
+**Project 9 (the evaluation chapter of the DocMind series).**
+Hybrid retrieval and sentence-aligned chunking raise bearing
+recall — the share of evidence sentences delivered whole inside one
+retrieved chunk — on post-cutoff papers (53/85 → 77/85 across the
+ladder) and, at scale on QASPER, by +0.041 and +0.044 with tight
+confidence intervals; the fine-tuned 3B generator, not retrieval,
+is then the binding constraint.
 
 ![Ladder figure](docs/figure-ladder.svg)
 
-## Headline results (85 key facts, sealed traces)
+## Three numbers
+
+| Question | Answer | Outcome |
+|---|---|---|
+| Does hybrid BM25/RRF help bearing? | +0.106 on HOLD; +0.041 [0.030, 0.053] on QASPER | **Confirmed** (HY1, HY1b) |
+| Does sentence-aligned chunking help bearing? | +0.071 on HOLD; +0.044 [0.032, 0.056] on QASPER | **Inconclusive** on HOLD (HY3), **confirmed** on QASPER (HY3b) — both stated |
+| Is evidence present but not bearing at baseline? | Gap_ret 0.165 [0.072, 0.265] on HOLD; 0.000 on QASPER | **Confirmed** on HOLD (HY4), **refuted at floor** on QASPER (HY4b, definitional — see below) |
+
+## Headline results — HOLD (85 key facts, sealed traces)
+
+24 papers published after the generator's knowledge cutoff, so
+model memory cannot inflate answer scores; the Transformer paper
+runs as a contaminated control, making the contamination effect
+itself measurable (HY2 confirmed).
 
 | Rung | Presence | Bearing | Gap_ret | Answered (FT 3B) |
 |---|---|---|---|---|
@@ -26,67 +39,100 @@ credited there, never re-claimed here.
   context. **Bearing** = the whole evidence sentence sits inside
   one retrieved chunk, so a generator can actually use it.
   **Gap_ret = presence − bearing**: facts retrieval "found" but
-  chunking made unusable. Hybrid retrieval cut it; aligned
-  chunking cut it further (0.212 → 0.059).
+  chunking made unusable (0.212 → 0.059 across the ladder).
 - Pre-registered hypotheses: HY1 (hybrid), HY2 (contamination),
-  HY4 (gap exists at baseline) **confirmed**; HY3 (chunking),
-  HY5 (bearing → answered) **inconclusive** at this sample size;
-  HY6 not run — its trigger did not fire. Inconclusive is reported
-  at the same prominence as confirmed.
+  HY4 (gap at baseline) **confirmed**; HY3 (chunking), HY5
+  (bearing → answered) **inconclusive** at this sample size; HY6
+  not run — its trigger did not fire. Inconclusive and refuted
+  results are reported at the same prominence as confirmed ones.
 - On identical contexts, the base 3B answered more than the
   fine-tuned 3B (69 vs 63 at R3), and an exploratory qwen3:8b arm
-  reached 72/85 — near the 77/85 bearing ceiling. At R3 the
-  generator, not retrieval, is the binding constraint.
+  (labelled exploratory, never a verdict) reached 72/85 — near
+  the 77/85 bearing count. At R3 the generator, not retrieval, is
+  the binding constraint.
 - A capped RAGAS sample was **dropped as unreliable** by the
-  pre-registered rule (judge self-agreement kappa 0.282 < 0.80).
+  pre-registered rule (judge self-agreement kappa 0.282 < 0.80);
+  its means are descriptive only.
+
+## Replication at scale — QASPER (S1–S3)
+
+Addendum A1 was committed before any QASPER result existed.
+QASPER test split: 414 papers, 1,353 questions, 3,937 highlighted
+evidence facts, same ladder and parameters, retrieval-only.
+
+![QASPER figure](docs/figure-qasper.svg)
+
+Bearing recall@10: R0 0.106 → R1 0.131 → R2 0.172 → R3 0.216
+(levels are low because retrieval searches all 414 papers at once
+and QASPER evidence spans are long; the rung differences are the
+result). HY1b and HY3b **confirmed** (table above). HY4b
+**refuted at floor**: on QASPER, presence requires the whole
+evidence sentence contiguous in the concatenated top-10, which
+essentially never happens unless one chunk already contains it, so
+presence collapses to bearing and Gap_ret is exactly 0. We applied
+the pre-registered definition literally and did not redefine it
+after seeing results; HOLD's HY4 confirmation stands on its
+accept-pattern presence definition, and the sets disagree on the
+gap as defined. Secondary metrics: 150-word windows cut 16.3% of
+QASPER evidence sentences, sentence-aligned chunking 7.2%
+(HOLD: 8.2% → 0%); recall@25 pool and bearing MRR@10 rise at
+every rung. Full report: `reports/S1-qasper-replication.md`.
+
+A worked example from a CC BY paper — one evidence sentence cut by
+a 150-word window, whole under aligned chunking — is in
+`docs/worked-example.md`.
 
 Every number traces to `docs/FACTS.md`; run reports are in
-`reports/`, sealed traces and generations in `evaluation/results/`,
-pre-registration in `evaluation/PREREG.md` (locked before the first
-measurement run).
+`reports/`, sealed traces in `evaluation/results/`,
+pre-registration in `evaluation/PREREG.md` (locked before the
+first measurement run) and `evaluation/ADDENDUM-A1-QASPER.md`.
 
 ## Method in one paragraph
 
 Fixed top_k = 10, one variable per rung. Dense all-MiniLM-L6-v2
 (frozen) → cross-encoder rerank (Project 7.3 baseline) → + BM25/
 dense RRF fusion → sentence-aligned chunking. Metrics are
-deterministic (accept-pattern presence, evidence-sentence bearing,
-frozen scorer answered) with paper-cluster bootstrap CIs
-(10,000 resamples, seed 20261211). No parameter tuning on the
-held-out set; sensitivities are labelled exploratory and never
-select. Zero API cost: everything runs locally.
+deterministic (presence, evidence-sentence bearing, frozen-scorer
+answered) with paper-cluster bootstrap CIs (10,000 resamples,
+seed 20261211). No parameter tuning on the held-out set;
+sensitivities are labelled exploratory and never select. Zero API
+cost: everything runs locally.
 
 ## Family
 
 Project 6 DocMind Agent (multi-agent RAG) → Project 7 DocMind
 Service (production RAG, reranker shipped) → Project 8 DocMind
-FineTune (QLoRA generator) → **Project 9 (this repo: the held-out
-evaluation)** → Project 10 capstone.
+FineTune (QLoRA generator) → **Project 9 (this repo: the
+evaluation chapter)** → Project 10 capstone.
 
 ## Reproduce
 
 ```bash
 pip install pytest ruff
-python -m pytest
-python scripts/check_claims.py
-python scripts/make_figure.py
+python -m pytest && python scripts/check_claims.py && python scripts/make_figure.py
 ```
 
-The test suite, claims check, and figure regeneration run anywhere
-with Python 3.10+. Full measurement reproduction additionally needs
-the local corpus (not redistributed; see License) and Ollama models,
+Tests, claims check, and figure regeneration run anywhere with
+Python 3.10+. Full measurement reproduction additionally needs the
+local corpus (not redistributed; see License) and Ollama models,
 as documented in `reports/` and `DECISIONS.md`.
 
 ## Limitations
 
-85 facts resolve effects down to ~0.11 (power simulation in
-`reports/power-sim.json`); smaller effects read as inconclusive,
-not absent. One corpus, one embedder, one reranker, 3B-class
-generators. Human blind gap classification (25 cases) is prepared
-in `reports/E5-gap-sheet.md` and pending.
+1. HOLD's 85 facts resolve effects down to ~0.11; smaller effects
+   read as inconclusive, not absent — QASPER replication covers
+   retrieval effects, not generation.
+2. One corpus per set, one embedder, one reranker, 3B-class
+   generators; QASPER is a public benchmark and the embedding/
+   reranker models may have been exposed to its source corpus.
+3. Human blind gap classification (25 cases) is prepared in
+   `reports/E5-gap-sheet.md` and pending; RAGAS was dropped as
+   unreliable, so no judge-based quality claim is made.
 
 ## License
 
 MIT for code (see LICENSE/NOTICE). Corpus papers remain under
 their own licenses (14× CC BY 4.0, 10× arXiv non-exclusive);
-PDFs and chunk text are not redistributed in this repo.
+PDFs and chunk text are not redistributed in this repo, except
+the single CC BY worked example with attribution. QASPER data is
+not redistributed; traces carry IDs, scores, and flags only.
