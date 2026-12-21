@@ -117,6 +117,18 @@ Python 3.10+. Full measurement reproduction additionally needs the
 local corpus (not redistributed; see License) and Ollama models,
 as documented in `reports/` and `DECISIONS.md`.
 
+## Quality ladder - stronger components (A2)
+
+Addendum A2 was committed before any A2 result existed. On top of
+R3, one variable per rung: R4 bge-small embedder, R5
+bge-reranker-base, R6 HyDE query rewriting (local qwen3:8b).
+QASPER bearing@10: R3 0.216 -> R4 0.222 -> R5 0.210 -> R6 0.179.
+HY7, HY8, HY9 all **refuted at the pre-registered 0.03 floor**
+(+0.006, -0.012, -0.031): stronger free local components did not
+climb bearing, and HyDE hurt. HOLD descriptive bearing R4 78/85,
+R5 81/85, R6 76/85. Cost rose (rerank 0.234 -> 0.333 s/question).
+Full report: reports/A2-quality-ladder.md.
+
 ## Limitations
 
 1. HOLD's 85 facts resolve effects down to ~0.11; smaller effects

@@ -70,6 +70,18 @@ unchanged). Cut rate QASPER R0 0.163 -> R3 0.072; HOLD
 0.082 -> 0.000. Source: reports/S1-qasper-replication.md,
 reports/S1-qasper-summary.json.
 
+## A2 quality ladder (Addendum A2; sealed 2026-12-21)
+
+R4 bge-small embedder, R5 bge-reranker-base, R6 HyDE qwen3:8b,
+one variable per rung on R3. QASPER bearing@10: R3 0.216,
+R4 0.222, R5 0.210, R6 0.179.
+HY7 REFUTED at floor (+0.006 [-0.002, 0.015]).
+HY8 REFUTED at floor (-0.012 [-0.022, -0.002]).
+HY9 REFUTED at floor (-0.031 [-0.046, -0.016]).
+HOLD descriptive bearing: R4 78/85, R5 81/85, R6 76/85
+(R3 sealed 77/85). Source: reports/A2-quality-ladder.md,
+reports/A2-summary.json.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.

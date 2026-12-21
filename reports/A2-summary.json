@@ -1,0 +1,203 @@
+{
+  "addendum": "A2 (c4555fc, before any A2 result)",
+  "models": {
+    "R4_embedder": "BAAI/bge-small-en-v1.5",
+    "R5_reranker": "BAAI/bge-reranker-base batch-1",
+    "R6_hyde": "qwen3:8b think-off temp0 seed20261211 via Ollama"
+  },
+  "unit": "question (mean over facts), clustered by paper",
+  "bootstrap": "paired paper-cluster, 10000, seed 20261211",
+  "qasper": {
+    "R4_bearing": {
+      "point": 0.2222,
+      "ci95": [
+        0.2011,
+        0.2442
+      ]
+    },
+    "R4_presence": {
+      "point": 0.2222,
+      "ci95": [
+        0.2011,
+        0.2442
+      ]
+    },
+    "R5_bearing": {
+      "point": 0.2102,
+      "ci95": [
+        0.1911,
+        0.2298
+      ]
+    },
+    "R5_presence": {
+      "point": 0.2102,
+      "ci95": [
+        0.1911,
+        0.2298
+      ]
+    },
+    "R6_bearing": {
+      "point": 0.1794,
+      "ci95": [
+        0.1608,
+        0.1981
+      ]
+    },
+    "R6_presence": {
+      "point": 0.1794,
+      "ci95": [
+        0.1608,
+        0.1981
+      ]
+    },
+    "R3_bearing": {
+      "point": 0.2159,
+      "ci95": [
+        0.1952,
+        0.2374
+      ]
+    },
+    "d_hy7": {
+      "point": 0.0063,
+      "ci95": [
+        -0.0021,
+        0.0149
+      ]
+    },
+    "d_hy8": {
+      "point": -0.012,
+      "ci95": [
+        -0.0219,
+        -0.0019
+      ]
+    },
+    "d_hy9": {
+      "point": -0.0308,
+      "ci95": [
+        -0.0459,
+        -0.0162
+      ]
+    },
+    "R4_fact_hits": {
+      "bearing": 782,
+      "n_facts": 3937
+    },
+    "R5_fact_hits": {
+      "bearing": 732,
+      "n_facts": 3937
+    },
+    "R6_fact_hits": {
+      "bearing": 640,
+      "n_facts": 3937
+    }
+  },
+  "hold_descriptive": {
+    "R4_bearing": {
+      "point": 0.9167,
+      "ci95": [
+        0.8415,
+        0.9767
+      ]
+    },
+    "R4_presence": {
+      "point": 0.9762,
+      "ci95": [
+        0.9405,
+        1.0
+      ]
+    },
+    "R5_bearing": {
+      "point": 0.9524,
+      "ci95": [
+        0.8929,
+        1.0
+      ]
+    },
+    "R5_presence": {
+      "point": 0.9881,
+      "ci95": [
+        0.9639,
+        1.0
+      ]
+    },
+    "R6_bearing": {
+      "point": 0.8929,
+      "ci95": [
+        0.8095,
+        0.9634
+      ]
+    },
+    "R6_presence": {
+      "point": 0.9643,
+      "ci95": [
+        0.907,
+        1.0
+      ]
+    },
+    "d_hy8": {
+      "point": 0.0357,
+      "ci95": [
+        -0.0123,
+        0.1039
+      ]
+    },
+    "d_hy9": {
+      "point": -0.0595,
+      "ci95": [
+        -0.1071,
+        -0.0127
+      ]
+    },
+    "R4_fact_hits": {
+      "bearing": 78,
+      "n_facts": 85
+    },
+    "R5_fact_hits": {
+      "bearing": 81,
+      "n_facts": 85
+    },
+    "R6_fact_hits": {
+      "bearing": 76,
+      "n_facts": 85
+    }
+  },
+  "HY7_R4_vs_R3_qasper": "REFUTED at the pre-registered floor",
+  "HY8_R5_vs_R4_qasper": "REFUTED at the pre-registered floor",
+  "HY9_R6_vs_R5_qasper": "REFUTED at the pre-registered floor",
+  "latency_s_per_question_rerank_only": {
+    "qasper_R4": {
+      "mean": 0.234,
+      "n": 1353
+    },
+    "qasper_R5": {
+      "mean": 0.2973,
+      "n": 1353
+    },
+    "qasper_R6": {
+      "mean": 0.3334,
+      "n": 1353
+    },
+    "hold_R4": {
+      "mean": 0.2696,
+      "n": 84
+    },
+    "hold_R5": {
+      "mean": 0.3411,
+      "n": 84
+    },
+    "hold_R6": {
+      "mean": 0.3466,
+      "n": 84
+    }
+  },
+  "index_size": {
+    "qasper_chunks": 11905,
+    "qasper_emb_bytes": 18286080,
+    "qasper_emb_dim": 384,
+    "hold_chunks": 1511,
+    "hold_emb_bytes": 2320896
+  },
+  "hyde_passages": 1437,
+  "hyde_sha256": "9f4e1f73593abc3a4a1faf4f366387797ce89f6f80501a4505104772d7e6bda9",
+  "hold_presence_note": "accept-pattern regex presence recomputed post-run (initial literal match was wrong); bearing unchanged"
+}
