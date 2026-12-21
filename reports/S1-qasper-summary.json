@@ -1,0 +1,247 @@
+{
+ "counts": {
+  "papers_total": 416,
+  "papers_kept": 414,
+  "questions_total": 1451,
+  "questions_kept": 1353,
+  "facts_dedup": 3937
+ },
+ "chunks": {
+  "R0_R1_R2": 11922,
+  "R3": 11905
+ },
+ "unit": "question (mean over facts), clustered by paper",
+ "bootstrap": "paired paper-cluster, 10000, seed 20261211",
+ "scoping": "global across all papers (matches sealed HOLD)",
+ "R0_presence": {
+  "point": 0.106,
+  "ci95": [
+   0.0922,
+   0.1201
+  ]
+ },
+ "R0_bearing": {
+  "point": 0.106,
+  "ci95": [
+   0.0922,
+   0.1201
+  ]
+ },
+ "R0_gap": {
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "R1_presence": {
+  "point": 0.1308,
+  "ci95": [
+   0.1149,
+   0.1465
+  ]
+ },
+ "R1_bearing": {
+  "point": 0.1308,
+  "ci95": [
+   0.1149,
+   0.1465
+  ]
+ },
+ "R1_gap": {
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "R2_presence": {
+  "point": 0.172,
+  "ci95": [
+   0.154,
+   0.1909
+  ]
+ },
+ "R2_bearing": {
+  "point": 0.172,
+  "ci95": [
+   0.154,
+   0.1909
+  ]
+ },
+ "R2_gap": {
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "R3_presence": {
+  "point": 0.2159,
+  "ci95": [
+   0.1952,
+   0.2374
+  ]
+ },
+ "R3_bearing": {
+  "point": 0.2159,
+  "ci95": [
+   0.1952,
+   0.2374
+  ]
+ },
+ "R3_gap": {
+  "point": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "d_hy1b": {
+  "point": 0.0412,
+  "ci95": [
+   0.0301,
+   0.0528
+  ]
+ },
+ "d_hy3b": {
+  "point": 0.0439,
+  "ci95": [
+   0.0324,
+   0.0557
+  ]
+ },
+ "d_hy3b_presence": {
+  "point": 0.0439,
+  "ci95": [
+   0.0324,
+   0.0557
+  ]
+ },
+ "R0_fact_hits": {
+  "presence": 403,
+  "bearing": 403,
+  "n_facts": 3937
+ },
+ "R1_fact_hits": {
+  "presence": 481,
+  "bearing": 481,
+  "n_facts": 3937
+ },
+ "R2_fact_hits": {
+  "presence": 610,
+  "bearing": 610,
+  "n_facts": 3937
+ },
+ "R3_fact_hits": {
+  "presence": 768,
+  "bearing": 768,
+  "n_facts": 3937
+ },
+ "HY1b": "CONFIRMED",
+ "HY3b": "CONFIRMED",
+ "HY4b": "REFUTED at the pre-registered floor",
+ "S3_pool_metrics_secondary": {
+  "R0": {
+   "recall25_pool_bearing": 0.1491,
+   "top10_bearing": 0.1024,
+   "reranker_loss": 0.0467,
+   "bearing_mrr_top10": 0.0427,
+   "mean_bearing_rank_when_present": 4.256
+  },
+  "R1": {
+   "recall25_pool_bearing": 0.1491,
+   "top10_bearing": 0.1222,
+   "reranker_loss": 0.0269,
+   "bearing_mrr_top10": 0.0622,
+   "mean_bearing_rank_when_present": 3.43
+  },
+  "R2": {
+   "recall25_pool_bearing": 0.1885,
+   "top10_bearing": 0.1549,
+   "reranker_loss": 0.0335,
+   "bearing_mrr_top10": 0.0726,
+   "mean_bearing_rank_when_present": 3.811
+  },
+  "R3": {
+   "recall25_pool_bearing": 0.2405,
+   "top10_bearing": 0.1951,
+   "reranker_loss": 0.0455,
+   "bearing_mrr_top10": 0.0956,
+   "mean_bearing_rank_when_present": 3.667
+  }
+ },
+ "S2_cut_rate_secondary": {
+  "definition": "evidence in paper text but in no single chunk / evidence in paper text",
+  "qasper_R0_150w": {
+   "cut": 586,
+   "whole_in_one_chunk": 3014,
+   "not_in_paper_text": 337,
+   "cut_rate": 0.1628
+  },
+  "qasper_R3_aligned": {
+   "cut": 260,
+   "whole_in_one_chunk": 3340,
+   "not_in_paper_text": 337,
+   "cut_rate": 0.0722
+  },
+  "qasper_sweep_exploratory": {
+   "100w": {
+    "cut": 859,
+    "whole_in_one_chunk": 2741,
+    "not_in_paper_text": 337,
+    "cut_rate": 0.2386
+   },
+   "200w": {
+    "cut": 462,
+    "whole_in_one_chunk": 3138,
+    "not_in_paper_text": 337,
+    "cut_rate": 0.1283
+   },
+   "250w": {
+    "cut": 368,
+    "whole_in_one_chunk": 3232,
+    "not_in_paper_text": 337,
+    "cut_rate": 0.1022
+   }
+  },
+  "hold_R0_150w": {
+   "cut": 7,
+   "whole_in_one_chunk": 78,
+   "not_in_paper_text": 0,
+   "cut_rate": 0.0824
+  },
+  "hold_R3_aligned": {
+   "cut": 0,
+   "whole_in_one_chunk": 85,
+   "not_in_paper_text": 0,
+   "cut_rate": 0.0
+  },
+  "hold_sweep_exploratory": {
+   "100w": {
+    "cut": 9,
+    "whole_in_one_chunk": 76,
+    "not_in_paper_text": 0,
+    "cut_rate": 0.1059
+   },
+   "200w": {
+    "cut": 10,
+    "whole_in_one_chunk": 75,
+    "not_in_paper_text": 0,
+    "cut_rate": 0.1176
+   },
+   "250w": {
+    "cut": 4,
+    "whole_in_one_chunk": 81,
+    "not_in_paper_text": 0,
+    "cut_rate": 0.0471
+   }
+  }
+ },
+ "trace_sha256": {
+  "R0": "97ae24c9d7193c38bd27f924819cae90f296a1669ac92cf50ed01d5d725f8408",
+  "R1": "626d0a91e3b9b5d4218c176fe981c6ce75ed844c29ea65183c060817992211f1",
+  "R2": "d8344a48fdb88403d983bb6cdb2a842933ac643a0969d36e025385bc56bee6a7",
+  "R3": "ca39088a4923c7d1dd38185222b31eb334cfa45d405fcddfda7f7863515d6497"
+ }
+}

@@ -53,6 +53,23 @@ labelled exploratory, never a verdict
 RAGAS capped sample dropped as unreliable by pre-registered rule
 (min binarized kappa 0.282 < 0.80; reports/E5-ragas-addendum.md).
 
+
+## QASPER replication (S1-S3, Addendum A1; sealed 2026-12-21)
+
+Public benchmark caveat: embedding/reranker may have seen the
+source corpus; retrieval-only. 414 papers, 1,353 questions,
+3,937 highlighted-evidence facts; global retrieval, same ladder.
+Question-unit presence = bearing at every rung (A1 presence
+definition collapses to bearing; see report), Gap_ret 0.000.
+Bearing: R0 0.106, R1 0.131, R2 0.172, R3 0.216.
+HY1b CONFIRMED (+0.041 [0.030, 0.053]).
+HY3b CONFIRMED (+0.044 [0.032, 0.056]); HOLD HY3 inconclusive,
+both stated per combination rule.
+HY4b REFUTED at floor (Gap_ret 0.000, structural; HOLD HY4
+unchanged). Cut rate QASPER R0 0.163 -> R3 0.072; HOLD
+0.082 -> 0.000. Source: reports/S1-qasper-replication.md,
+reports/S1-qasper-summary.json.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.
