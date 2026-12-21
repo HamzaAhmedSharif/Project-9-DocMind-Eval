@@ -129,6 +129,21 @@ climb bearing, and HyDE hurt. HOLD descriptive bearing R4 78/85,
 R5 81/85, R6 76/85. Cost rose (rerank 0.234 -> 0.333 s/question).
 Full report: reports/A2-quality-ladder.md.
 
+## Architecture ladder - routing, smaller chunks, multi-query (A3)
+
+Addendum A3 was committed before any A3 result existed. On top of
+the R3 sealed configuration: R7 paper routing (top-10 papers by
+max chunk similarity, restricted hybrid+rerank), R8 sentence-
+aligned 100-word chunks, R9 multi-query (3 local qwen3:8b
+rephrasings, RRF-fused pools). QASPER bearing@10: R3 0.216 ->
+R7 0.195 -> R8 0.175 -> R9 0.167. HY10, HY11, HY12 all
+**refuted at the pre-registered 0.03 floor** (all deltas
+negative). Routing recall was only 0.388: max-chunk paper
+scoring misses the gold paper for most questions, so restriction
+removes evidence before reranking. HOLD descriptive: R7 78/85,
+R8 78/85, R9 77/85 (R3 sealed 77/85; routing recall 1.000 with
+only 24 papers). Full report: reports/A3-architecture-ladder.md.
+
 ## Limitations
 
 1. HOLD's 85 facts resolve effects down to ~0.11; smaller effects

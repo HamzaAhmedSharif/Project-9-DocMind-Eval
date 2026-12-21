@@ -82,6 +82,19 @@ HOLD descriptive bearing: R4 78/85, R5 81/85, R6 76/85
 (R3 sealed 77/85). Source: reports/A2-quality-ladder.md,
 reports/A2-summary.json.
 
+## A3 architecture ladder (Addendum A3; sealed 2026-12-21)
+
+R7 paper routing, R8 aligned 100w chunks, R9 multi-query
+qwen3:8b, on R3 base. QASPER bearing@10: R3 0.216, R7 0.195,
+R8 0.175, R9 0.167.
+HY10 REFUTED at floor (-0.021 [-0.032, -0.010]).
+HY11 REFUTED at floor (-0.020 [-0.032, -0.009]).
+HY12 REFUTED at floor (-0.008 [-0.016, -0.000]).
+Routing recall QASPER R7 0.388, R8 0.407; HOLD 1.000 / 0.976.
+HOLD descriptive bearing: R7 78/85, R8 78/85, R9 77/85
+(R3 sealed 77/85). Source: reports/A3-architecture-ladder.md,
+reports/A3-summary.json.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.

@@ -1,0 +1,252 @@
+{
+ "addendum": "A3 (7c0f342, before any A3 result)",
+ "base": "R3 sealed config; R7 routing, R8 100w aligned, R9 multi-query",
+ "counts": {
+  "qasper_papers": 414,
+  "qasper_questions": 1353,
+  "qasper_facts": 3937,
+  "hold_questions": 84,
+  "hold_facts": 85
+ },
+ "chunks": {
+  "qasper_r3": 11905,
+  "qasper_r8_100w": 19602,
+  "hold_r3": 1511,
+  "hold_r8_100w": 2371
+ },
+ "unit": "question (mean over facts), clustered by paper",
+ "bootstrap": "paired paper-cluster, 10000, seed 20261211",
+ "qasper": {
+  "R3_bearing": {
+   "point": 0.2159,
+   "ci95": [
+    0.1952,
+    0.2374
+   ]
+  },
+  "R7_bearing": {
+   "point": 0.1948,
+   "ci95": [
+    0.1754,
+    0.2148
+   ]
+  },
+  "R7_presence": {
+   "point": 0.1948,
+   "ci95": [
+    0.1754,
+    0.2148
+   ]
+  },
+  "R8_bearing": {
+   "point": 0.1746,
+   "ci95": [
+    0.1568,
+    0.193
+   ]
+  },
+  "R8_presence": {
+   "point": 0.1753,
+   "ci95": [
+    0.1574,
+    0.1938
+   ]
+  },
+  "R9_bearing": {
+   "point": 0.1667,
+   "ci95": [
+    0.1488,
+    0.1856
+   ]
+  },
+  "R9_presence": {
+   "point": 0.1675,
+   "ci95": [
+    0.1496,
+    0.1865
+   ]
+  },
+  "d_hy10": {
+   "point": -0.0211,
+   "ci95": [
+    -0.0324,
+    -0.01
+   ]
+  },
+  "d_hy11": {
+   "point": -0.0202,
+   "ci95": [
+    -0.0318,
+    -0.0087
+   ]
+  },
+  "d_hy12": {
+   "point": -0.0078,
+   "ci95": [
+    -0.0156,
+    -0.0004
+   ]
+  },
+  "routing_r7": {
+   "point": 0.388,
+   "ci95": [
+    0.3588,
+    0.4189
+   ]
+  },
+  "routing_r8": {
+   "point": 0.4072,
+   "ci95": [
+    0.3763,
+    0.4389
+   ]
+  },
+  "R7_fact_hits": {
+   "bearing": 697,
+   "n_facts": 3937
+  },
+  "R8_fact_hits": {
+   "bearing": 612,
+   "n_facts": 3937
+  },
+  "R9_fact_hits": {
+   "bearing": 580,
+   "n_facts": 3937
+  }
+ },
+ "hold_descriptive": {
+  "R3_bearing": {
+   "point": 0.9048,
+   "ci95": [
+    0.8293,
+    0.9655
+   ]
+  },
+  "R7_bearing": {
+   "point": 0.9167,
+   "ci95": [
+    0.8415,
+    0.9765
+   ]
+  },
+  "R7_presence": {
+   "point": 0.9643,
+   "ci95": [
+    0.925,
+    1.0
+   ]
+  },
+  "R8_bearing": {
+   "point": 0.9167,
+   "ci95": [
+    0.8652,
+    0.9647
+   ]
+  },
+  "R8_presence": {
+   "point": 0.9524,
+   "ci95": [
+    0.908,
+    0.9882
+   ]
+  },
+  "R9_bearing": {
+   "point": 0.9048,
+   "ci95": [
+    0.8409,
+    0.9639
+   ]
+  },
+  "R9_presence": {
+   "point": 0.9524,
+   "ci95": [
+    0.908,
+    0.9882
+   ]
+  },
+  "d_hy10": {
+   "point": 0.0119,
+   "ci95": [
+    0.0,
+    0.0361
+   ]
+  },
+  "d_hy11": {
+   "point": 0.0,
+   "ci95": [
+    -0.0581,
+    0.0588
+   ]
+  },
+  "d_hy12": {
+   "point": -0.0119,
+   "ci95": [
+    -0.0361,
+    0.0
+   ]
+  },
+  "routing_r7": {
+   "point": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "routing_r8": {
+   "point": 0.9762,
+   "ci95": [
+    0.9419,
+    1.0
+   ]
+  },
+  "R7_fact_hits": {
+   "bearing": 78,
+   "n_facts": 85
+  },
+  "R8_fact_hits": {
+   "bearing": 78,
+   "n_facts": 85
+  },
+  "R9_fact_hits": {
+   "bearing": 77,
+   "n_facts": 85
+  }
+ },
+ "HY10_R7_vs_R3": "REFUTED at the pre-registered floor",
+ "HY11_R8_vs_R7": "REFUTED at the pre-registered floor",
+ "HY12_R9_vs_R8": "REFUTED at the pre-registered floor",
+ "routing_recall_qasper_r7": {
+  "point": 0.388,
+  "ci95": [
+   0.3588,
+   0.4189
+  ]
+ },
+ "routing_recall_qasper_r8": {
+  "point": 0.4072,
+  "ci95": [
+   0.3763,
+   0.4389
+  ]
+ },
+ "latency_s_per_question_mean": {
+  "qasper_R7_R8_R9_combined_log_derived": 0.68,
+  "note": "50 questions per ~34s in run log, batch-1 rerank x3 pools; per-rung latency not separately recorded (aggregation rerun used cached progress)"
+ },
+ "multiquery": {
+  "model": "qwen3:8b think-off temp0 seed20261211",
+  "variants_per_question": 3,
+  "n_questions": 1437,
+  "texts_local_only": true,
+  "file_sha256": "5eb649faca0e311511610ca69ab87ab5de95ac3efbe34af2d2998ddd944c7865",
+  "gen_secs_this_run": 0.0
+ },
+ "trace_sha256": {
+  "R7_qasper": "b200d3bee54c7869403be1dab836778dcea01637cfae93b76aeb9d9ff1cf13a1",
+  "R8_qasper": "331bc28086312ed3c085f9bf9304d5e88dc32807f35fc2b6826c37d6892d0d29",
+  "R9_qasper": "33b743e4aa7bb4a8581fa2bc250868cdeb9396ed3005d94ffd971fc98883f0e0",
+  "R7_hold": "e98119f96693864fa3d8d5fad1dbef1ee16c8cdcd618fb7853b2bd9d2195b053",
+  "R8_hold": "bdf65f25a063a68f5f87678adac34c03a188b3aaeb4d3617637c6778a09f9e6c",
+  "R9_hold": "e7aca88068c9c113f9e5535c79d5878fff598ab555d0a4271026a1b5bc2a08cc"
+ }
+}
