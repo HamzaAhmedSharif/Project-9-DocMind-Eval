@@ -28,9 +28,51 @@ MODEL = Path(
 QDIR = Path(r"B:\p9\qasper")
 SEED = 20261211
 STOP = set(
-    "a an the and or of to in is are was were be been for on with as "
-    "by at from that this it its into than then such can could "
-    "should would may might do does did have has had not no".split()
+    [
+        "a",
+        "an",
+        "the",
+        "and",
+        "or",
+        "of",
+        "to",
+        "in",
+        "is",
+        "are",
+        "was",
+        "were",
+        "be",
+        "been",
+        "for",
+        "on",
+        "with",
+        "as",
+        "by",
+        "at",
+        "from",
+        "that",
+        "this",
+        "it",
+        "its",
+        "into",
+        "than",
+        "then",
+        "such",
+        "can",
+        "could",
+        "should",
+        "would",
+        "may",
+        "might",
+        "do",
+        "does",
+        "did",
+        "have",
+        "has",
+        "had",
+        "not",
+        "no",
+    ]
 )
 t0 = time.time()
 
