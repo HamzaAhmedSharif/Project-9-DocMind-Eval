@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FORBIDDEN = [
     (r"4/4 abstention", "superseded P6/P7 abstention claim (corrected: P7 3/4, P6 0/4)"),
+    (r"contamination-free", "say post-cutoff instead"),
     (r"92\.3%", "recall figure requires its post-hoc-tuning caveat"),
     (
         r"reranking (improves|boosts|raises).*Project 9|Project 9.*reranking (improves|boosts)",
