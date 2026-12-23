@@ -1,0 +1,248 @@
+{
+ "milestone": "A4.1 headroom (Addendum A4 v2, 7b231b3)",
+ "definitions": {
+  "hit_at_10": "fraction of questions with >=1 bearing fact in sealed top-10",
+  "mrr": "question-level reciprocal rank of first bearing chunk in top-10; fact-level S3 also reported",
+  "oracle_at_10": "greedy cover over all chunks bearing >=1 fact, max 10 chunks; lower bound on oracle",
+  "pool": "R0/R1 dense depth100; R2/R3 dense+BM25 depth100 RRF k=60 fused; top25/50/100, no rerank",
+  "reranker_loss_at_25": "pool25 bearing fact rate - top10 bearing fact rate (S3)"
+ },
+ "qasper": {
+  "R0": {
+   "n_questions": 1353,
+   "n_facts": 3937,
+   "top10_bearing_fact_rate": 0.1024,
+   "top10_bearing_hits": 403,
+   "hit_at_10_question_rate": 0.1833,
+   "mrr_first_bearing_chunk_question": 0.0844,
+   "mrr_fact_level_s3": 0.0427,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.7648,
+   "oracle_at_10_hits": 3011,
+   "pool_bearing_recall": {
+    "25": 0.1491,
+    "50": 0.1958,
+    "100": 0.2441
+   },
+   "pool_bearing_hits": {
+    "25": 587,
+    "50": 771,
+    "100": 961
+   },
+   "pool_type": "dense only",
+   "reranker_loss_at_25": 0.0467,
+   "sealed_pool25_bearing_recall": 0.1491,
+   "sealed_pool25_hits": 587
+  },
+  "R1": {
+   "n_questions": 1353,
+   "n_facts": 3937,
+   "top10_bearing_fact_rate": 0.1222,
+   "top10_bearing_hits": 481,
+   "hit_at_10_question_rate": 0.2136,
+   "mrr_first_bearing_chunk_question": 0.1212,
+   "mrr_fact_level_s3": 0.0622,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.7648,
+   "oracle_at_10_hits": 3011,
+   "pool_bearing_recall": {
+    "25": 0.1491,
+    "50": 0.1958,
+    "100": 0.2441
+   },
+   "pool_bearing_hits": {
+    "25": 587,
+    "50": 771,
+    "100": 961
+   },
+   "pool_type": "dense only",
+   "reranker_loss_at_25": 0.0269,
+   "sealed_pool25_bearing_recall": 0.1491,
+   "sealed_pool25_hits": 587
+  },
+  "R2": {
+   "n_questions": 1353,
+   "n_facts": 3937,
+   "top10_bearing_fact_rate": 0.1549,
+   "top10_bearing_hits": 610,
+   "hit_at_10_question_rate": 0.272,
+   "mrr_first_bearing_chunk_question": 0.1416,
+   "mrr_fact_level_s3": 0.0726,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.7648,
+   "oracle_at_10_hits": 3011,
+   "pool_bearing_recall": {
+    "25": 0.1915,
+    "50": 0.2423,
+    "100": 0.2951
+   },
+   "pool_bearing_hits": {
+    "25": 754,
+    "50": 954,
+    "100": 1162
+   },
+   "pool_type": "fused dense+BM25 RRF",
+   "reranker_loss_at_25": 0.0366,
+   "sealed_pool25_bearing_recall": 0.1885,
+   "sealed_pool25_hits": 742
+  },
+  "R3": {
+   "n_questions": 1353,
+   "n_facts": 3937,
+   "top10_bearing_fact_rate": 0.1951,
+   "top10_bearing_hits": 768,
+   "hit_at_10_question_rate": 0.3082,
+   "mrr_first_bearing_chunk_question": 0.1701,
+   "mrr_fact_level_s3": 0.0956,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.8484,
+   "oracle_at_10_hits": 3340,
+   "pool_bearing_recall": {
+    "25": 0.2428,
+    "50": 0.2911,
+    "100": 0.3447
+   },
+   "pool_bearing_hits": {
+    "25": 956,
+    "50": 1146,
+    "100": 1357
+   },
+   "pool_type": "fused dense+BM25 RRF",
+   "reranker_loss_at_25": 0.0478,
+   "sealed_pool25_bearing_recall": 0.2405,
+   "sealed_pool25_hits": 947
+  }
+ },
+ "hold": {
+  "R0": {
+   "n_questions": 84,
+   "n_facts": 85,
+   "top10_bearing_fact_rate": 0.6235,
+   "top10_bearing_hits": 53,
+   "hit_at_10_question_rate": 0.619,
+   "mrr_first_bearing_chunk_question": 0.2613,
+   "mrr_fact_level_s3": 0.27,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.9176,
+   "oracle_at_10_hits": 78,
+   "pool_bearing_recall": {
+    "25": 0.7882,
+    "50": 0.8353,
+    "100": 0.8824
+   },
+   "pool_bearing_hits": {
+    "25": 67,
+    "50": 71,
+    "100": 75
+   },
+   "pool_type": "dense only",
+   "reranker_loss_at_25": 0.1647,
+   "sealed_pool25_bearing_recall": 0.7882,
+   "sealed_pool25_hits": 67
+  },
+  "R1": {
+   "n_questions": 84,
+   "n_facts": 85,
+   "top10_bearing_fact_rate": 0.7294,
+   "top10_bearing_hits": 62,
+   "hit_at_10_question_rate": 0.7262,
+   "mrr_first_bearing_chunk_question": 0.4741,
+   "mrr_fact_level_s3": 0.4802,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.9176,
+   "oracle_at_10_hits": 78,
+   "pool_bearing_recall": {
+    "25": 0.7882,
+    "50": 0.8353,
+    "100": 0.8824
+   },
+   "pool_bearing_hits": {
+    "25": 67,
+    "50": 71,
+    "100": 75
+   },
+   "pool_type": "dense only",
+   "reranker_loss_at_25": 0.0588,
+   "sealed_pool25_bearing_recall": 0.7882,
+   "sealed_pool25_hits": 67
+  },
+  "R2": {
+   "n_questions": 84,
+   "n_facts": 85,
+   "top10_bearing_fact_rate": 0.8353,
+   "top10_bearing_hits": 71,
+   "hit_at_10_question_rate": 0.8333,
+   "mrr_first_bearing_chunk_question": 0.5445,
+   "mrr_fact_level_s3": 0.5498,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 0.9176,
+   "oracle_at_10_hits": 78,
+   "pool_bearing_recall": {
+    "25": 0.8941,
+    "50": 0.9176,
+    "100": 0.9176
+   },
+   "pool_bearing_hits": {
+    "25": 76,
+    "50": 78,
+    "100": 78
+   },
+   "pool_type": "fused dense+BM25 RRF",
+   "reranker_loss_at_25": 0.0588,
+   "sealed_pool25_bearing_recall": 0.8941,
+   "sealed_pool25_hits": 76
+  },
+  "R3": {
+   "n_questions": 84,
+   "n_facts": 85,
+   "top10_bearing_fact_rate": 0.9059,
+   "top10_bearing_hits": 77,
+   "hit_at_10_question_rate": 0.9048,
+   "mrr_first_bearing_chunk_question": 0.6511,
+   "mrr_fact_level_s3": 0.6552,
+   "oracle_at_10_greedy_lower_bound_fact_rate": 1.0,
+   "oracle_at_10_hits": 85,
+   "pool_bearing_recall": {
+    "25": 0.9529,
+    "50": 1.0,
+    "100": 1.0
+   },
+   "pool_bearing_hits": {
+    "25": 81,
+    "50": 85,
+    "100": 85
+   },
+   "pool_type": "fused dense+BM25 RRF",
+   "reranker_loss_at_25": 0.0471,
+   "sealed_pool25_bearing_recall": 0.9765,
+   "sealed_pool25_hits": 83
+  }
+ },
+ "verification": {
+  "qasper_top10_hits_expected": {
+   "R0": 403,
+   "R1": 481,
+   "R2": 610,
+   "R3": 768
+  },
+  "qasper_top10_hits_observed": {
+   "R0": 403,
+   "R1": 481,
+   "R2": 610,
+   "R3": 768
+  },
+  "hold_top10_hits_expected": {
+   "R0": 53,
+   "R1": 62,
+   "R2": 71,
+   "R3": 77
+  },
+  "hold_top10_hits_observed": {
+   "R0": 53,
+   "R1": 62,
+   "R2": 71,
+   "R3": 77
+  }
+ },
+ "r10_trigger": {
+  "rule": "QASPER R3 pool@100-pool@25>=0.06 AND reranker_loss@25>=0.06",
+  "pool_gain_100_minus_25": 0.1019,
+  "reranker_loss_at_25": 0.0478,
+  "fires": false,
+  "outcome": "R10 NOT RUN - stopped for Claude review per sequence",
+  "formal_outcome": "capped by diagnostics: no run"
+ }
+}
