@@ -1,0 +1,26 @@
+{
+ "milestone": "A4.5 HOLD oracle-context ceiling (Addendum A4 v2)",
+ "label": "generator ceiling; oracle context may be easier than real use",
+ "generations": 288,
+ "determinism_ft_first20_identical": 20,
+ "arms": {
+  "ft": {
+   "model": "docmind-ft",
+   "answered_facts": "73/85",
+   "answered_rate": 0.8588,
+   "abstention_absent": "0/12"
+  },
+  "base": {
+   "model": "llama3.2:3b-instruct-q8_0",
+   "answered_facts": "77/85",
+   "answered_rate": 0.9059,
+   "abstention_absent": "10/12"
+  },
+  "qwen": {
+   "model": "qwen3:8b",
+   "answered_facts": "80/85",
+   "answered_rate": 0.9412,
+   "abstention_absent": "10/12"
+  }
+ }
+}
