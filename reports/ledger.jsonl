@@ -22,3 +22,4 @@
 {"ts": "2026-12-21T10:04:01.493397+00:00", "milestone": "A3-ARCHITECTURE", "rung": "R8", "set": "hold", "file": "evaluation\\results\\traces_R8_hold.jsonl", "sha256": "bdf65f25a063a68f5f87678adac34c03a188b3aaeb4d3617637c6778a09f9e6c"}
 {"ts": "2026-12-21T10:04:01.508681+00:00", "milestone": "A3-ARCHITECTURE", "rung": "R9", "set": "hold", "file": "evaluation\\results\\traces_R9_hold.jsonl", "sha256": "e7aca88068c9c113f9e5535c79d5878fff598ab555d0a4271026a1b5bc2a08cc"}
 {"ts": "2026-12-23T17:19:03.826712+00:00", "milestone": "A4.1-HEADROOM", "file": "reports/A4-1-summary.json", "sha256": "98c53182dc389747e5c4367cedca2a0e6d8a4f2b9e69c3bc03c1c14f384d197f"}
+{"ts": "2026-12-23T19:47:33.317915+00:00", "milestone": "A4-2-3", "file": "reports/A4-2-3-summary.json", "sha256": "a6a8b0b3d313c90002d80f4781189e1856c844698a44c0591ab2f0d93de9fc0b"}

@@ -19,7 +19,10 @@ FORBIDDEN = [
         r"reranking (improves|boosts|raises).*Project 9|Project 9.*reranking (improves|boosts)",
         "reranking is credited to P7, never re-claimed by P9",
     ),
+    (r"85% headroom", "oracle is a coverability bound, not headroom (Claude 2026-12-24)"),
+    (r"headroom of 85", "oracle is a coverability bound, not headroom"),
 ]
+ORACLE_POOL_SENTENCE = "pool@100 = 0.345"
 RESULT_CLAIM = re.compile(r"recall@10\s*(of|is|=|:)?\s*0\.\d+", re.IGNORECASE)
 
 
@@ -38,6 +41,16 @@ def main() -> int:
             problems.append(
                 f"{path.name}: numeric recall@10 claim before any sealed P9 result exists"
             )
+    for path in [ROOT / "README.md", ROOT / "docs" / "FACTS.md"]:
+        text = path.read_text(encoding="utf-8")
+        for para in re.split(r"\n\s*\n", text):
+            if re.search(r"oracle", para, re.IGNORECASE) and ORACLE_POOL_SENTENCE not in para:
+                problems.append(
+                    f"{path.name}: oracle mention without pool@100 = 0.345 sentence in same paragraph"
+                )
+    for needle in ("sealed pool", "deep-fused pool"):
+        if needle not in facts.lower():
+            problems.append(f"FACTS.md: missing pool construction: {needle}")
     if problems:
         print("CLAIMS CHECK FAILED")
         for p in problems:

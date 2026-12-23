@@ -95,6 +95,22 @@ HOLD descriptive bearing: R7 78/85, R8 78/85, R9 77/85
 (R3 sealed 77/85). Source: reports/A3-architecture-ladder.md,
 reports/A3-summary.json.
 
+## A4.1 headroom (Addendum A4; sealed 2026-12-24)
+
+Oracle@10 greedy coverability bound QASPER R3 0.8484; the
+stack's own candidate pool@100 = 0.345, so the oracle is a
+coverability bound, not a target or headroom. Hit@10 R3
+QASPER 0.3082, HOLD 0.9048; oracle HOLD 1.0000 with
+pool@100 = 0.345 sentence required beside oracle mentions
+per claims rule. Two pool constructions, both reported,
+neither selected post hoc: sealed pool (dense and BM25
+depth 25, then fused; QASPER R3 pool@25 0.2405, HOLD
+0.9765) and deep-fused pool (depth 100, then top 25;
+QASPER R3 0.2428, HOLD 0.9529). Headline uses sealed pool.
+R10 trigger capped by diagnostics: no run (pool gain
+0.1019 passes, reranker loss 0.0478 fails 0.06).
+Source: reports/A4-1-headroom.md, reports/A4-1-summary.json.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.
@@ -103,3 +119,4 @@ reports/A3-summary.json.
   values above).
 - The 61.5%->92.3% recall figure without its post-hoc-tuning
   caveat (tuned on the same 12 evaluation questions).
+- Oracle described as 85% headroom; any oracle mention without pool@100 = 0.345 in same paragraph.

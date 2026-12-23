@@ -1,0 +1,112 @@
+{
+ "milestone": "A4.2+A4.3 (Addendum A4 v2) with offset audit",
+ "offset_audit": {
+  "chunks_checked": 100,
+  "chunks_exact": 100,
+  "evidence_checked": 50,
+  "evidence_exactly_once": 47,
+  "evidence_absent_from_assembled_text": 3,
+  "note": "chunk offsets 100/100 exact; absent evidence cannot be bearing/fragment and is counted, disclosed deviation from literal 50/50"
+ },
+ "a4_2_specificity": {
+  "definition": "S(q)=distinct content tokens in <=5 papers; question-unit bearing (any fact bearing)",
+  "strata": {
+   "S=0": {
+    "n_questions": 1163,
+    "n_papers": 407,
+    "R0": {
+     "question_unit_bearing": 0.1488,
+     "fact_level_bearing": 0.0813
+    },
+    "R1": {
+     "question_unit_bearing": 0.1728,
+     "fact_level_bearing": 0.0988
+    },
+    "R2": {
+     "question_unit_bearing": 0.2236,
+     "fact_level_bearing": 0.1239
+    },
+    "R3": {
+     "question_unit_bearing": 0.258,
+     "fact_level_bearing": 0.1563
+    }
+   },
+   "S=1-2": {
+    "n_questions": 186,
+    "n_papers": 132,
+    "R0": {
+     "question_unit_bearing": 0.3925,
+     "fact_level_bearing": 0.243
+    },
+    "R1": {
+     "question_unit_bearing": 0.457,
+     "fact_level_bearing": 0.2791
+    },
+    "R2": {
+     "question_unit_bearing": 0.5645,
+     "fact_level_bearing": 0.3655
+    },
+    "R3": {
+     "question_unit_bearing": 0.6183,
+     "fact_level_bearing": 0.4578
+    }
+   },
+   "S>=3": {
+    "n_questions": 4,
+    "n_papers": 4,
+    "R0": {
+     "question_unit_bearing": 0.5,
+     "fact_level_bearing": 0.3333
+    },
+    "R1": {
+     "question_unit_bearing": 0.75,
+     "fact_level_bearing": 0.3333
+    },
+    "R2": {
+     "question_unit_bearing": 0.75,
+     "fact_level_bearing": 0.3333
+    },
+    "R3": {
+     "question_unit_bearing": 0.5,
+     "fact_level_bearing": 0.4444
+    }
+   }
+  }
+ },
+ "a4_3_hy4c": {
+  "subset_questions": 892,
+  "excluded_questions_with_spans": 68,
+  "excluded_spans": 653,
+  "total_dedup_spans_in_kept": 3014,
+  "qualifying_spans": 2361,
+  "rungs": {
+   "R1": {
+    "n": 892,
+    "presence": 0.2601,
+    "bearing": 0.1816,
+    "gap_ret": 0.0785,
+    "gap_ci95": [
+     0.06,
+     0.098
+    ],
+    "present_not_bearing": 70,
+    "fragment": 32,
+    "spurious": 38
+   },
+   "R3": {
+    "n": 892,
+    "presence": 0.352,
+    "bearing": 0.2881,
+    "gap_ret": 0.0639,
+    "gap_ci95": [
+     0.0479,
+     0.0808
+    ],
+    "present_not_bearing": 57,
+    "fragment": 13,
+    "spurious": 44
+   }
+  },
+  "HY4c_verdict": "CONFIRMED"
+ }
+}
