@@ -24,3 +24,4 @@
 {"ts": "2026-12-23T17:19:03.826712+00:00", "milestone": "A4.1-HEADROOM", "file": "reports/A4-1-summary.json", "sha256": "98c53182dc389747e5c4367cedca2a0e6d8a4f2b9e69c3bc03c1c14f384d197f"}
 {"ts": "2026-12-23T19:47:33.317915+00:00", "milestone": "A4-2-3", "file": "reports/A4-2-3-summary.json", "sha256": "a6a8b0b3d313c90002d80f4781189e1856c844698a44c0591ab2f0d93de9fc0b"}
 {"ts": "2026-12-23T21:01:29.380627+00:00", "milestone": "A4-5-HOLD", "file": "reports/A4-5-hold-summary.json", "sha256": "a54d789091bca64a55e759b5cf93d2c29aa07107ae69fa8186b389b91c0cb09c"}
+{"ts": "2026-12-23T21:08:55.566253+00:00", "milestone": "A5-SCALE", "file": "reports/A5-summary.json", "sha256": "8ceae81ae907e7791ee2131517f2b23f92898c9fe255a9b80a24a65c00cf3d29"}
