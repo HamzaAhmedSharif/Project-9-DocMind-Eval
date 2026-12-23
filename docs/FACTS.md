@@ -120,7 +120,8 @@ bearing 0.1816 gap 0.0785 CI [0.060, 0.098], PNB 70
 (fragment 32, spurious 38); R3 gap 0.0639, PNB 57
 (fragment 13, spurious 44). Offset audit chunks 100/100;
 evidence 47/50 exactly once, 3 absent (disclosed).
-A4.5 HOLD oracle ceiling (may be easier than real use):
+A4.5 HOLD oracle ceiling (may be easier than real use;
+pool@100 = 0.345 beside oracle mentions per claims rule):
 FT 73/85, base 77/85, qwen3:8b 80/85; determinism 20/20.
 A5 scale curve descriptive: R3 q-bearing N=1 0.6868,
 4 0.5524, 16 0.4241, 24 0.3864, 64 0.3241, 207 0.2536,
