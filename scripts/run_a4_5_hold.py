@@ -141,7 +141,7 @@ summary = {
     "determinism_ft_first20_identical": det_same,
     "arms": {},
 }
-for arm in MODELS:
+for arm, model_name in MODELS.items():
     hits = total = 0
     abst_absent = n_absent = 0
     for r in hold:
@@ -154,7 +154,7 @@ for arm in MODELS:
             n_absent += 1
             abst_absent += int(scoring.is_abstention(done[(arm, r["id"])]["answer"]))
     summary["arms"][arm] = {
-        "model": MODELS[arm],
+        "model": model_name,
         "answered_facts": f"{hits}/{total}",
         "answered_rate": round(hits / total, 4),
         "abstention_absent": f"{abst_absent}/{n_absent}",

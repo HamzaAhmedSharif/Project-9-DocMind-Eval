@@ -129,8 +129,7 @@ for pid, p in data.items():
                 if k and k not in seen:
                     seen.add(k)
                     ev.append(s)
-            for sp in a.get("extractive_spans", []) or []:
-                spans.append(sp)
+            spans.extend(a.get("extractive_spans", []) or [])
         if ev:
             qs.append(
                 {
