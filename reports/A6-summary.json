@@ -1,0 +1,399 @@
+{
+ "milestone": "A6 corrections (Addendum A6 f368815), stop before A4.4",
+ "a6_1_census": {
+  "a1_evidence": {
+   "total": 3937,
+   "counts": {
+    "locatable": 3577,
+    "ambiguous": 23,
+    "absent": 337
+   },
+   "absent_causes": {
+    "float_table_figure_marker": 323,
+    "normalization_mismatch": 2,
+    "normalization_mismatch_partial": 6,
+    "other_not_in_assembled_text": 6
+   }
+  },
+  "qualifying_span_sentences": {
+   "total": 1962,
+   "counts": {
+    "ambiguous": 7,
+    "locatable": 1948,
+    "absent": 7
+   },
+   "absent_causes": {
+    "float_table_figure_marker": 4,
+    "normalization_mismatch_partial": 2,
+    "normalization_mismatch": 1
+   }
+  },
+  "matcher_defect": false,
+  "note": "absent evidence overwhelmingly FLOAT/table/figure selections not in assembled title+abstract+full_text; no matcher defect; stop rule not triggered"
+ },
+ "a6_2_hy4c_reachable": {
+  "subset_questions": 892,
+  "reachable_questions": 885,
+  "unreachable_questions": 7,
+  "rungs": {
+   "R1": {
+    "n_reachable": 885,
+    "presence": 0.261,
+    "bearing": 0.1819,
+    "gap_ret": 0.0791,
+    "gap_ci95": [
+     0.0605,
+     0.0988
+    ],
+    "pnb_reachable": 70,
+    "fragment": 32,
+    "spurious": 38,
+    "pnb_unreachable": 0,
+    "n_unreachable": 7
+   },
+   "R3": {
+    "n_reachable": 885,
+    "presence": 0.3514,
+    "bearing": 0.2881,
+    "gap_ret": 0.0633,
+    "gap_ci95": [
+     0.0472,
+     0.0803
+    ],
+    "pnb_reachable": 56,
+    "fragment": 13,
+    "spurious": 43,
+    "pnb_unreachable": 1,
+    "n_unreachable": 7
+   }
+  },
+  "HY4c_reachable_verdict": "CONFIRMED",
+  "original_superseded": {
+   "R1_gap": 0.0785,
+   "R3_gap": 0.0639
+  }
+ },
+ "a6_3_strata_corrected": {
+  "metric_defect_confirmed": "A4.2 question_unit_bearing was any-fact-bearing = hit@10, mislabelled; corrected below",
+  "strata": {
+   "S=0": {
+    "n_questions": 1163,
+    "label": "registered",
+    "R0": {
+     "hit_at_10": 0.1488,
+     "question_unit_bearing": 0.0843,
+     "fact_level_bearing": 0.0813
+    },
+    "R1": {
+     "hit_at_10": 0.1728,
+     "question_unit_bearing": 0.1039,
+     "fact_level_bearing": 0.0988
+    },
+    "R2": {
+     "hit_at_10": 0.2236,
+     "question_unit_bearing": 0.1377,
+     "fact_level_bearing": 0.1239
+    },
+    "R3": {
+     "hit_at_10": 0.258,
+     "question_unit_bearing": 0.1754,
+     "fact_level_bearing": 0.1563
+    }
+   },
+   "S=1-2": {
+    "n_questions": 186,
+    "label": "registered",
+    "R0": {
+     "hit_at_10": 0.3925,
+     "question_unit_bearing": 0.2372,
+     "fact_level_bearing": 0.243
+    },
+    "R1": {
+     "hit_at_10": 0.457,
+     "question_unit_bearing": 0.2957,
+     "fact_level_bearing": 0.2791
+    },
+    "R2": {
+     "hit_at_10": 0.5645,
+     "question_unit_bearing": 0.3839,
+     "fact_level_bearing": 0.3655
+    },
+    "R3": {
+     "hit_at_10": 0.6183,
+     "question_unit_bearing": 0.4652,
+     "fact_level_bearing": 0.4578
+    }
+   },
+   "S>=3": {
+    "n_questions": 4,
+    "label": "registered",
+    "R0": {
+     "hit_at_10": 0.5,
+     "question_unit_bearing": 0.2917,
+     "fact_level_bearing": 0.3333
+    },
+    "R1": {
+     "hit_at_10": 0.75,
+     "question_unit_bearing": 0.2917,
+     "fact_level_bearing": 0.3333
+    },
+    "R2": {
+     "hit_at_10": 0.75,
+     "question_unit_bearing": 0.2917,
+     "fact_level_bearing": 0.3333
+    },
+    "R3": {
+     "hit_at_10": 0.5,
+     "question_unit_bearing": 0.4167,
+     "fact_level_bearing": 0.4444
+    }
+   },
+   "S>=1_post_hoc": {
+    "n_questions": 190,
+    "label": "post hoc pooled",
+    "R0": {
+     "hit_at_10": 0.3947,
+     "question_unit_bearing": 0.2383,
+     "fact_level_bearing": 0.2446
+    },
+    "R1": {
+     "hit_at_10": 0.4632,
+     "question_unit_bearing": 0.2956,
+     "fact_level_bearing": 0.2801
+    },
+    "R2": {
+     "hit_at_10": 0.5684,
+     "question_unit_bearing": 0.3819,
+     "fact_level_bearing": 0.3649
+    },
+    "R3": {
+     "hit_at_10": 0.6158,
+     "question_unit_bearing": 0.4642,
+     "fact_level_bearing": 0.4576
+    }
+   }
+  }
+ },
+ "a6_5_oracle_audit": {
+  "unanswerable_oracle_context": "empty: no key facts, hence no evidence-sentence blocks; prompt contains rules+question only. Oracle abstention not reported.",
+  "abstention_R3_contexts": {
+   "ft": "1/12",
+   "base": "11/12"
+  },
+  "oracle_miss_audit": {
+   "ft": {
+    "total_misses": 12,
+    "audited": 10,
+    "classes": {
+     "omission": 7,
+     "other": 2,
+     "scorer_miss": 1
+    },
+    "items": [
+     {
+      "fact_id": "h73#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h43#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h27#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h57#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h74#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h66#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h53#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h70#0",
+      "class": "other",
+      "verbatim_token_recall": 0.5
+     },
+     {
+      "fact_id": "h82#0",
+      "class": "other",
+      "verbatim_token_recall": 0.333
+     },
+     {
+      "fact_id": "h83#0",
+      "class": "scorer_miss",
+      "verbatim_token_recall": 0.833
+     }
+    ]
+   },
+   "base": {
+    "total_misses": 8,
+    "audited": 8,
+    "classes": {
+     "other": 4,
+     "scorer_miss": 2,
+     "omission": 2
+    },
+    "items": [
+     {
+      "fact_id": "h72#0",
+      "class": "other",
+      "verbatim_token_recall": 0.5
+     },
+     {
+      "fact_id": "h94#0",
+      "class": "scorer_miss",
+      "verbatim_token_recall": 1.0
+     },
+     {
+      "fact_id": "h74#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.2
+     },
+     {
+      "fact_id": "h43#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h83#0",
+      "class": "scorer_miss",
+      "verbatim_token_recall": 0.833
+     },
+     {
+      "fact_id": "h13#0",
+      "class": "other",
+      "verbatim_token_recall": 0.5
+     },
+     {
+      "fact_id": "h82#0",
+      "class": "other",
+      "verbatim_token_recall": 0.333
+     },
+     {
+      "fact_id": "h70#0",
+      "class": "other",
+      "verbatim_token_recall": 0.5
+     }
+    ]
+   },
+   "qwen": {
+    "total_misses": 5,
+    "audited": 5,
+    "classes": {
+     "other": 2,
+     "omission": 2,
+     "scorer_miss": 1
+    },
+    "items": [
+     {
+      "fact_id": "h13#0",
+      "class": "other",
+      "verbatim_token_recall": 0.5
+     },
+     {
+      "fact_id": "h35#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h59#0",
+      "class": "scorer_miss",
+      "verbatim_token_recall": 1.0
+     },
+     {
+      "fact_id": "h73#0",
+      "class": "omission",
+      "verbatim_token_recall": 0.0
+     },
+     {
+      "fact_id": "h82#0",
+      "class": "other",
+      "verbatim_token_recall": 0.333
+     }
+    ]
+   }
+  }
+ },
+ "a6_4_fragment_spurious": {
+  "hold": {
+   "R0": {
+    "n_facts": 85,
+    "presence": 71,
+    "bearing": 53,
+    "gap_facts": 18,
+    "pnb": 18,
+    "fragment": 7,
+    "spurious": 11,
+    "gap_rate": 0.2118
+   },
+   "R1": {
+    "n_facts": 85,
+    "presence": 76,
+    "bearing": 62,
+    "gap_facts": 14,
+    "pnb": 14,
+    "fragment": 6,
+    "spurious": 8,
+    "gap_rate": 0.1647
+   },
+   "R2": {
+    "n_facts": 85,
+    "presence": 82,
+    "bearing": 71,
+    "gap_facts": 11,
+    "pnb": 11,
+    "fragment": 7,
+    "spurious": 4,
+    "gap_rate": 0.1294
+   },
+   "R3": {
+    "n_facts": 85,
+    "presence": 82,
+    "bearing": 77,
+    "gap_facts": 5,
+    "pnb": 5,
+    "fragment": 0,
+    "spurious": 5,
+    "gap_rate": 0.0588
+   }
+  },
+  "qasper_fragment_only_gap": {
+   "R1": {
+    "fragment_pnb": 32,
+    "n": 892,
+    "rate": 0.0359,
+    "ci95": [
+     0.0239,
+     0.0491
+    ]
+   },
+   "R3": {
+    "fragment_pnb": 13,
+    "n": 892,
+    "rate": 0.0146,
+    "ci95": [
+     0.0076,
+     0.0228
+    ]
+   }
+  },
+  "method": "HOLD fragment: accept match in retrieved same-paper chunk sharing >=40-char normalized substring with evidence sentence; spurious otherwise. QASPER fragment-only gap = fragment PNB / n with bootstrap CI."
+ }
+}

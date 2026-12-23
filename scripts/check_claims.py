@@ -21,6 +21,8 @@ FORBIDDEN = [
     ),
     (r"85% headroom", "oracle is a coverability bound, not headroom (Claude 2026-12-24)"),
     (r"headroom of 85", "oracle is a coverability bound, not headroom"),
+    (r"cut sentences explain the gap", "gap statements carry fragment/spurious split (A6)"),
+    (r"q-bearing", "bearing never labels a hit@10 number (A6.3)"),
 ]
 ORACLE_POOL_SENTENCE = "pool@100 = 0.345"
 RESULT_CLAIM = re.compile(r"recall@10\s*(of|is|=|:)?\s*0\.\d+", re.IGNORECASE)
@@ -48,6 +50,13 @@ def main() -> int:
                 problems.append(
                     f"{path.name}: oracle mention without pool@100 = 0.345 sentence in same paragraph"
                 )
+    for path in [ROOT / "README.md", ROOT / "docs" / "FACTS.md"]:
+        text = path.read_text(encoding="utf-8")
+        for para in re.split(r"\n\s*\n", text):
+            if re.search(r"HY4c|gap 0\.0(785|791|639|633)", para) and not (
+                "fragment" in para.lower() and "spurious" in para.lower()
+            ):
+                problems.append(f"{path.name}: gap statement without fragment/spurious split")
     for needle in ("sealed pool", "deep-fused pool"):
         if needle not in facts.lower():
             problems.append(f"FACTS.md: missing pool construction: {needle}")

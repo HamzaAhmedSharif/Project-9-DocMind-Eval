@@ -113,12 +113,7 @@ Source: reports/A4-1-headroom.md, reports/A4-1-summary.json.
 
 ## A4.2/A4.3/A4.5 + A5 (sealed 2026-12-24)
 
-A4.2 specificity: S=0 n=1163 R3 q-bearing 0.2580;
-S=1-2 n=186 0.6183; S>=3 n=4 0.5000 (unstable).
-A4.3 HY4c CONFIRMED: subset 892 q, R1 presence 0.2601
-bearing 0.1816 gap 0.0785 CI [0.060, 0.098], PNB 70
-(fragment 32, spurious 38); R3 gap 0.0639, PNB 57
-(fragment 13, spurious 44). Offset audit chunks 100/100;
+A4.2/A6.3 specificity corrected (A4.2 q-bearing was hit@10): S=0 n=1163 R3 hit@10 0.2580 q-bearing 0.1754; S=1-2 n=186 hit@10 0.6183 q-bearing 0.4652. HY4c reachable-only CONFIRMED gap 0.0791 CI [0.0605, 0.0988] PNB 70 (fragment 32, spurious 38); R3 gap 0.0633 (fragment 13, spurious 43); original superseded. Offset audit chunks 100/100;
 evidence 47/50 exactly once, 3 absent (disclosed).
 A4.5 HOLD oracle ceiling (may be easier than real use;
 pool@100 = 0.345 beside oracle mentions per claims rule):
@@ -127,7 +122,7 @@ A5 scale curve descriptive: R3 q-bearing N=1 0.6868,
 4 0.5524, 16 0.4241, 24 0.3864, 64 0.3241, 207 0.2536,
 414 0.2159; R0 0.5652 to 0.1060. Non-increasing in N.
 Sources: reports/A4-2-3-specificity-hy4c.md,
-reports/A4-5-hold-oracle.md, reports/A5-scale-curve.md
+reports/A4-5-hold-oracle.md, reports/A5-scale-curve.md, reports/A6-corrections.md
 and matching summary JSONs.
 
 ## Forbidden claims (claims check enforces)
