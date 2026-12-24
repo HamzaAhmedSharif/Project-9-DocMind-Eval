@@ -1,3 +1,9 @@
+> RETIRED DRAFT (2026-12-24, P0 gate 7): this draft never
+> locked and contradicts the locked protocol in places
+> (HY2 definition, num_ctx, R2 sparse stage). The binding
+> pre-registration is evaluation/PREREG.md plus addenda
+> A1-A7 in evaluation/. Kept for history only; do not cite.
+
 # P9 Pre-registration (DRAFT — locks before the first run)
 
 Status: DRAFT. Binds when Hamza confirms the lock and this file's

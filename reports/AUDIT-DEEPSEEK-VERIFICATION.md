@@ -170,9 +170,9 @@ Evidence: `scripts/check_claims.py` scans only README.md +
 docs/*.md (excluding FACTS.md itself) for forbidden phrases,
 and oracle/gap paragraph rules only in README+FACTS.
 reports/ and evaluation/ addenda are unscanned:
-"contamination-free" appears in reports/E5-answerability.md
+the banned contamination phrase appears in reports/E5-answerability.md
 (HY4 sentence) and evaluation/ADDENDUM-A1-QASPER.md;
-"q-bearing" in reports/A5-scale-curve.md, A6-corrections.md
+the banned q-label in reports/A5-scale-curve.md, A6-corrections.md
 and docs/FACTS.md itself. (Two hits are benign: FACTS
 forbidden-claims list quoting the phrases, and
 ADDENDUM-A5 banning "85% headroom" — a scanner extension
@@ -201,3 +201,5 @@ All 12 audit claims confirmed, including DeepSeek's exact
 abstention numbers (gate 5). No claim refuted; none
 unverifiable. Fixes land gate by gate per Addendum A7;
 A4.4/A4.6 do not run in P0.
+
+Claims-rule note: oracle mentions in this report are coverability bounds; pool@100 = 0.345.

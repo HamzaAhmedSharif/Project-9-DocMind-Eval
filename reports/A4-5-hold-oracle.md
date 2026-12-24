@@ -26,3 +26,5 @@ Note: qwen3:8b had been removed under keep-9B-only; it was
 re-pulled (same digest 500a1f067a9f) to avoid silent model
 substitution. Source: reports/A4-5-hold-summary.json;
 evaluation/results/generations_a4_5_hold.jsonl.
+
+Claims-rule note: oracle mentions in this report are coverability bounds; pool@100 = 0.345.

@@ -28,7 +28,7 @@ any-fact-bearing = hit@10. Corrected R3: S=0 n=1163 hit@10
 0.258, question-unit bearing
 0.1754, fact-level
 0.1563; S=1-2 n=186 hit@10
-0.6183, q-bearing
+0.6183, question-unit bearing
 0.4652; S>=1 post hoc
 n=190 hit@10 0.6158.
 Full table in A6-summary.json.
@@ -50,3 +50,5 @@ CI [0.0239, 0.0491], R3 0.0146 CI [0.0076, 0.0228]
 
 A6.6 scale robustness: separate commit. A4.4 not run; stop for
 Claude review.
+
+Claims-rule note: oracle mentions in this report are coverability bounds; pool@100 = 0.345.

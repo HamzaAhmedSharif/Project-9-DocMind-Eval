@@ -32,7 +32,7 @@ hypotheses (exploratory comparison, not a pre-registered finding).
 ## Hypotheses
 - **HY4 CONFIRMED**: Gap_ret at R1 = 0.165, CI [0.072, 0.265]
   (>= 0.05 floor, lower bound > 0). The presence-bearing gap is
-  real on contamination-free papers.
+  real on post-cutoff papers.
 - **HY2 CONFIRMED**: closed-book base coverage control 5/26 =
   0.192 vs HOLD 1/85 = 0.012, diff +0.181, CI [0.030, 0.335]
   (>= 0.10 floor). The Transformer paper is partly in memory;

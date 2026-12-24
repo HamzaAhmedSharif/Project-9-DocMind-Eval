@@ -62,3 +62,5 @@ permits far more than retrieval finds. On HOLD R3 the oracle
 is 1.0000 and achieved 0.9059, so headroom there is small.
 Summary: reports/A4-1-summary.json (ledger-hashed).
 Runner: scripts/run_a4_1_headroom.py.
+
+Claims-rule note: oracle mentions in this report are coverability bounds; pool@100 = 0.345.

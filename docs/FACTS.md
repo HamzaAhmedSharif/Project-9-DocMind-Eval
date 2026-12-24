@@ -117,12 +117,12 @@ Source: reports/A4-1-headroom.md, reports/A4-1-summary.json.
 
 ## A4.2/A4.3/A4.5 + A5 (sealed 2026-12-24)
 
-A4.2/A6.3 specificity corrected (A4.2 q-bearing was hit@10): S=0 n=1163 R3 hit@10 0.2580 q-bearing 0.1754; S=1-2 n=186 hit@10 0.6183 q-bearing 0.4652. HY4c reachable-only CONFIRMED gap 0.0791 CI [0.0605, 0.0988] PNB 70 (fragment 32, spurious 38); R3 gap 0.0633 (fragment 13, spurious 43); original superseded. Offset audit chunks 100/100;
+A4.2/A6.3 specificity corrected (A4.2 question-unit bearing was hit@10): S=0 n=1163 R3 hit@10 0.2580 question-unit bearing 0.1754; S=1-2 n=186 hit@10 0.6183 question-unit bearing 0.4652. HY4c reachable-only CONFIRMED gap 0.0791 CI [0.0605, 0.0988] PNB 70 (fragment 32, spurious 38); R3 gap 0.0633 (fragment 13, spurious 43); original superseded. Offset audit chunks 100/100;
 evidence 47/50 exactly once, 3 absent (disclosed).
 A4.5 HOLD oracle ceiling (may be easier than real use;
 pool@100 = 0.345 beside oracle mentions per claims rule):
 FT 73/85, base 77/85, qwen3:8b 80/85; determinism 20/20.
-A5 scale curve descriptive: R3 q-bearing N=1 0.6868,
+A5 scale curve descriptive: R3 question-unit bearing N=1 0.6868,
 4 0.5524, 16 0.4241, 24 0.3864, 64 0.3241, 207 0.2536,
 414 0.2159; R0 0.5652 to 0.1060. Non-increasing in N.
 Sources: reports/A4-2-3-specificity-hy4c.md,

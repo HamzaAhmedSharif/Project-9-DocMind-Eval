@@ -42,3 +42,19 @@ these factual amendments, recorded here instead of a Claude v1.1:
 5. Generator arms approved (docmind-ft q8_0 + matched base q8_0;
    registry pull of the base tag approved, ~3.4 GB, at E5 prep).
    RAGAS local-judge sample approved. Groq arm: default no.
+
+## Addenda approvals A1-A7 (appended 2026-12-24, P0 gate 7)
+
+Recorded here so approvals live in one place; each addendum
+was committed before its results existed.
+
+- A1 QASPER replication: approved Hamza 2026-12-21, commit 3026b75.
+- A2 quality ladder: approved Hamza 2026-12-21, commit c4555fc.
+- A3 architecture ladder: approved Hamza 2026-12-21, commit 7c0f342.
+- A4 v2 closing program: approved Hamza 2026-12-24 Class C, commit 7b231b3.
+- A5 corpus-scale curve: approved Hamza 2026-12-24 Class C, commit 1afc6e3.
+- A6 corrections: approved Hamza 2026-12-24 Class C, commit f368815.
+- A7 measurement-bug exception: approved Hamza 2026-12-24 Class C,
+  commit 16d291e; P0 execution authorized by Hamza 2026-12-24
+  ("Proceed with P0 execution in Project-9 repo despite the check").
+  A4.4/A4.6 remain after P0 sealed + CI green; not run in P0.

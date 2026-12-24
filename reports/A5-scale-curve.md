@@ -7,7 +7,7 @@ retrieval (retrieval half of A4.6, labels separate);
 N=414 is sealed global and reproduces it (R0 0.106,
 R3 0.216 question-unit bearing).
 
-| N papers | R0 q-bearing | R3 q-bearing | R0 fact | R3 fact | R3 hit@10 | R3-R0 |
+| N papers | R0 question-unit bearing | R3 question-unit bearing | R0 fact | R3 fact | R3 hit@10 | R3-R0 |
 |---|---|---|---|---|---|---|
 | 1 | 0.5652 | 0.6868 | 0.5486 | 0.6546 | 0.8692 | +0.1216 |
 | 4 | 0.4006 | 0.5524 | 0.3960 | 0.5250 | 0.7295 | +0.1518 |

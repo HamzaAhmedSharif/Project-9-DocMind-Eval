@@ -119,7 +119,7 @@ evaluation chapter)** → Project 10 capstone.
 
 ```bash
 pip install pytest ruff
-python -m pytest && python scripts/check_claims.py && python scripts/make_figure.py
+python -m pytest && python scripts/check_claims.py && python scripts/ledger_check.py && python scripts/license_scan.py && python scripts/reproduce.py --check
 ```
 
 Tests, claims check, and figure regeneration run anywhere with
@@ -156,15 +156,28 @@ only 24 papers). Full report: reports/A3-architecture-ladder.md.
 
 ## Limitations
 
-1. HOLD's 85 facts resolve effects down to ~0.11; smaller effects
-   read as inconclusive, not absent — QASPER replication covers
-   retrieval effects, not generation.
-2. One corpus per set, one embedder, one reranker, 3B-class
+1. HOLD is 24 paper clusters / 85 facts: effects below ~0.11
+   read as inconclusive, not absent. Cluster bootstrap CIs
+   respect the 24-cluster structure; they cannot create
+   information the sample does not contain. QASPER replication
+   covers retrieval effects, not generation.
+2. Multiplicity: HY1-HY12 plus addenda A1-A6 test many
+   hypotheses with per-hypothesis floors/CIs and no family-wise
+   correction; read confirmed/refuted verdicts with that in
+   mind. Exploratory arms (qwen3:8b, sensitivities, A5 scale
+   curve) are labelled exploratory/descriptive and never select
+   or carry verdicts.
+3. One corpus per set, one embedder, one reranker, 3B-class
    generators; QASPER is a public benchmark and the embedding/
    reranker models may have been exposed to its source corpus.
-3. Human blind gap classification (25 cases) is prepared in
-   `reports/E5-gap-sheet.md` and pending; RAGAS was dropped as
-   unreliable, so no judge-based quality claim is made.
+   Abstention is descriptive on 12 absent HOLD + 4 control
+   questions (corrected 2026-12-24, see ERRATA.md).
+4. Human blind gap classification (25 cases) is prepared in
+   reports/E5-gap-sheet.md and pending; labels are kept outside
+   the repo. RAGAS was dropped as unreliable, so no judge-based
+   quality claim is made. Non-CC-BY evidence text is hash-only
+   in this repo (see License), so bearing cannot be recomputed
+   for those facts from the repo alone; sealed traces remain.
 
 ## License
 
