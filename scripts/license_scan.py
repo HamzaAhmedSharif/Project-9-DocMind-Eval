@@ -132,6 +132,11 @@ GRAM_HASHES = {
     "fe866ec43fe45a66569ebe75e1ae4d409ea7a18c6ce8be4146e4ff25d8374265",
     "ff16fc20e31d7452ea5798bcf46fb82a537a1e8b995b2a312ff073d1a1c59eae",
 }
+import json as _json
+
+_sh = ROOT / "evaluation/license_shingles.json"
+if _sh.exists():
+    GRAM_HASHES |= set(_json.loads(_sh.read_text(encoding="utf-8"))["hashes"])
 EXCLUDE_PREFIXES = ("evaluation/results/generations_",)
 BINARY_SUFFIXES = {".png", ".svg", ".pdf", ".pyc"}
 

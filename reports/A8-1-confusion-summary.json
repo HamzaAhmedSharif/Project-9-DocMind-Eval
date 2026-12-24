@@ -1,0 +1,78 @@
+{
+ "milestone": "A8.1 abstention confusion matrices, P8 primary rule",
+ "definition": "TP abstain+absent, FN answer+absent, FP abstain+answerable, TN answer+answerable",
+ "matrices": {
+  "ft_R1_hold": {
+   "TP": 11,
+   "FP": 5,
+   "FN": 1,
+   "TN": 79,
+   "correct_abstention_absent": "11/12",
+   "false_abstention_answerable": "5/84"
+  },
+  "ft_R3_hold": {
+   "TP": 11,
+   "FP": 2,
+   "FN": 1,
+   "TN": 82,
+   "correct_abstention_absent": "11/12",
+   "false_abstention_answerable": "2/84"
+  },
+  "base_R1_hold": {
+   "TP": 4,
+   "FP": 1,
+   "FN": 8,
+   "TN": 83,
+   "correct_abstention_absent": "4/12",
+   "false_abstention_answerable": "1/84"
+  },
+  "base_R3_hold": {
+   "TP": 5,
+   "FP": 0,
+   "FN": 7,
+   "TN": 84,
+   "correct_abstention_absent": "5/12",
+   "false_abstention_answerable": "0/84"
+  },
+  "qwen_R1_hold_answerable_only": {
+   "TP": 0,
+   "FP": 2,
+   "FN": 0,
+   "TN": 82,
+   "correct_abstention_absent": null,
+   "false_abstention_answerable": "2/84"
+  },
+  "qwen_R3_hold_answerable_only": {
+   "TP": 0,
+   "FP": 0,
+   "FN": 0,
+   "TN": 84,
+   "correct_abstention_absent": null,
+   "false_abstention_answerable": "0/84"
+  },
+  "ft_oracle_hold": {
+   "TP": 11,
+   "FP": 6,
+   "FN": 1,
+   "TN": 78,
+   "correct_abstention_absent": "11/12",
+   "false_abstention_answerable": "6/84"
+  },
+  "base_oracle_hold": {
+   "TP": 9,
+   "FP": 1,
+   "FN": 3,
+   "TN": 83,
+   "correct_abstention_absent": "9/12",
+   "false_abstention_answerable": "1/84"
+  },
+  "qwen_oracle_hold": {
+   "TP": 9,
+   "FP": 1,
+   "FN": 3,
+   "TN": 83,
+   "correct_abstention_absent": "9/12",
+   "false_abstention_answerable": "1/84"
+  }
+ }
+}

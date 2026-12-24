@@ -17,9 +17,14 @@ earlier commits still contain the former text. Sealed
 generation files (evaluation/results/generations_*.jsonl) are
 model outputs, hash-sealed, and may quote retrieved context;
 they are excluded from scripts/license_scan.py, whose scope
-(hashed 25-word grams from the known non-CC-BY evidence
-sentences, zero hits required in CI) is stated in that script.
+(hashed 25-word shingles of the full extracted text of the
+non-CC-BY papers (evaluation/license_shingles.json), zero hits required in CI) is stated in that script.
 
 The docmind-ft generator artifact derives from Llama 3.2 3B
 Instruct and carries the Llama 3.2 Community License; it is not
 distributed by this repository.
+
+Takedown/contact: open an issue on the GitHub repository
+(HamzaAhmedSharif/Project-9-DocMind-Eval) and the material
+will be reviewed promptly. Earlier commits contained short
+evidence sentences, as stated above; no history rewrite.
