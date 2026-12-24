@@ -9,7 +9,6 @@ import urllib.error
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
-
 import numpy as np
 
 REPO = Path(r"A:\HDD\Work\VS Code - Python\GitHub\Project-9-DocMind-Eval")
@@ -103,6 +102,7 @@ def generate(model, prompt):
             "model": model,
             "prompt": prompt,
             "stream": False,
+            "think": False,
             "options": {"temperature": 0, "seed": 20261211, "num_predict": 200, "num_ctx": 8192},
         }
     ).encode()
