@@ -1,0 +1,16 @@
+{
+ "reachable_questions": 885,
+ "contexts": 1770,
+ "group_counts": {
+  "neither": 1228,
+  "bearing": 416,
+  "fragment": 45,
+  "spurious": 81
+ },
+ "pnb_pairs_pooled": 126,
+ "context_rebuild_hash_identical": true,
+ "max_prompt_words": 1929,
+ "prompt_token_guard": "words*1.4 < 8192-250 for all",
+ "estimate_gens": 3540,
+ "estimate_hours_base2s_qwen4.6s": 3.25
+}

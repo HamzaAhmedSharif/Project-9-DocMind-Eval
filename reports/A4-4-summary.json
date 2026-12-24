@@ -1,0 +1,109 @@
+{
+ "milestone": "A4.4 HY5c reachable-only (A4 v2/A6.2/A8), stop for Claude review",
+ "preflight": {
+  "reachable_questions": 885,
+  "contexts": 1770,
+  "group_counts": {
+   "neither": 1228,
+   "bearing": 416,
+   "fragment": 45,
+   "spurious": 81
+  },
+  "pnb_pairs_pooled": 126,
+  "context_rebuild_hash_identical": true,
+  "max_prompt_words": 1929,
+  "prompt_token_guard": "words*1.4 < 8192-250 for all",
+  "estimate_gens": 3540,
+  "estimate_hours_base2s_qwen4.6s": 3.25
+ },
+ "determinism_base_20": 14,
+ "arms": {
+  "base": {
+   "label": "primary",
+   "groups": {
+    "bearing": {
+     "n_pairs": 416,
+     "answered": 265,
+     "answered_rate": 0.637,
+     "exact_rate": 0.4062
+    },
+    "fragment": {
+     "n_pairs": 45,
+     "answered": 24,
+     "answered_rate": 0.5333,
+     "exact_rate": 0.3778
+    },
+    "spurious": {
+     "n_pairs": 81,
+     "answered": 46,
+     "answered_rate": 0.5679,
+     "exact_rate": 0.5185
+    },
+    "neither": {
+     "n_pairs": 1228,
+     "answered": 40,
+     "answered_rate": 0.0326,
+     "exact_rate": 0.0016
+    }
+   },
+   "pnb_pairs": 126,
+   "bearing_minus_pnb": 0.0815,
+   "ci95": [
+    -0.0206,
+    0.1842
+   ],
+   "bearing_minus_fragment": 0.1037,
+   "fragment_ci95": [
+    -0.0477,
+    0.2546
+   ],
+   "max_prompt_eval_count": 3098
+  },
+  "qwen": {
+   "label": "exploratory",
+   "groups": {
+    "bearing": {
+     "n_pairs": 416,
+     "answered": 261,
+     "answered_rate": 0.6274,
+     "exact_rate": 0.3822
+    },
+    "fragment": {
+     "n_pairs": 45,
+     "answered": 22,
+     "answered_rate": 0.4889,
+     "exact_rate": 0.2889
+    },
+    "spurious": {
+     "n_pairs": 81,
+     "answered": 41,
+     "answered_rate": 0.5062,
+     "exact_rate": 0.4815
+    },
+    "neither": {
+     "n_pairs": 1228,
+     "answered": 32,
+     "answered_rate": 0.0261,
+     "exact_rate": 0.0008
+    }
+   },
+   "pnb_pairs": 126,
+   "bearing_minus_pnb": 0.1274,
+   "ci95": [
+    0.0137,
+    0.2411
+   ],
+   "bearing_minus_fragment": 0.1385,
+   "fragment_ci95": [
+    -0.0451,
+    0.3136
+   ],
+   "max_prompt_eval_count": 3151
+  }
+ },
+ "HY5c_verdict": "INCONCLUSIVE",
+ "title_rule_A8_3": {
+  "title": "Where RAG Loses the Answer",
+  "condition": "HY5c confirmed AND fragment gap>=0.05 CI lower>0"
+ }
+}
