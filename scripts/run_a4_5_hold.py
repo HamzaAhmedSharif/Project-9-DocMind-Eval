@@ -134,6 +134,11 @@ for n, (arm, model, r, prompt) in enumerate(jobs):
 spec = importlib.util.spec_from_file_location("p7s", REPO / "evaluation/frozen/p7_scoring.py")
 scoring = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(scoring)
+
+spec = importlib.util.spec_from_file_location("abst", REPO / "evaluation/abstention.py")
+abstention = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(abstention)
+is_abstention_primary = abstention.is_abstention_primary
 summary = {
     "milestone": "A4.5 HOLD oracle-context ceiling (Addendum A4 v2)",
     "label": "generator ceiling; oracle context may be easier than real use",
@@ -152,7 +157,7 @@ for arm, model_name in MODELS.items():
                 hits += int(any(re.search(p, ans, re.IGNORECASE) for p in fact["accept"] if p))
         else:
             n_absent += 1
-            abst_absent += int(scoring.is_abstention(done[(arm, r["id"])]["answer"]))
+            abst_absent += int(is_abstention_primary(done[(arm, r["id"])]["answer"]))
     summary["arms"][arm] = {
         "model": model_name,
         "answered_facts": f"{hits}/{total}",

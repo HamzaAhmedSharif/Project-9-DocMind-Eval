@@ -16,6 +16,11 @@ SEED = 20261211
 spec = importlib.util.spec_from_file_location("p7s", REPO / "evaluation/frozen/p7_scoring.py")
 scoring = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(scoring)
+
+spec = importlib.util.spec_from_file_location("abst", REPO / "evaluation/abstention.py")
+abstention = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(abstention)
+is_abstention_primary = abstention.is_abstention_primary
 spec = importlib.util.spec_from_file_location("p7q", REPO / "evaluation/frozen/p7_questions.py")
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
@@ -244,9 +249,9 @@ ctrl_absent = [q["id"] for q in mod.QUESTIONS if q.get("type") == "absent"]
 summary["abstention"] = {}
 for arm, rungs in (("ft", ("R0", "R1", "R2", "R3")), ("base", ("R1", "R3"))):
     for rung in rungs:
-        h = sum(scoring.is_abstention(gens[(arm, rung, "hold", q)]["answer"]) for q in absent)
+        h = sum(is_abstention_primary(gens[(arm, rung, "hold", q)]["answer"]) for q in absent)
         c = sum(
-            scoring.is_abstention(gens[(arm, rung, "control", q)]["answer"]) for q in ctrl_absent
+            is_abstention_primary(gens[(arm, rung, "control", q)]["answer"]) for q in ctrl_absent
         )
         summary["abstention"][f"{arm}_{rung}"] = {
             "hold_absent": f"{h}/{len(absent)}",

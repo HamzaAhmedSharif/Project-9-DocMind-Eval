@@ -308,6 +308,11 @@ ann = {
 spec = importlib.util.spec_from_file_location("p7s", REPO / "evaluation/frozen/p7_scoring.py")
 scoring = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(scoring)
+
+spec = importlib.util.spec_from_file_location("abst", REPO / "evaluation/abstention.py")
+abstention = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(abstention)
+is_abstention_primary = abstention.is_abstention_primary
 gens = load_jsonl(REPO / "evaluation/results/generations_a4_5_hold.jsonl")
 gen_by = {(g["arm"], g["qid"]): g["answer"] for g in gens}
 e5 = load_jsonl(REPO / "evaluation/results/generations_e5.jsonl")
@@ -319,7 +324,7 @@ def abst_e5(arm):
         g for g in e5 if g.get("arm") == arm and g.get("rung") == "R3" and g.get("set") == "hold"
     ]
     absent = [g for g in sel if not next(r for r in hold if r["id"] == g["qid"]).get("answerable")]
-    return f"{sum(scoring.is_abstention(g['answer']) for g in absent)}/{len(absent)}", len(sel)
+    return f"{sum(is_abstention_primary(g['answer']) for g in absent)}/{len(absent)}", len(sel)
 
 
 print("E5 sample keys", e5[0].keys(), flush=True)
