@@ -177,8 +177,8 @@
  "a6_5_oracle_audit": {
   "unanswerable_oracle_context": "empty: no key facts, hence no evidence-sentence blocks; prompt contains rules+question only. Oracle abstention not reported.",
   "abstention_R3_contexts": {
-   "ft": "1/12",
-   "base": "11/12"
+   "ft": "11/12",
+   "base": "5/12"
   },
   "oracle_miss_audit": {
    "ft": {
@@ -329,7 +329,8 @@
      }
     ]
    }
-  }
+  },
+  "abstention_correction": "A7 2026-12-24: see ERRATA.md"
  },
  "a6_4_fragment_spurious": {
   "hold": {

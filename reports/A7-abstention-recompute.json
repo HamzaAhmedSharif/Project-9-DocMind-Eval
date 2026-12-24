@@ -1,0 +1,42 @@
+{
+ "rule": "P8 is_abstention_primary vendored a6cd01a",
+ "e5": {
+  "ft_R0": {
+   "hold_absent": "11/12",
+   "control_absent": "4/4"
+  },
+  "ft_R1": {
+   "hold_absent": "11/12",
+   "control_absent": "4/4"
+  },
+  "ft_R2": {
+   "hold_absent": "11/12",
+   "control_absent": "4/4"
+  },
+  "ft_R3": {
+   "hold_absent": "11/12",
+   "control_absent": "4/4"
+  },
+  "base_R1": {
+   "hold_absent": "4/12",
+   "control_absent": "3/4"
+  },
+  "base_R3": {
+   "hold_absent": "5/12",
+   "control_absent": "3/4"
+  }
+ },
+ "a4_5": {
+  "ft": "11/12",
+  "base": "9/12",
+  "qwen": "9/12"
+ },
+ "a6_5_r3_contexts": {
+  "ft": "11/12",
+  "base": "5/12"
+ },
+ "superseded_banned_matcher": {
+  "e5": "ft 1/12 hold 0/4 control all rungs; base_R1 9/12 4/4; base_R3 11/12 4/4",
+  "a4_5": "ft 0/12, base 10/12, qwen 10/12"
+ }
+}

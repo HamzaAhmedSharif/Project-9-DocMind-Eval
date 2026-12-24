@@ -35,7 +35,9 @@ Full table in A6-summary.json.
 
 ## A6.5 oracle audit
 Unanswerable oracle context empty (no key facts); abstention
-reported R3 contexts only: FT 1/12, base 11/12. Oracle misses:
+reported R3 contexts only: FT 1/12, base 11/12. † SUPERSEDED
+2026-12-24 (A7, banned matcher): corrected FT 11/12, base
+5/12. See ERRATA.md. Oracle misses:
 FT 12 (audited 10: omission 7, other 2, scorer miss 1), base 8
 (audited 8: other 4, scorer miss 2, omission 2), qwen 5
 (other 2, omission 2, scorer miss 1).

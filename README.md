@@ -8,6 +8,16 @@ ladder) and, at scale on QASPER, by +0.041 and +0.044 with tight
 confidence intervals; the fine-tuned 3B generator, not retrieval,
 is then the binding constraint.
 
+## Corrections
+
+2026-12-24 (Addendum A7, ERRATA.md): abstention numbers in
+E5/A4.5/A6.5 were first computed with a banned phrase matcher
+and are corrected from the same sealed generations. Corrected:
+the fine-tuned generator abstains on 11/12 absent HOLD
+questions at every rung (base 4/12 at R1, 5/12 at R3) — the
+opposite direction from the superseded values. No hypothesis
+verdict changes.
+
 ![Ladder figure](docs/figure-ladder.svg)
 
 ## Three numbers

@@ -21,11 +21,14 @@ this repo. Root cause: the ban was documented/tested for
 importability, never enforced on the call path; the three
 scoring scripts loaded the frozen P7 module for `clean()` and
 reused its `is_abstention` from the same module.
-DeepSeek's claimed reversal (FT HOLD absent 11/12 not 1/12,
-control 4/4 not 0/4; base R1 4/12 R3 5/12 not 9/11; A4.5
-FT/base/qwen 11/9/9 of 12 not 0/10/10) is NOT trusted here;
-gate 5 recomputes from sealed generations only and this
-report is updated with the literal result.
+DeepSeek's claimed reversal was reproduced exactly in gate 5
+(scripts/recompute_abstention_a7.py, sealed generations only,
+rule committed a6cd01a before recompute): FT HOLD absent
+11/12 at R0-R3, control 4/4; base R1 4/12, R3 5/12, control
+3/4; A4.5 FT/base/qwen 11/9/9 of 12. The banned matcher
+reproduces the originally published numbers on the same
+inputs, proving the defect was the rule, not the data.
+Claim CONFIRMED in full; correction in ERRATA.md.
 
 ## 2. Dependency census — everything touching is_abstention
 
@@ -194,9 +197,7 @@ path/dependency limits disclosed, not silently rewritten).
 
 ## Summary
 
-All 12 audit claims confirmed as defects or risks, with the
-abstention numeric reversal pending independent recompute in
-gate 5 (code path confirmed here). No claim refuted yet;
-none unverifiable except DeepSeek's exact numbers until
-gate 5. Fixes land gate by gate per Addendum A7; A4.4/A4.6
-do not run in P0.
+All 12 audit claims confirmed, including DeepSeek's exact
+abstention numbers (gate 5). No claim refuted; none
+unverifiable. Fixes land gate by gate per Addendum A7;
+A4.4/A4.6 do not run in P0.

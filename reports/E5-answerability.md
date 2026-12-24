@@ -46,7 +46,13 @@ hypotheses (exploratory comparison, not a pre-registered finding).
 FT: HOLD 1/12 and control 0/4 at every rung — the fine-tune
 almost never abstains. Base: HOLD 9/12 (R1), 11/12 (R3), control
 4/4 both. This is the sharpest FT-vs-base contrast in E5 and
-matches P6/P7's corrected abstention history.
+matches P6/P7's corrected abstention history. † SUPERSEDED
+2026-12-24 (A7): those values used the banned P7 matcher.
+Corrected with the P8 primary rule from the same sealed
+generations: FT HOLD 11/12 and control 4/4 at every rung;
+base HOLD 4/12 (R1), 5/12 (R3), control 3/4. The contrast
+reverses: the fine-tune abstains far more than base. See
+ERRATA.md.
 
 ## Control answered (26 doc facts)
 FT R0 19/26, R1 24/26, R2 23/26, R3 18/26; base R1 25/26,

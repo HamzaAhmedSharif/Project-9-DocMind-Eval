@@ -46,7 +46,11 @@ HY6 not run: E6 trigger did not fire (7 questions < 8).
 
 Generators on identical contexts: base llama3.2:3b answered
 66/85 (R1), 69/85 (R3); fine-tuned 58/85, 63/85. FT abstention
-on absent HOLD questions 1/12; base 9/12 (R1), 11/12 (R3).
+on absent HOLD questions 11/12 at every rung, control 4/4;
+base 4/12 (R1), 5/12 (R3), control 3/4 (A7 correction
+2026-12-24, P8 primary rule; superseded banned-matcher values
+FT 1/12, base 9/11 in ERRATA.md). A4.5 absent abstention
+corrected: FT 11/12, base 9/12, qwen 9/12.
 Exploratory post-hoc qwen3:8b arm: 66/85 (R1), 72/85 (R3) —
 labelled exploratory, never a verdict
 (reports/E5-qwen-exploratory.md).

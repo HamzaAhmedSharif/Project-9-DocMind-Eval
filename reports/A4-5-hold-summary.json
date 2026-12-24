@@ -8,19 +8,20 @@
    "model": "docmind-ft",
    "answered_facts": "73/85",
    "answered_rate": 0.8588,
-   "abstention_absent": "0/12"
+   "abstention_absent": "11/12"
   },
   "base": {
    "model": "llama3.2:3b-instruct-q8_0",
    "answered_facts": "77/85",
    "answered_rate": 0.9059,
-   "abstention_absent": "10/12"
+   "abstention_absent": "9/12"
   },
   "qwen": {
    "model": "qwen3:8b",
    "answered_facts": "80/85",
    "answered_rate": 0.9412,
-   "abstention_absent": "10/12"
+   "abstention_absent": "9/12"
   }
- }
+ },
+ "abstention_correction": "A7 2026-12-24: P8 primary rule; see ERRATA.md"
 }
