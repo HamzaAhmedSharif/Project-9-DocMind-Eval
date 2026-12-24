@@ -27,7 +27,7 @@ def append(milestone, rel_file, note="", version="", supersedes=""):
         "ts": datetime.now(timezone.utc).isoformat(),
         "milestone": milestone,
         "file": rel_file,
-        "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
+        "sha256": ledger_check.canonical_hash(target, rel_file),
         "schema": 2,
         "prev_hash": prev,
     }

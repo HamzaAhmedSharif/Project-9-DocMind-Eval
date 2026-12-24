@@ -29,6 +29,16 @@ LEGACY_OPTIONAL = {"rung", "set", "summary", "n_generations", "version", "note",
 SCHEMA2_EXTRA = {"schema", "prev_hash", "entry_hash"}
 
 
+def canonical_hash(target: Path, rel: str) -> str:
+    """Hash git-blob bytes: LF-normalized except -text paths
+    (*.jsonl, evaluation/frozen/* per .gitattributes), so a
+    Windows CRLF checkout and a Linux CI checkout agree."""
+    data = target.read_bytes()
+    if not (rel.endswith(".jsonl") or rel.startswith("evaluation/frozen/")):
+        data = data.replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
+
+
 def entry_hash(row: dict) -> str:
     body = {k: v for k, v in row.items() if k != "entry_hash"}
     canonical = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
@@ -102,7 +112,7 @@ def check(path: Path) -> list:
         target = root / rel
         if not target.is_file():
             problems.append(f"line {i}: ledgered file missing: {rel}")
-        elif hashlib.sha256(target.read_bytes()).hexdigest() != row.get("sha256"):
+        elif canonical_hash(target, rel) != row.get("sha256"):
             problems.append(f"line {i}: sha256 mismatch for latest entry of {rel}")
     return problems
 
