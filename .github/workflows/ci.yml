@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install ruff
+      - run: pip install ruff==0.17.5
       - run: ruff check .
       - run: ruff format --check .
   test:
@@ -28,3 +28,4 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - run: python -m pytest -q
       - run: python scripts/check_claims.py
+      - run: python scripts/ledger_check.py

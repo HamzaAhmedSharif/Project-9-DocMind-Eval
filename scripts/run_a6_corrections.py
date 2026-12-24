@@ -330,7 +330,7 @@ a65 = {
 for arm in ("ft", "base"):
     try:
         a65["abstention_R3_contexts"][arm] = abst_e5(arm)[0]
-    except Exception as ex:
+    except (KeyError, StopIteration, ValueError) as ex:
         a65["abstention_R3_contexts"][arm] = f"unavailable: {ex}"
 # oracle misses audit
 misses = {}
