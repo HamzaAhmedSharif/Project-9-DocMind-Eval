@@ -29,3 +29,4 @@ jobs:
       - run: python -m pytest -q
       - run: python scripts/check_claims.py
       - run: python scripts/ledger_check.py
+      - run: python scripts/license_scan.py

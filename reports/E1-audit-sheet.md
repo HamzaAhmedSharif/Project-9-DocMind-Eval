@@ -14,7 +14,7 @@ Good result: at least 18 of 20 right. Reply with the numbers you marked wrong (o
 
 ## 3. h18#0 (paper 2601.00223, page 2)
 - Verbatim fact: 1,400 pairwise judgments
-- Evidence sentence: a single evaluation run requires approximately 70 × 20 = 1,400 pairwise judgments per candidate model (linear in the number of evaluated models), making the benchmark practical for iterative fine-tuning.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h18#0; sha256 a578780c46866b1779597e3792669ab63e87552f6545249035c6ec3b752d850a]
 - Your mark: [ ] right  [ ] wrong
 
 ## 4. h49#0 (paper 2601.02412, page 2)
@@ -29,17 +29,17 @@ Good result: at least 18 of 20 right. Reply with the numbers you marked wrong (o
 
 ## 6. h63#0 (paper 2603.04404, page 1)
 - Verbatim fact: ratings < 2.0
-- Evidence sentence: the analysis uncovers a stark ”operational-perception disconnect” for egyptair: despite reported operational improvements, passenger satisfaction plummeted post-2022 (ratings < 2.0).
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h63#0; sha256 c2c92e24d325a5386a77d0f59d6652f6384e6c55598b76808d730eac9e1bc2b6]
 - Your mark: [ ] right  [ ] wrong
 
 ## 7. h64#0 (paper 2603.04404, page 1)
 - Verbatim fact: TripAdvisor reviews
-- Evidence sentence: analyzing over 16,000 tripadvisor reviews for egyptair and emirates (2016–2025), the study utilizes a multi-stage pipeline to categorize 36 specific service issues.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h61#0; sha256 3ebab65dfe02a8bcf62d5e1124dedffeb996ea88fc45851e28e26cc4a670d716]
 - Your mark: [ ] right  [ ] wrong
 
 ## 8. h22#0 (paper 2601.00224, page 4)
 - Verbatim fact: over 5,000 customer support agents
-- Evidence sentence: large-scale evidence reports sizable productivity gains: a field experiment with over 5,000 customer support agents found a 15% average increase, with the largest gains for less experienced workers (brynjolfsson et al. 2025).
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h22#0; sha256 daa8c1333478b6d8a05647a7a54a31c36a4bd3988b817b33ce54b4b2df618c40]
 - Your mark: [ ] right  [ ] wrong
 
 ## 9. h35#0 (paper 2601.00912, page 1)
@@ -69,7 +69,7 @@ Good result: at least 18 of 20 right. Reply with the numbers you marked wrong (o
 
 ## 14. h55#0 (paper 2601.01118, page 2)
 - Verbatim fact: balance retrieval effectiveness and efficiency
-- Evidence sentence: it incorporates a two- stage retriever to balance retrieval effectiveness and efficiency in our large-scale setting.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h55#0; sha256 b5310dc09299b18486c3dd6c9fc1c9c60ddcf08f8a6178ed27d066fb04ba3c6c]
 - Your mark: [ ] right  [ ] wrong
 
 ## 15. h95#0 (paper 2601.00915, page 1)
@@ -84,17 +84,17 @@ Good result: at least 18 of 20 right. Reply with the numbers you marked wrong (o
 
 ## 17. h57#0 (paper 2601.01448, page 1)
 - Verbatim fact: continuous transition from positive to negative
-- Evidence sentence: instead of relying on negative samples drawn from the existing item pool, we aim to model a continuous transition from positive to negative samples to address these limita- tions.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h57#0; sha256 cbf68bdfa907c921c6d5d8e61c600be3308b7343dc16026f4081721bdb1c11eb]
 - Your mark: [ ] right  [ ] wrong
 
 ## 18. h82#0 (paper 2601.00175, page 1)
 - Verbatim fact: 54,365 patients
-- Evidence sentence: results: the final cohorts included 54,365 patients for the 1-year prediction and 43,743 for the 2- year prediction.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h82#0; sha256 b82e712d4e875251c46b2d9260d6bb6746c42a8fc6bb6b4a12a946e3c3fb7b4e]
 - Your mark: [ ] right  [ ] wrong
 
 ## 19. h13#0 (paper 2601.00216, page 1)
 - Verbatim fact: PICO framework
-- Evidence sentence: we present sr-rag, an ebm-adapted graphrag framework that integrates the pico framework into knowledge graph construction and retrieval, and proposes bayesian evidence tier reranking (betr) to calibrate ranking scores by evidence grade with- out predefined weights.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h13#0; sha256 9b507926fcd773f761b2ce91e20e3fe00f77ac3af3bf03dd46bb613d6133cce7]
 - Your mark: [ ] right  [ ] wrong
 
 ## 20. h50#0 (paper 2601.02412, page 8)

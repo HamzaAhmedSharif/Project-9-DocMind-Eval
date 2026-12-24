@@ -169,7 +169,15 @@ only 24 papers). Full report: reports/A3-architecture-ladder.md.
 ## License
 
 MIT for code (see LICENSE/NOTICE). Corpus papers remain under
-their own licenses (14× CC BY 4.0, 10× arXiv non-exclusive);
-PDFs and chunk text are not redistributed in this repo, except
-the single CC BY worked example with attribution. QASPER data is
-not redistributed; traces carry IDs, scores, and flags only.
+their own licenses (14 CC BY 4.0, 10 arXiv non-exclusive).
+Exact claim, verified by scripts/license_scan.py in CI: no
+committed file outside the sealed generation outputs contains
+a run of 25 or more contiguous words from a non-CC-BY paper's
+known evidence sentences; non-CC-BY evidence rows carry
+SHA-256 hashes instead of text (2026-12-24; earlier commits
+were not rewritten). CC BY evidence sentences (50 rows) are
+retained with attribution in docs/ATTRIBUTION.md, plus the
+single CC BY worked example. Sealed generation files are
+model outputs and may quote context; they are hash-sealed and
+excluded from the scan, as disclosed in NOTICE. QASPER data
+is not redistributed; traces carry IDs, scores, and flags.

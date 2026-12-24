@@ -20,14 +20,14 @@ For each case write your label. Evidence sentence and gold fact are shown; wheth
 ## Case 3 (R3 h21 fact 0)
 - Question: What does the Q* verification mechanism do to check whether generated code matches the user query?
 - Gold fact: reverse translating generated code
-- Evidence sentence: q* performs semantic verification by reverse translating generated code back into natural language to assess alignment with the original query.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h21#0; sha256 6a0e6b642ef9b0300d54ee63f493af7bfeac95f333b0b1b74fa4805ee5b06bec]
 - Model answer: The Q* verification mechanism checks whether generated code matches the user query by translating the generated code back into a natural language query and comparing it with the original query to assess their semantic alignment [c1]. This process involves two stages: reverse translation and semantic matching [c2].
 - Your label: 
 
 ## Case 4 (R3 h59 fact 0)
 - Question: Why does ADAR generate negative samples instead of drawing them from the item pool?
 - Gold fact: lack fine-grained control
-- Evidence sentence: second, existing methods lack fine-grained control in the negative sampling process.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h59#0; sha256 578118ffad70c7aaef5f93f06240dfc6662e9e19386def081d614aa4bd2006b7]
 - Model answer: ADAR generates negative samples instead of drawing them from the item pool because it aims to model the degradation of positive samples through a diffusion process, allowing for fine-grained control over sample hardness [c10]. This approach enables the generation of informative and challenging negative samples that can enhance the performance of recommendation models [c9].
 - Your label: 
 
@@ -83,14 +83,14 @@ For each case write your label. Evidence sentence and gold fact are shown; wheth
 ## Case 12 (R1 h62 fact 0)
 - Question: How many specific service issues does the pipeline categorize?
 - Gold fact: 36 specific service issues
-- Evidence sentence: analyzing over 16,000 tripadvisor reviews for egyptair and emirates (2016–2025), the study utilizes a multi-stage pipeline to categorize 36 specific service issues.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h61#0; sha256 3ebab65dfe02a8bcf62d5e1124dedffeb996ea88fc45851e28e26cc4a670d716]
 - Model answer: The pipeline categorizes 36 specific service issues [c1].
 - Your label: 
 
 ## Case 13 (R1 h17 fact 0)
 - Question: What aggregation model does the Japanese-English translation benchmark use to convert pairwise comparisons into win rates?
 - Gold fact: Bradley–Terry model
-- Evidence sentence: pairwise results are aggregated with a bradley–terry model [1] and reported as win rates plus a normalized 0–10 “lt” score derived from a logistic transform of fitted log-strengths.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h17#0; sha256 6ebd9f4987c0587b522e76dbe72d5dcc3ffc97a596621e872c94a9d5da506ab6]
 - Model answer: The Japanese-English translation benchmark uses a Bradley–Terry model to convert pairwise comparisons into win rates [c2]. This model accounts for opponent strength, making a win against a strong anchor contribute more to the fitted score than a win against a weak anchor [c5].
 - Your label: 
 
@@ -118,28 +118,28 @@ For each case write your label. Evidence sentence and gold fact are shown; wheth
 ## Case 17 (R1 h59 fact 0)
 - Question: Why does ADAR generate negative samples instead of drawing them from the item pool?
 - Gold fact: lack fine-grained control
-- Evidence sentence: second, existing methods lack fine-grained control in the negative sampling process.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h59#0; sha256 578118ffad70c7aaef5f93f06240dfc6662e9e19386def081d614aa4bd2006b7]
 - Model answer: ADAR generates negative samples instead of drawing them from the item pool because existing methods tend to mis-label potentially positive but unobserved items as negatives and lack precise control over negative sample selection [c10].
 - Your label: 
 
 ## Case 18 (R3 h91 fact 0)
 - Question: Why does SSI-GAN use semi-supervised adversarial learning for neuronal spike classification?
 - Gold fact: scarcity of labeled data
-- Evidence sentence: to address the scarcity of labeled data problems, we propose a new generative adversarial network (gan) architecture that we call the semi-supervised swin-inspired gan (ssi-gan).
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h89#0; sha256 5103ebb3f4c94a95a703226d740851adca7941f6694068fcaa1817ab946c2774]
 - Model answer: SSI-GAN uses semi-supervised adversarial learning for neuronal spike classification to address the scarcity of labeled data problems, reducing manual labeling efforts by 97-99% compared to fully supervised methods [c1]. This approach allows the model to achieve high accuracy with minimal labeled data, making it practical for high-throughput electrophysiological screening applications [c2].
 - Your label: 
 
 ## Case 19 (R1 h55 fact 0)
 - Question: Why does the scientific dataset recommender use a two-stage retrieval mechanism?
 - Gold fact: balance retrieval effectiveness and efficiency
-- Evidence sentence: it incorporates a two- stage retriever to balance retrieval effectiveness and efficiency in our large-scale setting.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h55#0; sha256 b5310dc09299b18486c3dd6c9fc1c9c60ddcf08f8a6178ed27d066fb04ba3c6c]
 - Model answer: The scientific dataset recommender uses a two-stage retrieval mechanism to balance effectiveness and efficiency in large-scale dataset sharing services [c4]. The first stage retrieves top-𝑁 candidate datasets based on query embedding and pre-filtering, and the second stage uses a reranker to fine-grained late interaction between the token-level embeddings of the query and candidates [c9].
 - Your label: 
 
 ## Case 20 (R3 h57 fact 0)
 - Question: What continuous process does ADAR simulate with diffusion?
 - Gold fact: continuous transition from positive to negative
-- Evidence sentence: instead of relying on negative samples drawn from the existing item pool, we aim to model a continuous transition from positive to negative samples to address these limita- tions.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h57#0; sha256 cbf68bdfa907c921c6d5d8e61c600be3308b7343dc16026f4081721bdb1c11eb]
 - Model answer: ADAR simulates a continuous transition from positive to negative by progressively corrupting positive samples through a diffusion process [c2]. This process allows for fine-grained control over sample hardness [c4].
 - Your label: 
 
@@ -153,14 +153,14 @@ For each case write your label. Evidence sentence and gold fact are shown; wheth
 ## Case 22 (R1 h37 fact 0)
 - Question: What does the MACA framework stand for?
 - Gold fact: Metadata-Aware Cross-Model Alignment
-- Evidence sentence: we present metadata-aware cross-model alignment (maca), which distills a calibrated metadata aware llm re-ranker into a compact student retriever, avoiding online llm calls.
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h37#0; sha256 ad032b3cc4d52671bb90e2186a876b67d991e08c96498f0fcb123056ba18acac]
 - Model answer: The MACA framework stands for Metadata-Aware Cross-Model Alignment [c1].
 - Your label: 
 
 ## Case 23 (R1 h60 fact 0)
 - Question: What embedding dimension do the recommendation experiments use?
 - Gold fact: embedding dimension is fixed to 64
-- Evidence sentence: the embedding dimension is fixed to 64, and the embedding parameters are initialized with the xavier initialization (glorot and bengio 2010).
+- Evidence sentence: [non-CC-BY evidence sentence redacted 2026-12-24; fact h60#0; sha256 956c32477615c454e845ff372ee3c8cb8be9e740035af22eb239ea851d78434f]
 - Model answer: I could not find relevant information in the indexed documents.
 - Your label: 
 

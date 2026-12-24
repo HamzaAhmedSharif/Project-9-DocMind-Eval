@@ -9,3 +9,5 @@ corpus/
 reports/raw/
 *.pdf
 .env
+reports/E5-ragas-run*.json
+reports/E5-gap-labels-sol.json

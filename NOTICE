@@ -5,6 +5,21 @@ manifest (evaluation/frozen/heldout_manifest.json) and are never
 committed or redistributed by this repository; each paper carries
 its own license (CC BY 4.0 or arXiv non-exclusive, per manifest).
 
+Evidence sentences: CC BY 4.0 rows (50, 14 papers) are retained
+in evaluation/annotations/evidence_sentences.jsonl with
+attribution in docs/ATTRIBUTION.md. Non-CC-BY rows (35, 10
+papers) and the 26 Transformer-control evidence rows were
+replaced 2026-12-24 by SHA-256 hashes of the normalized
+sentence plus paper id, page and offsets; the same redaction
+was applied to reports/E1-audit-sheet.md and
+reports/E5-gap-sheet.md. No git history rewrite was performed:
+earlier commits still contain the former text. Sealed
+generation files (evaluation/results/generations_*.jsonl) are
+model outputs, hash-sealed, and may quote retrieved context;
+they are excluded from scripts/license_scan.py, whose scope
+(hashed 25-word grams from the known non-CC-BY evidence
+sentences, zero hits required in CI) is stated in that script.
+
 The docmind-ft generator artifact derives from Llama 3.2 3B
 Instruct and carries the Llama 3.2 Community License; it is not
 distributed by this repository.
