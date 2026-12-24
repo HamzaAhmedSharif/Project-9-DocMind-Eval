@@ -1,14 +1,8 @@
 """A4.4 HY5c reachable-only (Addenda A4 v2, A6.2, A8). Base primary, qwen exploratory."""
 
-import hashlib
-import json
-import re
-import time
-import unicodedata
-import urllib.request
+import hashlib, json, re, time, unicodedata, urllib.request
 from collections import defaultdict
 from pathlib import Path
-
 import numpy as np
 
 REPO = Path(r"A:\HDD\Work\VS Code - Python\GitHub\Project-9-DocMind-Eval")
@@ -105,12 +99,18 @@ def generate(model, prompt):
             "options": {"temperature": 0, "seed": 20261211, "num_predict": 200, "num_ctx": 8192},
         }
     ).encode()
-    req = urllib.request.Request(
-        "http://localhost:11434/api/generate",
-        data=body,
-        headers={"Content-Type": "application/json"},
-    )
-    return json.loads(urllib.request.urlopen(req, timeout=600).read())
+    for attempt in range(6):
+        try:
+            req = urllib.request.Request(
+                "http://localhost:11434/api/generate",
+                data=body,
+                headers={"Content-Type": "application/json"},
+            )
+            return json.loads(urllib.request.urlopen(req, timeout=600).read())
+        except Exception as e:
+            print("GEN RETRY", attempt, repr(e), flush=True)
+            time.sleep(20 * (attempt + 1))
+    raise RuntimeError("generate failed after retries")
 
 
 def main():
