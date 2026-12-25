@@ -1,0 +1,129 @@
+{
+ "probe": 1,
+ "identical": 11,
+ "n": 20,
+ "pass": false,
+ "config": "NUM_PARALLEL=1 explicit, dummy before every generation, flash=1 kv=q8_0 unchanged",
+ "rows": [
+  {
+   "i": 0,
+   "identical": true,
+   "len_a": 68,
+   "len_b": 68
+  },
+  {
+   "i": 1,
+   "identical": true,
+   "len_a": 153,
+   "len_b": 153
+  },
+  {
+   "i": 2,
+   "identical": false,
+   "len_a": 919,
+   "len_b": 915
+  },
+  {
+   "i": 3,
+   "identical": false,
+   "len_a": 950,
+   "len_b": 936
+  },
+  {
+   "i": 4,
+   "identical": false,
+   "len_a": 542,
+   "len_b": 571
+  },
+  {
+   "i": 5,
+   "identical": true,
+   "len_a": 784,
+   "len_b": 784
+  },
+  {
+   "i": 6,
+   "identical": true,
+   "len_a": 617,
+   "len_b": 617
+  },
+  {
+   "i": 7,
+   "identical": true,
+   "len_a": 877,
+   "len_b": 877
+  },
+  {
+   "i": 8,
+   "identical": false,
+   "len_a": 841,
+   "len_b": 887
+  },
+  {
+   "i": 9,
+   "identical": true,
+   "len_a": 213,
+   "len_b": 213
+  },
+  {
+   "i": 10,
+   "identical": false,
+   "len_a": 852,
+   "len_b": 777
+  },
+  {
+   "i": 11,
+   "identical": true,
+   "len_a": 896,
+   "len_b": 896
+  },
+  {
+   "i": 12,
+   "identical": true,
+   "len_a": 810,
+   "len_b": 810
+  },
+  {
+   "i": 13,
+   "identical": true,
+   "len_a": 93,
+   "len_b": 93
+  },
+  {
+   "i": 14,
+   "identical": true,
+   "len_a": 327,
+   "len_b": 327
+  },
+  {
+   "i": 15,
+   "identical": false,
+   "len_a": 515,
+   "len_b": 471
+  },
+  {
+   "i": 16,
+   "identical": false,
+   "len_a": 692,
+   "len_b": 766
+  },
+  {
+   "i": 17,
+   "identical": true,
+   "len_a": 495,
+   "len_b": 495
+  },
+  {
+   "i": 18,
+   "identical": false,
+   "len_a": 778,
+   "len_b": 683
+  },
+  {
+   "i": 19,
+   "identical": false,
+   "len_a": 289,
+   "len_b": 794
+  }
+ ]
+}

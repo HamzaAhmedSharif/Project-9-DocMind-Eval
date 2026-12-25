@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" font-family="sans-serif" fill="#222222" role="img">
+<title>Present-not-bearing taxonomy and answered rate by evidence group</title>
+<desc>QASPER present-not-bearing at R1 is fragment 32 and spurious 38; at R3 fragment 13 and spurious 43. Base answered rates: bearing 0.637, fragment 0.533, spurious 0.568, neither 0.033. HY5c inconclusive.</desc>
+<rect width="980" height="470" fill="white"/>
+<text x="490.0" y="28.0" font-size="16" text-anchor="middle" fill="#222222" font-weight="bold">Present but not bearing: fragment vs spurious</text>
+<text x="160.0" y="58.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">A. QASPER reachable PNB</text>
+<text x="40.0" y="112.0" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">R1</text>
+<rect x="84.0" y="86" width="89.6" height="40" fill="#E69F00"/>
+<text x="128.8" y="111.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">32</text>
+<rect x="173.6" y="86" width="106.4" height="40" fill="#D55E00"/>
+<text x="226.8" y="111.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">38</text>
+<text x="84.0" y="144.0" font-size="11" text-anchor="start" fill="#222222">fragment 32 / spurious 38 (total 70)</text>
+<text x="40.0" y="186.0" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">R3</text>
+<rect x="84.0" y="160" width="36.4" height="40" fill="#E69F00"/>
+<text x="102.2" y="185.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">13</text>
+<rect x="120.4" y="160" width="120.4" height="40" fill="#D55E00"/>
+<text x="180.6" y="185.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">43</text>
+<text x="84.0" y="218.0" font-size="11" text-anchor="start" fill="#222222">fragment 13 / spurious 43 (total 56)</text>
+<text x="460.0" y="58.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">B. HOLD PNB (facts)</text>
+<text x="340.0" y="112.0" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">R1</text>
+<rect x="384.0" y="86" width="84.0" height="40" fill="#E69F00"/>
+<text x="426.0" y="111.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">6</text>
+<rect x="468.0" y="86" width="112.0" height="40" fill="#D55E00"/>
+<text x="524.0" y="111.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">8</text>
+<text x="384.0" y="144.0" font-size="11" text-anchor="start" fill="#222222">fragment 6 / spurious 8 (total 14)</text>
+<text x="340.0" y="186.0" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">R3</text>
+<rect x="384.0" y="160" width="70.0" height="40" fill="#D55E00"/>
+<text x="419.0" y="185.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">5</text>
+<text x="384.0" y="218.0" font-size="11" text-anchor="start" fill="#222222">fragment 0 / spurious 5 (total 5)</text>
+<text x="40.0" y="262.0" font-size="11" text-anchor="start" fill="#222222">Fragment = answer span in a chunk overlapping the evidence sentence.</text>
+<text x="40.0" y="280.0" font-size="11" text-anchor="start" fill="#222222">Spurious = span present elsewhere; the evidence sentence is not whole.</text>
+<text x="800.0" y="58.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">C. Answered rate by group (HY5c)</text>
+<line x1="660" y1="296.0" x2="940" y2="296.0" stroke="#cccccc"/>
+<text x="654.0" y="300.0" font-size="10" text-anchor="end" fill="#222222">0.0</text>
+<line x1="660" y1="191.0" x2="940" y2="191.0" stroke="#cccccc"/>
+<text x="654.0" y="195.0" font-size="10" text-anchor="end" fill="#222222">0.5</text>
+<line x1="660" y1="86.0" x2="940" y2="86.0" stroke="#cccccc"/>
+<text x="654.0" y="90.0" font-size="10" text-anchor="end" fill="#222222">1.0</text>
+<rect x="678" y="162.2" width="42" height="133.8" fill="#009E73"/>
+<text x="699.0" y="140.2" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">0.637</text>
+<text x="699.0" y="154.2" font-size="9" text-anchor="middle" fill="#222222">265/416</text>
+<line x1="674" y1="164.2" x2="724" y2="164.2" stroke="#222222" stroke-width="2"/>
+<text x="699.0" y="314.0" font-size="11" text-anchor="middle" fill="#222222">bearing</text>
+<rect x="746" y="184.0" width="42" height="112.0" fill="#E69F00"/>
+<text x="767.0" y="162.0" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">0.533</text>
+<text x="767.0" y="176.0" font-size="9" text-anchor="middle" fill="#222222">24/45</text>
+<line x1="742" y1="193.3" x2="792" y2="193.3" stroke="#222222" stroke-width="2"/>
+<text x="767.0" y="314.0" font-size="11" text-anchor="middle" fill="#222222">fragment</text>
+<rect x="814" y="176.7" width="42" height="119.3" fill="#D55E00"/>
+<text x="835.0" y="154.7" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">0.568</text>
+<text x="835.0" y="168.7" font-size="9" text-anchor="middle" fill="#222222">46/81</text>
+<line x1="810" y1="189.7" x2="860" y2="189.7" stroke="#222222" stroke-width="2"/>
+<text x="835.0" y="314.0" font-size="11" text-anchor="middle" fill="#222222">spurious</text>
+<rect x="882" y="289.2" width="42" height="6.8" fill="#888888"/>
+<text x="903.0" y="267.2" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">0.033</text>
+<text x="903.0" y="281.2" font-size="9" text-anchor="middle" fill="#222222">40/1228</text>
+<line x1="878" y1="290.5" x2="928" y2="290.5" stroke="#222222" stroke-width="2"/>
+<text x="903.0" y="314.0" font-size="11" text-anchor="middle" fill="#222222">neither</text>
+<text x="40.0" y="400.0" font-size="11" text-anchor="start" fill="#222222">Bars: base llama3.2:3b, primary arm, pooled R1+R3 pairs. Black tick: qwen3:8b,</text>
+<text x="40.0" y="416.0" font-size="11" text-anchor="start" fill="#222222">exploratory only, never a verdict. Bearing minus present-not-bearing = 0.0815</text>
+<text x="40.0" y="432.0" font-size="11" text-anchor="start" fill="#222222">[-0.0206, 0.1842] against a 0.15 floor: HY5c INCONCLUSIVE. Title by the</text>
+<text x="40.0" y="448.0" font-size="11" text-anchor="start" fill="#222222">pre-registered A8.3 rule: Where RAG Loses the Answer.</text></svg>

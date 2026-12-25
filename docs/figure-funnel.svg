@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" font-family="sans-serif" fill="#222222" role="img">
+<title>Presence to bearing to answered funnel, HOLD and QASPER, R1 and R3</title>
+<desc>HOLD bearing rises 62/85 at R1 to 77/85 at R3 while FT answered rises 58/85 to 63/85. QASPER reachable presence 0.261 to 0.351 and bearing 0.182 to 0.288 from R1 to R3.</desc>
+<rect width="980" height="430" fill="white"/>
+<text x="490.0" y="28.0" font-size="16" text-anchor="middle" fill="#222222" font-weight="bold">Where the answer is lost: presence, bearing, answered</text>
+<text x="142.5" y="54.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">HOLD R1 (85 facts)</text>
+<rect x="30.0" y="70" width="225.0" height="52" fill="#888888"/>
+<text x="142.5" y="92.0" font-size="12" text-anchor="middle" fill="white">all facts</text>
+<text x="142.5" y="110.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">85/85</text>
+<rect x="41.9" y="136" width="201.2" height="52" fill="#0072B2"/>
+<text x="142.5" y="158.0" font-size="12" text-anchor="middle" fill="white">presence</text>
+<text x="142.5" y="176.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">76/85</text>
+<rect x="60.4" y="202" width="164.1" height="52" fill="#009E73"/>
+<text x="142.5" y="224.0" font-size="12" text-anchor="middle" fill="white">bearing</text>
+<text x="142.5" y="242.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">62/85</text>
+<rect x="65.7" y="268" width="153.5" height="52" fill="#E69F00"/>
+<text x="142.5" y="290.0" font-size="12" text-anchor="middle" fill="white">answered (FT)</text>
+<text x="142.5" y="308.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">58/85</text>
+<text x="385.5" y="54.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">HOLD R3 (85 facts)</text>
+<rect x="273.0" y="70" width="225.0" height="52" fill="#888888"/>
+<text x="385.5" y="92.0" font-size="12" text-anchor="middle" fill="white">all facts</text>
+<text x="385.5" y="110.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">85/85</text>
+<rect x="277.0" y="136" width="217.1" height="52" fill="#0072B2"/>
+<text x="385.5" y="158.0" font-size="12" text-anchor="middle" fill="white">presence</text>
+<text x="385.5" y="176.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">82/85</text>
+<rect x="283.6" y="202" width="203.8" height="52" fill="#009E73"/>
+<text x="385.5" y="224.0" font-size="12" text-anchor="middle" fill="white">bearing</text>
+<text x="385.5" y="242.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">77/85</text>
+<rect x="302.1" y="268" width="166.8" height="52" fill="#E69F00"/>
+<text x="385.5" y="290.0" font-size="12" text-anchor="middle" fill="white">answered (FT)</text>
+<text x="385.5" y="308.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">63/85</text>
+<text x="628.5" y="54.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">QASPER R1 reachable (885 q)</text>
+<rect x="516.0" y="70" width="225.0" height="52" fill="#888888"/>
+<text x="628.5" y="92.0" font-size="12" text-anchor="middle" fill="white">all questions</text>
+<text x="628.5" y="110.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">1.000</text>
+<rect x="599.1" y="136" width="58.7" height="52" fill="#0072B2"/>
+<text x="628.5" y="158.0" font-size="12" text-anchor="middle" fill="white">presence</text>
+<text x="628.5" y="176.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">0.261</text>
+<rect x="605.5" y="202" width="46.0" height="52" fill="#009E73"/>
+<text x="628.5" y="224.0" font-size="12" text-anchor="middle" fill="white">bearing</text>
+<text x="628.5" y="242.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">0.182</text>
+<text x="871.5" y="54.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">QASPER R3 reachable (885 q)</text>
+<rect x="759.0" y="70" width="225.0" height="52" fill="#888888"/>
+<text x="871.5" y="92.0" font-size="12" text-anchor="middle" fill="white">all questions</text>
+<text x="871.5" y="110.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">1.000</text>
+<rect x="832.0" y="136" width="79.1" height="52" fill="#0072B2"/>
+<text x="871.5" y="158.0" font-size="12" text-anchor="middle" fill="white">presence</text>
+<text x="871.5" y="176.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">0.351</text>
+<rect x="839.1" y="202" width="64.8" height="52" fill="#009E73"/>
+<text x="871.5" y="224.0" font-size="12" text-anchor="middle" fill="white">bearing</text>
+<text x="871.5" y="242.0" font-size="12" text-anchor="middle" fill="white" font-weight="bold">0.288</text>
+<text x="30.0" y="372.0" font-size="11" text-anchor="start" fill="#222222">HOLD answered is the fine-tuned 3B (base: 66/85 at R1, 69/85 at R3).</text>
+<text x="30.0" y="388.0" font-size="11" text-anchor="start" fill="#222222">QASPER rates are question-unit means on the HY4c reachable subset;</text>
+<text x="30.0" y="404.0" font-size="11" text-anchor="start" fill="#222222">answered by evidence group is pooled R1+R3 (taxonomy figure).</text>
+<text x="30.0" y="420.0" font-size="11" text-anchor="start" fill="#222222">Gap R1 0.0791 (fragment 32, spurious 38); R3 0.0633 (fragment 13, spurious 43).</text></svg>

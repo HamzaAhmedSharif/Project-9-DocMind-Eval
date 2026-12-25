@@ -1,0 +1,129 @@
+{
+ "probe": 2,
+ "identical": 10,
+ "n": 20,
+ "pass": false,
+ "config": "NUM_PARALLEL=1, flash_attention=0, KV f16, weights q8_0, E5 settings unrecorded",
+ "rows": [
+  {
+   "i": 0,
+   "identical": true,
+   "len_a": 68,
+   "len_b": 68
+  },
+  {
+   "i": 1,
+   "identical": false,
+   "len_a": 153,
+   "len_b": 163
+  },
+  {
+   "i": 2,
+   "identical": false,
+   "len_a": 919,
+   "len_b": 915
+  },
+  {
+   "i": 3,
+   "identical": true,
+   "len_a": 976,
+   "len_b": 976
+  },
+  {
+   "i": 4,
+   "identical": true,
+   "len_a": 590,
+   "len_b": 590
+  },
+  {
+   "i": 5,
+   "identical": false,
+   "len_a": 784,
+   "len_b": 734
+  },
+  {
+   "i": 6,
+   "identical": false,
+   "len_a": 631,
+   "len_b": 617
+  },
+  {
+   "i": 7,
+   "identical": true,
+   "len_a": 877,
+   "len_b": 877
+  },
+  {
+   "i": 8,
+   "identical": false,
+   "len_a": 796,
+   "len_b": 824
+  },
+  {
+   "i": 9,
+   "identical": true,
+   "len_a": 213,
+   "len_b": 213
+  },
+  {
+   "i": 10,
+   "identical": false,
+   "len_a": 720,
+   "len_b": 826
+  },
+  {
+   "i": 11,
+   "identical": true,
+   "len_a": 896,
+   "len_b": 896
+  },
+  {
+   "i": 12,
+   "identical": true,
+   "len_a": 811,
+   "len_b": 811
+  },
+  {
+   "i": 13,
+   "identical": true,
+   "len_a": 93,
+   "len_b": 93
+  },
+  {
+   "i": 14,
+   "identical": true,
+   "len_a": 327,
+   "len_b": 327
+  },
+  {
+   "i": 15,
+   "identical": true,
+   "len_a": 515,
+   "len_b": 515
+  },
+  {
+   "i": 16,
+   "identical": false,
+   "len_a": 766,
+   "len_b": 699
+  },
+  {
+   "i": 17,
+   "identical": false,
+   "len_a": 494,
+   "len_b": 495
+  },
+  {
+   "i": 18,
+   "identical": false,
+   "len_a": 756,
+   "len_b": 780
+  },
+  {
+   "i": 19,
+   "identical": false,
+   "len_a": 794,
+   "len_b": 289
+  }
+ ]
+}
