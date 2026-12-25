@@ -1,0 +1,50 @@
+{
+ "tertile_cuts": [
+  1,
+  1
+ ],
+ "groups": {
+  "bearing": {
+   "low": {
+    "n": 377,
+    "answered_rate": 0.626
+   },
+   "mid": {
+    "n": 0,
+    "answered_rate": null
+   },
+   "high": {
+    "n": 39,
+    "answered_rate": 0.7436
+   }
+  },
+  "fragment": {
+   "low": {
+    "n": 39,
+    "answered_rate": 0.4872
+   },
+   "mid": {
+    "n": 0,
+    "answered_rate": null
+   },
+   "high": {
+    "n": 6,
+    "answered_rate": 0.8333
+   }
+  },
+  "spurious": {
+   "low": {
+    "n": 63,
+    "answered_rate": 0.6032
+   },
+   "mid": {
+    "n": 0,
+    "answered_rate": null
+   },
+   "high": {
+    "n": 18,
+    "answered_rate": 0.4444
+   }
+  }
+ }
+}

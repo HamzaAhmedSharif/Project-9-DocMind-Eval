@@ -32,3 +32,26 @@ kept in place marked † superseded; corrected values are in
 docs/FACTS.md, the summary JSONs, and
 reports/A7-abstention-recompute.json
 (scripts/recompute_abstention_a7.py).
+
+## Incidents
+
+- 2026-12-24 ledger truncation: seal commit e1fb42e truncated
+  reports/ledger.jsonl; restored 54 rows from prior commit
+  history in 0ff402e plus schema-2 entries; ledger_check
+  clean after restore (verified again 2026-12-25, exit 0).
+  Ledger writes now atomic (temp file, rename, post-write
+  verify) in scripts/ledger_append.py.
+- 2026-12-25 stalled A4.4 run: generation died silently at
+  2720/3540 (~00:58), resumed from cache 01:44, completed.
+  Cache key was arm/rung/qid only (no model digest, prompt
+  hash or options) - disclosed; A9 cache key is
+  sha256(model|prompt|options).
+- 2026-12-24 qwen think-off: first qwen A4.4 arm ran
+  think-on with empty responses; cache discarded, rerun
+  think-off (14d8f16); base sealed cache unchanged. Both
+  runs reported; rerun chosen for protocol match, not outcome.
+- 2026-12-25 determinism miss: A4.4 determinism 14/20 under
+  >=95% plan gate, run continued (missed stop, owned).
+  A9.3 gate rerun 2026-12-25: 14/20 again, twice. A9.1
+  outcome audit: answered-flag flips 0/200. A4.6 stopped
+  at gate pending Claude ruling.

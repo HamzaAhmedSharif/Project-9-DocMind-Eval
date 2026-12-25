@@ -1,0 +1,28 @@
+{
+ "n": 200,
+ "late_cache_rows_in_sample": 60,
+ "group_counts": {
+  "neither": 139,
+  "bearing": 45,
+  "fragment": 6,
+  "spurious": 10
+ },
+ "rerun1_vs_rerun2_text_identical": 0.995,
+ "rerun1_vs_rerun2_answered_flip": 0.0,
+ "rerun1": {
+  "text_identical_vs_sealed": 0.955,
+  "answered_flip_vs_sealed": 0.0,
+  "bearing_rate": 0.5333,
+  "pnb_rate": 0.5,
+  "bearing_minus_pnb": 0.0333
+ },
+ "rerun2": {
+  "text_identical_vs_sealed": 0.95,
+  "answered_flip_vs_sealed": 0.0,
+  "bearing_rate": 0.5333,
+  "pnb_rate": 0.5,
+  "bearing_minus_pnb": 0.0333
+ },
+ "sealed_sample_bearing_minus_pnb": 0.0333,
+ "noise_caveat_required": false
+}

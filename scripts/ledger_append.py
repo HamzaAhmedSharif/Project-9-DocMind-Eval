@@ -38,8 +38,17 @@ def append(milestone, rel_file, note="", version="", supersedes=""):
     if supersedes:
         row["supersedes"] = supersedes
     row["entry_hash"] = ledger_check.entry_hash(row)
-    with ledger.open("a", encoding="utf-8", newline="\n") as fh:
-        fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+    tmp = ledger.with_suffix(".jsonl.tmp")
+    tmp.write_text(
+        "\n".join(lines + [json.dumps(row, ensure_ascii=False)]) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+    tmp.replace(ledger)
+    check = [ln for ln in ledger.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    assert json.loads(check[-1])["entry_hash"] == row["entry_hash"], (
+        "ledger post-write verify failed"
+    )
     return row
 
 

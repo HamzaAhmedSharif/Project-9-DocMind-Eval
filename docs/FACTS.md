@@ -129,6 +129,15 @@ Sources: reports/A4-2-3-specificity-hy4c.md,
 reports/A4-5-hold-oracle.md, reports/A5-scale-curve.md, reports/A6-corrections.md
 and matching summary JSONs.
 
+## A9 (2026-12-25)
+
+A9.1 noise audit n=200: answered-flag flips 0.0 rerun vs
+rerun and vs sealed; text-identical 0.995 reruns, 0.95 vs
+sealed; sample bearing-PNB 0.0333
+unchanged. No noise caveat required. A9.3 determinism gate
+14/20 (twice) FAILED >=95%; A4.6 stopped at gate, not run.
+Source: reports/A9-noise-gate.md, A9-1-noise-summary.json.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.
