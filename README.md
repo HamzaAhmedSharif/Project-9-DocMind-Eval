@@ -154,13 +154,44 @@ removes evidence before reranking. HOLD descriptive: R7 78/85,
 R8 78/85, R9 77/85 (R3 sealed 77/85; routing recall 1.000 with
 only 24 papers). Full report: reports/A3-architecture-ladder.md.
 
+## Per-paper calibration - A4.6 (secondary, gate replaced after failure)
+
+The determinism gate failed (A9.3: 14/20 twice; A10 probes:
+11/20 and 10/20, bar 19/20), so A4.6 ran under the
+pre-registered A10.5 fallback, labelled gate replaced after
+failure: two full runs per arm with separate caches, an arm
+reported only if Answer F1 differs by <=0.5 points. All
+three arms are reported. Setting: per-paper gold-paper
+retrieval, R3 top-10 chunks (not the full paper), all 1,451
+QASPER test questions, official QASPER evaluator run
+locally (code not vendored). Secondary and never combined
+with the global results above; not a leaderboard claim.
+Base is primary; qwen3:8b and FT are exploratory.
+
+| Arm | Answer F1 run1 | Answer F1 run2 | Diff | Reported |
+|---|---|---|---|---|
+| base (primary) | 26.87 | 26.90 | 0.026pts | yes |
+| qwen3:8b (exploratory) | 35.97 | 35.97 | 0.000pts | yes |
+| FT (exploratory) | 44.56 | 44.56 | 0.000pts | yes |
+
+20/1451 base answers differed between runs; qwen3:8b and
+FT answers were identical across runs. Evidence F1 was
+0.0021 in every arm: predicted evidence was chunk texts,
+gold evidence is highlighted sentences, and the official
+paragraph F1 is exact-string match, so that number is not
+an evidence-quality claim. Full report:
+reports/A4-6-perpaper.md; numbers in docs/FACTS.md.
+
 ## Limitations
 
 1. HOLD is 24 paper clusters / 85 facts: effects below ~0.11
    read as inconclusive, not absent. Cluster bootstrap CIs
    respect the 24-cluster structure; they cannot create
-   information the sample does not contain. QASPER replication
-   covers retrieval effects, not generation.
+   information the sample does not contain. The QASPER
+   replication (S1) covers retrieval effects; A4.6
+   generation is a secondary per-paper calibration
+   (gate replaced after failure), not a global
+   generation result.
 2. Multiplicity: HY1-HY12 plus addenda A1-A6 test many
    hypotheses with per-hypothesis floors/CIs and no family-wise
    correction; read confirmed/refuted verdicts with that in

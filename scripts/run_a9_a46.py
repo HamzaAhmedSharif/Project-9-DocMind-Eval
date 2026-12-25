@@ -553,7 +553,7 @@ def stage_a46():
     espec = importlib.util.spec_from_file_location("qasper_evaluator", QDIR / "qasper_evaluator.py")
     ev = importlib.util.module_from_spec(espec)
     espec.loader.exec_module(ev)
-    gold = ev.get_answers_and_evidence(str(QDIR / "qasper-test-v0.3.json"))
+    gold = ev.get_answers_and_evidence(data, False)  # official default: text_evidence_only off
     aspec = (
         importlib.util.spec_from_file_location("abstention", REPO / "evaluation/abstention.py")
         if (REPO / "evaluation/abstention.py").exists()

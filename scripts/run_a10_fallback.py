@@ -1,6 +1,9 @@
 """A10.5 fallback: two full A4.6 runs, separate caches, compare F1 <=0.5pts."""
 
-import hashlib, importlib.util, json, shutil
+import hashlib
+import importlib.util
+import json
+import shutil
 from pathlib import Path
 
 REPO = Path(r"A:\HDD\Work\VS Code - Python\GitHub\Project-9-DocMind-Eval")
@@ -85,8 +88,10 @@ out["disclosure"] = summaries[1].get("disclosure", "")
 lines = [
     "# A4.6 per-paper calibration (secondary) — gate replaced after failure (A10.5)",
     "",
-    "Determinism gate failed: probe1 11/20, probe2 10/20 (bar 19/20). "
-    "Two full runs per arm; arm reported only if Answer F1 differs <=0.5 points.",
+    (
+        "Determinism gate failed: probe1 11/20, probe2 10/20 (bar 19/20). "
+        "Two full runs per arm; arm reported only if Answer F1 differs <=0.5 points."
+    ),
     "",
     out["disclosure"],
     "",

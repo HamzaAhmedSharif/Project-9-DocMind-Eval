@@ -1,0 +1,78 @@
+{
+ "n_questions": 1451,
+ "arms": {
+  "base": {
+   "mapped": {
+    "Answer F1": 0.26870082642777754,
+    "Answer F1 by type": {
+     "extractive": 0.2572807690244275,
+     "abstractive": 0.179359266268705,
+     "boolean": 0.5253900547025289,
+     "none": 0.14814814814814814
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   },
+   "unmapped_sensitivity": {
+    "Answer F1": 0.1892298879960384,
+    "Answer F1 by type": {
+     "extractive": 0.2569299284130114,
+     "abstractive": 0.1791034437306123,
+     "boolean": 0.028651043535036173,
+     "none": 0.0
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   }
+  },
+  "qwen": {
+   "mapped": {
+    "Answer F1": 0.35965980591200875,
+    "Answer F1 by type": {
+     "extractive": 0.35331001631408515,
+     "abstractive": 0.22527316093992272,
+     "boolean": 0.4956499233366367,
+     "none": 0.5537190082644629
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   },
+   "unmapped_sensitivity": {
+    "Answer F1": 0.2519975951532514,
+    "Answer F1 by type": {
+     "extractive": 0.3508370575051934,
+     "abstractive": 0.2262638447607266,
+     "boolean": 0.025774499449573007,
+     "none": 0.0
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   }
+  },
+  "ft": {
+   "mapped": {
+    "Answer F1": 0.44561419401701385,
+    "Answer F1 by type": {
+     "extractive": 0.4041682432499233,
+     "abstractive": 0.2467238711148362,
+     "boolean": 0.6857142857142857,
+     "none": 0.7586206896551724
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   },
+   "unmapped_sensitivity": {
+    "Answer F1": 0.2816206804575371,
+    "Answer F1 by type": {
+     "extractive": 0.3986622073124032,
+     "abstractive": 0.2384787941978199,
+     "boolean": 0.04434154106873577,
+     "none": 0.0
+    },
+    "Evidence F1": 0.0021362740177350787,
+    "Missing predictions": 0
+   }
+  }
+ },
+ "disclosure": "Secondary, never combined with global results. Per-paper gold-paper retrieval, R3 pipeline top-10 chunks (not full paper), local 3B/8B generators, official QASPER evaluator run locally (code not vendored). Not a leaderboard claim; standard QASPER setting gives the full paper. Base primary; qwen3:8b and FT exploratory."
+}

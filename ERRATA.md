@@ -55,3 +55,22 @@ reports/A7-abstention-recompute.json
   A9.3 gate rerun 2026-12-25: 14/20 again, twice. A9.1
   outcome audit: answered-flag flips 0/200. A4.6 stopped
   at gate pending Claude ruling.
+- 2026-12-25/26 A4.6 fallback (gate replaced after
+  failure): run1 first died at base 300/1451 and was
+  resumed 2026-12-25 17:53 CST from cache. Run1 generation
+  then completed (4,353 generations, 1,451 per arm) but
+  scoring crashed: get_answers_and_evidence was called
+  with a path string and without the required
+  text_evidence_only argument. Fixed to the official
+  evaluator default, (parsed data, False) - text evidence
+  only off; this affects Evidence F1 only, not Answer F1
+  or the <=0.5pts reporting rule. Evaluator smoke after
+  the fix: gold 1,451 questions. Resumed 2026-12-26 01:20
+  CST; run1 scored from its cache (4,350 unique keys, one
+  duplicate prompt per arm), run2 used a fresh cache. One
+  GEN RETRY (HTTP 500) in run2 base recovered via the
+  runner retry. The scheduled-task wrapper later reported
+  Ready / -2147023829 while its python child kept running;
+  monitored by PID and cache growth, no duplicate resume
+  was started. FALLBACK DONE 2026-12-26 05:40 CST; all
+  three arms reported (diffs 0.026 / 0.000 / 0.000 pts).

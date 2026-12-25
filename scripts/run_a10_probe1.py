@@ -1,6 +1,8 @@
 """A10 probe1: dummy cache-reset before every generation, same 20 gate prompts."""
 
-import importlib.util, json, sys, time, urllib.request
+import importlib.util
+import json
+import urllib.request
 from pathlib import Path
 
 REPO = Path(r"A:\HDD\Work\VS Code - Python\GitHub\Project-9-DocMind-Eval")

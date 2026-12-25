@@ -138,6 +138,43 @@ unchanged. No noise caveat required. A9.3 determinism gate
 14/20 (twice) FAILED >=95%; A4.6 stopped at gate, not run.
 Source: reports/A9-noise-gate.md, A9-1-noise-summary.json.
 
+## A4.6 per-paper calibration (Addendum A4/A10.5; sealed 2026-12-26)
+
+Gate replaced after failure: A9.3 determinism gate 14/20
+twice, A10 probes 11/20 and 10/20 (bar 19/20). Two full
+runs per arm, separate run caches; an arm is reported only
+if Answer F1 differs by <=0.5 points. All three arms are
+reported. Setting: per-paper gold-paper retrieval, R3
+pipeline top-10 chunks (not full paper), all 1,451 QASPER
+test questions, mapped answers, official QASPER evaluator
+run locally (code not vendored). Secondary, never combined
+with global results; not a leaderboard claim (the standard
+QASPER setting gives the full paper). Base primary;
+qwen3:8b and FT exploratory.
+
+- base: Answer F1 run1 26.87, run2 26.90, diff 0.026pts
+  REPORTED (20/1451 answers differed between runs).
+- qwen3:8b (exploratory): 35.97 / 35.97, diff 0.000pts
+  REPORTED (0/1451 answers differed).
+- FT (exploratory): 44.56 / 44.56, diff 0.000pts REPORTED
+  (0/1451 answers differed).
+- Answer F1 by type (run1, mapped): base extractive
+  0.2573, abstractive 0.1794, boolean 0.5254, none 0.1481;
+  qwen3:8b 0.3533 / 0.2253 / 0.4956 / 0.5537; FT 0.4042 /
+  0.2467 / 0.6857 / 0.7586.
+- Evidence F1 0.0021 in every arm and run: predicted
+  evidence was the top-10 chunk texts while gold evidence
+  is highlighted sentences, and the official paragraph F1
+  is an exact-string match, so this number measures string
+  identity, not evidence quality, and is not comparable to
+  published Evidence F1.
+- Missing predictions 0 in every arm and run.
+
+Source: reports/A4-6-summary.json, reports/A4-6-perpaper.md,
+reports/A4-6-summary-run1.json, reports/A4-6-summary-run2.json,
+evaluation/results/generations_a4_6_run1.jsonl,
+evaluation/results/generations_a4_6_run2.jsonl.
+
 ## Forbidden claims (claims check enforces)
 
 - Any P9 improvement number before a sealed run exists.

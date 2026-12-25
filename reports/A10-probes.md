@@ -1,4 +1,4 @@
-# A10 determinism probes — both failed, fallback running (2026-12-25)
+# A10 determinism probes — both failed, fallback sealed 2026-12-26 (2026-12-25)
 
 E5 server settings unrecorded (git grep: no OLLAMA_ settings
 before A9 report). A4.4 server: NUM_PARALLEL unset,
