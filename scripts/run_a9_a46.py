@@ -2,7 +2,16 @@
 Cache key = sha256(model|prompt|options). Stop gate A9.3 >=95%.
 """
 
-import ast, hashlib, importlib.util, json, math, os, random, re, subprocess, sys, time, urllib.request
+import ast
+import hashlib
+import importlib.util
+import json
+import math
+import random
+import re
+import sys
+import time
+import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
