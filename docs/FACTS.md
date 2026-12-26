@@ -162,18 +162,33 @@ qwen3:8b and FT exploratory.
   0.2573, abstractive 0.1794, boolean 0.5254, none 0.1481;
   qwen3:8b 0.3533 / 0.2253 / 0.4956 / 0.5537; FT 0.4042 /
   0.2467 / 0.6857 / 0.7586.
-- Evidence F1 0.0021 in every arm and run: predicted
-  evidence was the top-10 chunk texts while gold evidence
-  is highlighted sentences, and the official paragraph F1
-  is an exact-string match, so this number measures string
-  identity, not evidence quality, and is not comparable to
-  published Evidence F1.
+- Evidence F1 0.0021 in every arm and run (sealed JSON
+  only, not in README/note tables). Official Evidence F1 is not interpretable here: the evaluator matches whole evidence paragraphs as exact strings, while our retrieval unit is a chunk of about 150 words. Evidence retrieval is measured by the bearing metrics.
+  Wiring proof (A11): gold evidence fed as predictions
+  scores Evidence F1 0.9998, so the artifact is the
+  string match, not the evaluator wiring. Evaluator file
+  SHA-256 781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f
+  0a89dfa83e86bfe, identical to the tarball member; the
+  crash fix was our call site only
+  (get_answers_and_evidence(data, False)).
 - Missing predictions 0 in every arm and run.
 
 Source: reports/A4-6-summary.json, reports/A4-6-perpaper.md,
 reports/A4-6-summary-run1.json, reports/A4-6-summary-run2.json,
 evaluation/results/generations_a4_6_run1.jsonl,
 evaluation/results/generations_a4_6_run2.jsonl.
+
+
+## A11 last analysis (descriptive, recompute-only)
+
+Run1 overall precision/recall/F1: base 0.217/0.623/0.269
+(mean answer 76.1 words), qwen3:8b 0.303/0.626/0.360
+(45.3 words), FT 0.406/0.603/0.446 (19.5 words).
+Span-token recall >=0.8 on extractive questions (n=960):
+base 0.605, qwen3:8b 0.576, FT 0.447. Run2 matches to
+0.001 except base span rate 0.607. By-type P/R/F1 in
+reports/A11-last-analysis.md. Experiments frozen after
+A11; Groq arm cancelled.
 
 ## Forbidden claims (claims check enforces)
 

@@ -25,6 +25,12 @@ FORBIDDEN = [
     (r"85% headroom", "oracle is a coverability bound, not headroom (Claude 2026-12-24)"),
     (r"headroom of 85", "oracle is a coverability bound, not headroom"),
     (r"cut sentences explain the gap", "gap statements carry fragment/spurious split (A6)"),
+    (r"(beats|outperforms) (the )?(published|leaderboard)", "no beats/outperforms published (A11)"),
+    (
+        r"FT is the best model|fine-tuned (model )?is the best",
+        "FT exploratory, QASPER-train style reward (A11)",
+    ),
+    (r"P8 confirmed|Project 8 confirmed", "refuted P8 hypotheses stay refuted (A11)"),
     (r"q-bearing", "bearing never labels a hit@10 number (A6.3); say question-unit bearing"),
 ]
 ORACLE_POOL_SENTENCE = "pool@100 = 0.345"

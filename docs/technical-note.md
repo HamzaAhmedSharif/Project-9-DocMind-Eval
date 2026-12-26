@@ -4,23 +4,31 @@
 
 Hamza Ahmed Sharif — Project 9 (DocMind evaluation chapter)
 
-> Status: skeleton with sealed results filled in. Sections marked
-> [A4.6] are placeholders: A4.6 has not run (determinism gate,
-> Addenda A9/A10), and no number may be quoted for it until it
-> seals. Title by the pre-registered A8.3 rule (HY5c
-> inconclusive), not chosen after the fact.
+> Status: release candidate. All experiments sealed and frozen
+> after Addendum A11 (2026-12-26); Groq arm cancelled. Title by
+> the pre-registered A8.3 rule (HY5c inconclusive).
 
 ## Abstract
 
-[Draft after A4.6 seals. Required contents: the presence/bearing
-distinction; HOLD bearing 53/85 to 77/85 across the ladder with
-fine-tuned answered 58/85 to 63/85; QASPER confirmation of hybrid
-(+0.041) and aligned chunking (+0.044); the powered gap HY4c
-0.0791 at R1 with fragment 32 and spurious 38; HY5c inconclusive
-at 0.0815 against a 0.15 floor; the scale curve 0.6868 at N=1 to
-0.2159 at N=414; abstention 11/12 fine-tuned against 5/12 base;
-[A4.6 one-sentence result]. Inconclusive and refuted results at
-the same prominence as confirmed ones.]
+Retrieval can return the answer text without returning it
+in a usable form. We separate presence (answer text in the
+top-10) from bearing (whole evidence sentence inside one
+chunk) on 24 post-cutoff papers (85 facts) and replicate
+at QASPER scale (414 papers). HOLD bearing rises 53/85 to
+77/85 across the ladder while fine-tuned answered rises
+58/85 to 63/85. Hybrid fusion (+0.041) and sentence-aligned
+chunking (+0.044) are confirmed on QASPER; six stronger or
+architectural alternatives were refuted at their floors.
+The presence-bearing gap is confirmed twice at 6-8 points
+(HY4c 0.0791 at R1, fragment 32, spurious 38), but its
+answerability cost is modest and not established (HY5c
+0.0815 against a 0.15 floor, inconclusive). Corpus scope
+dominates absolute levels (bearing 0.6868 at N=1 paper to
+0.2159 at N=414). The fine-tune abstains 11/12 against
+base 5/12 and answers less. A corrected scorer bug (A7)
+reversed the originally published abstention story.
+Inconclusive and refuted results carry the same prominence
+as confirmed ones.
 
 ## 1. Introduction
 
@@ -33,8 +41,8 @@ the same prominence as confirmed ones.]
   quantities on post-cutoff papers; (ii) a powered replication at
   QASPER scale with a fragment/spurious decomposition of the
   gap; (iii) a corpus-scale curve showing how much of the low
-  global level is scale, not scheme; (iv) [A4.6 per-paper
-  answer-F1 under the same pipeline].
+  global level is scale, not scheme; (iv) a per-paper standard-setting calibration (A4.6)
+  under the same pipeline.
 - What this note does not claim: no generator improvement, no
   leaderboard standing, no generalisation beyond the measured
   corpora (see Limitations).
@@ -124,27 +132,30 @@ abstention on answerable questions 2/84 (fine-tuned, R3) and
 0/84 (base, R3). The fine-tune abstains far more and answers
 less; superseded values are in `ERRATA.md`.
 
-### 3.7 Per-paper retrieval and answer F1 [A4.6 — placeholder]
+### 3.7 Per-paper standard setting (A4.6, secondary)
 
-[A4.6: setting — gold-paper retrieval, R3 pipeline, top_k = 10,
-all 1,451 QASPER test questions, base primary, qwen/FT
-exploratory, official evaluator run locally, code not vendored.]
-
-[A4.6: determinism gate outcome — which registered configuration
-passed (A10 probe 1 / probe 2), or the two-full-runs fallback
-with both runs reported and the F1 difference against the
-0.5-point rule, labelled gate-replaced-after-failure.]
-
-[A4.6: headline answer F1 by question type, base arm, with CI;
-exploratory arms in a separate table.]
-
-[A4.6: disclosure sentence — local 3B with top-10 chunks is not
-the standard full-paper QASPER setting and is not a leaderboard
-entry.]
-
-[A4.6: relation to the scale curve — N=1 retrieval bearing
-0.6868 is the retrieval half of this setting; labels stay
-separate.]
+Gold-paper retrieval, R3 top-10 chunks (not the full
+paper), all 1,451 QASPER test questions, base primary,
+qwen3:8b/FT exploratory, official evaluator run locally
+(code not vendored; file hash identical to tarball). The
+determinism gate failed (14/20 twice; probes 11/20, 10/20
+against 19/20), so the pre-registered two-full-runs
+fallback was used, labelled gate replaced after failure:
+base Answer F1 26.87/26.90, qwen3:8b 35.97/35.97, FT
+44.56/44.56, all within the 0.5-point reporting rule.
+By type (run1): base extractive 0.2573, abstractive
+0.1794, boolean 0.5254, none 0.1481; FT 0.4042 / 0.2467 /
+0.6857 / 0.7586. FT scoring highest does not make it the
+better model: it was fine-tuned on QASPER's training
+split, rewarding gold-style short answers (mean 19.5
+words against base 76.1, A11), while on HOLD R3 it
+answered 63/85 against base 69/85; set, scope and metric
+all differ, so the reversal cause cannot be isolated.
+Official Evidence F1 is not interpretable here: the evaluator matches whole evidence paragraphs as exact strings, while our retrieval unit is a chunk of about 150 words. Evidence retrieval is measured by the bearing metrics.
+Local 3B with top-10 chunks is not the standard
+full-paper QASPER setting and is not a leaderboard entry.
+N=1 retrieval bearing 0.6868 is the retrieval half of
+this setting; labels stay separate.
 
 ## 4. Limitations
 

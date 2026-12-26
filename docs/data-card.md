@@ -95,3 +95,7 @@ Frozen inputs are hash-locked (`evaluation/frozen/PROVENANCE.json`);
 sealed traces and generations are in `evaluation/results/`; run
 reports in `reports/`; the run ledger is `reports/ledger.jsonl`.
 Every quoted number traces to `docs/FACTS.md`.
+
+## A4.6/A11 note
+
+A4.6 uses all 1,451 QASPER test questions per-paper; A11 is a descriptive recompute on sealed A4.6 outputs. Experiments frozen after A11.

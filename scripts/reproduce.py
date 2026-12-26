@@ -25,6 +25,8 @@ GOLDEN = {
     "abstention_e5_ft_hold": "11/12",
     "abstention_e5_base_r3_hold": "5/12",
     "abstention_a4_5": {"ft": "11/12", "base": "9/12", "qwen": "9/12"},
+    "a4_6_f1": {"base": [26.87, 26.9], "qwen": [35.97, 35.97], "ft": [44.56, 44.56]},
+    "a11_span_rate": {"base": 0.605, "qwen": 0.576, "ft": 0.447},
 }
 
 
@@ -102,6 +104,25 @@ def check() -> list:
             a45["arms"][arm]["abstention_absent"],
             GOLDEN["abstention_a4_5"][arm],
         )
+    a46 = load_json("reports/A4-6-summary.json")
+    for arm in ("base", "qwen", "ft"):
+        expect(
+            f"a4.6 f1 {arm}",
+            [round(a46["arms"][arm]["f1_run1"], 2), round(a46["arms"][arm]["f1_run2"], 2)],
+            GOLDEN["a4_6_f1"][arm],
+        )
+    a11 = load_json("reports/A11-summary.json")
+    for arm in ("base", "qwen", "ft"):
+        expect(
+            f"a11 span {arm}",
+            round(a11["runs"]["run1"][arm]["span_token_recall_ge_0.8_rate"], 3),
+            GOLDEN["a11_span_rate"][arm],
+        )
+    expect(
+        "a11 wiring evidence f1",
+        round(a11["evidence_wiring_gold_as_predictions"]["Evidence F1"], 4),
+        0.9998,
+    )
     return problems
 
 

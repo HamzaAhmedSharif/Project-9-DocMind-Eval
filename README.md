@@ -1,4 +1,4 @@
-# Present but Not Answerable — Retrieval Quality vs Answerability, Measured
+# Where RAG Loses the Answer
 
 **Project 9 (the evaluation chapter of the DocMind series).**
 Hybrid retrieval and sentence-aligned chunking raise bearing
@@ -175,12 +175,20 @@ Base is primary; qwen3:8b and FT are exploratory.
 | FT (exploratory) | 44.56 | 44.56 | 0.000pts | yes |
 
 20/1451 base answers differed between runs; qwen3:8b and
-FT answers were identical across runs. Evidence F1 was
-0.0021 in every arm: predicted evidence was chunk texts,
-gold evidence is highlighted sentences, and the official
-paragraph F1 is exact-string match, so that number is not
-an evidence-quality claim. Full report:
-reports/A4-6-perpaper.md; numbers in docs/FACTS.md.
+FT answers were identical across runs. Answer F1 by type
+(run1): base extractive 0.2573, abstractive 0.1794,
+boolean 0.5254, none 0.1481; qwen3:8b 0.3533 / 0.2253 /
+0.4956 / 0.5537; FT 0.4042 / 0.2467 / 0.6857 / 0.7586.
+FT scores highest on this metric, which does not make it
+the better model: it was fine-tuned on QASPER's training
+split, so short answers in the gold style are rewarded,
+while on HOLD at R3 it answered fewer key facts than base
+(63 against 69 of 85). The tests differ in set, scope and
+metric, so the cause of the reversal cannot be isolated;
+the FT arm is exploratory and revives no refuted Project 8
+hypothesis. Official Evidence F1 is not interpretable here: the evaluator matches whole evidence paragraphs as exact strings, while our retrieval unit is a chunk of about 150 words. Evidence retrieval is measured by the bearing metrics.
+Full report: reports/A4-6-perpaper.md and
+reports/A11-last-analysis.md; numbers in docs/FACTS.md.
 
 ## Limitations
 

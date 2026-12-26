@@ -81,3 +81,7 @@ registered two-full-runs fallback, labelled as such.
   3B-class generators, English computer-science papers.
 - No parameter was tuned on the held-out set; sensitivities are
   labelled exploratory and never select a configuration.
+
+## A4.6/A11 outcome
+
+Per-paper Answer F1 base 26.87/26.90, qwen3:8b 35.97/35.97, FT 44.56/44.56 (gate replaced after failure). FT was fine-tuned on QASPER's training split, so gold-style short answers are rewarded; on HOLD R3 FT answered 63/85 against base 69/85. FT arm exploratory; no refuted Project 8 hypothesis is revived. Official Evidence F1 is not interpretable here: the evaluator matches whole evidence paragraphs as exact strings, while our retrieval unit is a chunk of about 150 words. Evidence retrieval is measured by the bearing metrics.
