@@ -41,7 +41,7 @@ as confirmed ones.
   quantities on post-cutoff papers; (ii) a powered replication at
   QASPER scale with a fragment/spurious decomposition of the
   gap; (iii) a corpus-scale curve showing how much of the low
-  global level is scale, not scheme; (iv) a per-paper standard-setting calibration (A4.6)
+  global level is scale, not scheme; (iv) a per-paper calibration (A4.6)
   under the same pipeline.
 - What this note does not claim: no generator improvement, no
   leaderboard standing, no generalisation beyond the measured
@@ -132,7 +132,7 @@ abstention on answerable questions 2/84 (fine-tuned, R3) and
 0/84 (base, R3). The fine-tune abstains far more and answers
 less; superseded values are in `ERRATA.md`.
 
-### 3.7 Per-paper standard setting (A4.6, secondary)
+### 3.7 Per-paper calibration (A4.6, secondary)
 
 Gold-paper retrieval, R3 top-10 chunks (not the full
 paper), all 1,451 QASPER test questions, base primary,
@@ -142,7 +142,7 @@ determinism gate failed (14/20 twice; probes 11/20, 10/20
 against 19/20), so the pre-registered two-full-runs
 fallback was used, labelled gate replaced after failure:
 base Answer F1 26.87/26.90, qwen3:8b 35.97/35.97, FT
-44.56/44.56, all within the 0.5-point reporting rule.
+44.56/44.56, all within the 0.5-point reporting rule. Qwen3:8b by type: 0.3533 / 0.2253 / 0.4956 / 0.5537.
 By type (run1): base extractive 0.2573, abstractive
 0.1794, boolean 0.5254, none 0.1481; FT 0.4042 / 0.2467 /
 0.6857 / 0.7586. FT scoring highest does not make it the
@@ -194,5 +194,4 @@ redistributed. See `NOTICE` and `docs/data-card.md`.
 - A. Pre-registration trail: `docs/preregistration-trail.md`.
 - B. Figure captions and alt text: `docs/figures.md`.
 - C. Corrections and superseded values: `ERRATA.md`.
-- D. [A4.6 appendix: evaluator version, mapping rule for
-  abstention to Unanswerable, sensitivity without mapping.]
+- D. A4.6 evaluator: official QASPER evaluator, SHA-256 781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe identical to the tarball member, run locally, not vendored. Mapping (A9.3, fixed before generating): P8-primary abstention maps to Unanswerable, citation markers stripped, first token yes/no alone, otherwise full text. Unmapped sensitivity Answer F1 run1: base 0.1892, qwen3:8b 0.2520, FT 0.2816.

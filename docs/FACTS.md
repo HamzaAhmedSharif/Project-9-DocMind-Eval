@@ -199,3 +199,4 @@ A11; Groq arm cancelled.
 - The 61.5%->92.3% recall figure without its post-hoc-tuning
   caveat (tuned on the same 12 evaluation questions).
 - Oracle described as 85% headroom; any oracle mention without pool@100 = 0.345 in same paragraph.
+- Beats/outperforms published or leaderboard; FT is the best model; P8 confirmed; contamination-free (say post-cutoff). (A11 bans, enforced in check_claims.py.)
