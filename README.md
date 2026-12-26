@@ -31,7 +31,7 @@ verdict changes.
 ## Headline results — HOLD (85 key facts, sealed traces)
 
 24 papers published after the generator's knowledge cutoff, so
-model memory cannot inflate answer scores; the Transformer paper
+this reduces the risk of model memory inflating answer scores; the Transformer paper
 runs as a contaminated control, making the contamination effect
 itself measurable (HY2 confirmed).
 
@@ -187,6 +187,27 @@ while on HOLD at R3 it answered fewer key facts than base
 metric, so the cause of the reversal cannot be isolated;
 the FT arm is exploratory and revives no refuted Project 8
 hypothesis. Official Evidence F1 is not interpretable here: the evaluator matches whole evidence paragraphs as exact strings, while our retrieval unit is a chunk of about 150 words. Evidence retrieval is measured by the bearing metrics.
+
+On QASPER (per-paper setting), answer recall is level across the three models (0.60 to 0.63). The official F1 gap comes from precision, which goes with shorter answers (76, 45 and 20 words for base, qwen3:8b and FT). On span recall the order reverses: base 0.605, qwen3:8b 0.576, FT 0.447. Descriptive; no model is declared best.
+
+| Arm | Type | n | P | R | F1 |
+|---|---|---|---|---|---|
+| base | overall | 1451 | 0.217 | 0.623 | 0.269 |
+| base | extractive | 801 | 0.183 | 0.746 | 0.257 |
+| base | abstractive | 338 | 0.134 | 0.517 | 0.179 |
+| base | boolean | 204 | 0.525 | 0.569 | 0.525 |
+| base | none | 108 | 0.148 | 0.148 | 0.148 |
+| qwen3:8b | overall | 1451 | 0.303 | 0.626 | 0.360 |
+| qwen3:8b | extractive | 786 | 0.268 | 0.734 | 0.353 |
+| qwen3:8b | abstractive | 342 | 0.179 | 0.471 | 0.225 |
+| qwen3:8b | boolean | 202 | 0.495 | 0.510 | 0.496 |
+| qwen3:8b | none | 121 | 0.554 | 0.554 | 0.554 |
+| FT | overall | 1451 | 0.406 | 0.603 | 0.446 |
+| FT | extractive | 776 | 0.338 | 0.649 | 0.404 |
+| FT | abstractive | 320 | 0.228 | 0.368 | 0.247 |
+| FT | boolean | 210 | 0.686 | 0.686 | 0.686 |
+| FT | none | 145 | 0.759 | 0.759 | 0.759 |
+
 Full report: reports/A4-6-perpaper.md and
 reports/A11-last-analysis.md; numbers in docs/FACTS.md.
 

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Where RAG Loses the Answer"
+authors:
+  - family-names: "Sharif"
+    given-names: "Hamza Ahmed"
+version: "1.0.0-rc"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/HamzaAhmedSharif/Project-9-DocMind-Eval"

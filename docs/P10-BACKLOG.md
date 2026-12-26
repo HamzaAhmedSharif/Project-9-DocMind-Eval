@@ -9,3 +9,5 @@
 - Generator-side carry-overs (out of P9, plan D0b): official
   QASPER protocol, multi-seed training, retrain without the
   2560-token cutoff (a future P8.1).
+
+- Chunking-audit CLI (S6): moved to P10 backlog 2026-12-26 (Claude/Hamza); code frozen for P9 release, adding a tool would reopen review. Existing `chunking/` code remains as sealed.

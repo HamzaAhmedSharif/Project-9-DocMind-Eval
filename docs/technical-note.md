@@ -195,3 +195,6 @@ redistributed. See `NOTICE` and `docs/data-card.md`.
 - B. Figure captions and alt text: `docs/figures.md`.
 - C. Corrections and superseded values: `ERRATA.md`.
 - D. A4.6 evaluator: official QASPER evaluator, SHA-256 781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe identical to the tarball member, run locally, not vendored. Mapping (A9.3, fixed before generating): P8-primary abstention maps to Unanswerable, citation markers stripped, first token yes/no alone, otherwise full text. Unmapped sensitivity Answer F1 run1: base 0.1892, qwen3:8b 0.2520, FT 0.2816.
+
+
+On QASPER (per-paper setting), answer recall is level across the three models (0.60 to 0.63). The official F1 gap comes from precision, which goes with shorter answers (76, 45 and 20 words for base, qwen3:8b and FT). On span recall the order reverses: base 0.605, qwen3:8b 0.576, FT 0.447. Descriptive; no model is declared best.
