@@ -14,9 +14,10 @@ Retrieval can return the answer text without returning it
 in a usable form. We separate presence (answer text in the
 top-10) from bearing (whole evidence sentence inside one
 chunk) on 24 post-cutoff papers (85 facts) and replicate
-at QASPER scale (414 papers). HOLD bearing rises 53/85 to
-77/85 across the ladder while fine-tuned answered rises
-58/85 to 63/85. Hybrid fusion (+0.041) and sentence-aligned
+at QASPER scale (414 papers). HOLD bearing rises 62/85 to
+77/85 under hybrid search and sentence-aligned chunking
+(reranking 53/85 to 62/85 is Project 7.3's result) while
+fine-tuned answered rises 58/85 to 63/85. Hybrid fusion (+0.041) and sentence-aligned
 chunking (+0.044) are confirmed on QASPER; six stronger or
 architectural alternatives were refuted at their floors.
 The presence-bearing gap is confirmed twice at 6-8 points

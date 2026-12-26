@@ -31,6 +31,7 @@ FORBIDDEN = [
         "FT exploratory, QASPER-train style reward (A11)",
     ),
     (r"P8 confirmed|Project 8 confirmed", "refuted P8 hypotheses stay refuted (A11)"),
+    (r"tight (confidence intervals|CIs)", "state the interval, do not call it tight"),
     (r"q-bearing", "bearing never labels a hit@10 number (A6.3); say question-unit bearing"),
 ]
 ORACLE_POOL_SENTENCE = "pool@100 = 0.345"
@@ -84,6 +85,22 @@ def main() -> int:
                 "fragment" in para.lower() and "spurious" in para.lower()
             ):
                 problems.append(f"{path.name}: gap statement without fragment/spurious split")
+
+    # Cold-read gates (2026-12-26): README + docs only; sealed
+    # reports are historical record and not rewritten.
+    for path in [ROOT / "README.md"] + sorted((ROOT / "docs").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if path.name == "FACTS.md":
+            text = text.split("## Forbidden claims", 1)[0]
+        for para in re.split(r"\n\s*\n", text):
+            if re.search(r"53(/85)?\s*(\u2192|->|to)\s*77", para) and not re.search(
+                r"Project 7\.3|P7\.3", para
+            ):
+                problems.append(f"{path.name}: 53-to-77 delta without Project 7.3 credit")
+            if re.search(r"binding constraint", para, re.IGNORECASE) and not re.search(
+                r"24-paper|HOLD|corpus|QASPER|414", para
+            ):
+                problems.append(f"{path.name}: binding constraint without corpus-size qualifier")
     for needle in ("sealed pool", "deep-fused pool"):
         if needle not in facts.lower():
             problems.append(f"FACTS.md: missing pool construction: {needle}")

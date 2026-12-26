@@ -1,32 +1,31 @@
 # Where RAG Loses the Answer
 
-**Project 9 (the evaluation chapter of the DocMind series).**
-Hybrid retrieval and sentence-aligned chunking raise bearing
-recall — the share of evidence sentences delivered whole inside one
-retrieved chunk — on post-cutoff papers (53/85 → 77/85 across the
-ladder) and, at scale on QASPER, by +0.041 and +0.044 with tight
-confidence intervals; the fine-tuned 3B generator, not retrieval,
-is then the binding constraint.
+**A pre-registered study of where a RAG system drops evidence: in the search, at a chunk boundary, or in the model.**
 
-## Corrections
+**Short answer: it depends on how much you search.** With 24 papers, 77 of 85 facts arrive intact and the base 3B model answers 69, so search and model each lose about 8. On QASPER, growing the search from 1 paper to 414 drops per-question bearing recall from 0.687 to 0.216 (descriptive).
 
-2026-12-24 (Addendum A7, ERRATA.md): abstention numbers in
-E5/A4.5/A6.5 were first computed with a banned phrase matcher
-and are corrected from the same sealed generations. Corrected:
-the fine-tuned generator abstains on 11/12 absent HOLD
-questions at every rung (base 4/12 at R1, 5/12 at R3) — the
-opposite direction from the superseded values. No hypothesis
-verdict changes.
+*Bearing: the evidence sentence arrives whole inside one retrieved chunk.*
 
-![Ladder figure](docs/figure-ladder.svg)
+![Evidence funnel figure](docs/figure-funnel.svg)
 
-## Three numbers
+*Figure: evidence funnel at the reranked baseline and after hybrid search plus sentence-aligned chunking. Reranking (53 to 62 of 85) is Project 7.3's result, credited there.*
 
-| Question | Answer | Outcome |
-|---|---|---|
-| Does hybrid BM25/RRF help bearing? | +0.106 on HOLD; +0.041 [0.030, 0.053] on QASPER | **Confirmed** (HY1, HY1b) |
-| Does sentence-aligned chunking help bearing? | +0.071 on HOLD; +0.044 [0.032, 0.056] on QASPER | **Inconclusive** on HOLD (HY3), **confirmed** on QASPER (HY3b) — both stated |
-| Is evidence present but not bearing at baseline? | Gap_ret 0.165 [0.072, 0.265] on HOLD; 0.000 on QASPER | **Confirmed** on HOLD (HY4), **refuted at floor** on QASPER (HY4b, definitional — see below) |
+| Tested | 24 post-cutoff papers (85 facts) | QASPER (414 papers) | Verdict |
+|---|---|---|---|
+| Hybrid search (BM25 + dense) | 62 → 71 | +4.1 points | Confirmed on both |
+| Sentence-aligned chunking | 71 → 77 | +4.4 points | Confirmed on QASPER, inconclusive on the small set |
+| Six later changes, added step by step: newer embedder, bigger reranker, HyDE, paper routing, 100-word chunks, multi-query | 76 to 81 of 85 (descriptive) | -3.1 to +0.6 points, each against its registered comparator | None cleared the 3-point floor on QASPER |
+| Answer text in context overstates usable evidence¹ | 16.5 points | 7.9 points | Confirmed on both |
+| A 3B model answers more when the evidence is intact | inconclusive | +8.2 points (CI -2.1 to +18.4) | Inconclusive |
+
+¹ At the reranked baseline (R1). Split sentences account for 6 of 14 gap facts (43%) on HOLD and 32 of 70 present-not-bearing cases (46%) on QASPER; the rest is the answer text matching elsewhere (spurious: 8 of 14 on HOLD, 38 of 70 on QASPER). HOLD cells count facts; QASPER cells are per-question averages.
+
+Reranking (53 → 62 of 85) is Project 7.3's result, not this study's.
+Abstention figures were corrected on 2026-12-24: see [ERRATA.md](ERRATA.md).
+
+**Reproduce:** `pip install pytest ruff`, then `python scripts/reproduce.py --check`
+
+Part of the DocMind series (evaluation chapter).
 
 ## Headline results — HOLD (85 key facts, sealed traces)
 
@@ -58,8 +57,8 @@ credited there, never re-claimed here.
 - On identical contexts, the base 3B answered more than the
   fine-tuned 3B (69 vs 63 at R3), and an exploratory qwen3:8b arm
   (labelled exploratory, never a verdict) reached 72/85 — near
-  the 77/85 bearing count. At R3 the generator, not retrieval, is
-  the binding constraint.
+  the 77/85 bearing count. At R3 on the 24-paper HOLD corpus the generator, not retrieval, is
+  the binding constraint; at QASPER scale retrieval is.
 - A capped RAGAS sample was **dropped as unreliable** by the
   pre-registered rule (judge self-agreement kappa 0.282 < 0.80);
   its means are descriptive only.
@@ -210,6 +209,16 @@ On QASPER (per-paper setting), answer recall is level across the three models (0
 
 Full report: reports/A4-6-perpaper.md and
 reports/A11-last-analysis.md; numbers in docs/FACTS.md.
+
+## Corrections
+
+2026-12-24 (Addendum A7, ERRATA.md): abstention numbers in
+E5/A4.5/A6.5 were first computed with a banned phrase matcher
+and are corrected from the same sealed generations. Corrected:
+the fine-tuned generator abstains on 11/12 absent HOLD
+questions at every rung (base 4/12 at R1, 5/12 at R3) — the
+opposite direction from the superseded values. No hypothesis
+verdict changes.
 
 ## Limitations
 

@@ -46,8 +46,9 @@ MIT (see `LICENSE` / `NOTICE`).
 Measured generation outcomes:
 
 - On identical HOLD contexts the base arm answered more than the
-  fine-tuned arm (R3: 69/85 against 63/85); at R3 the generator,
-  not retrieval, is the binding constraint. This is an
+  fine-tuned arm (R3: 69/85 against 63/85); at R3 on the 24-paper HOLD corpus the generator,
+  not retrieval, is the binding constraint; at QASPER scale
+  retrieval is. This is an
   exploratory comparison, consistent with Project 8's refuted
   generator hypotheses, which stay refuted.
 - Abstention, corrected rule (A7), both sides: on absent HOLD
