@@ -205,3 +205,7 @@ A4.7 blind classification completed 2026-12-31: exact agreement
 4/25, kappa 0.028; non-identical label sets, no post-hoc mapping,
 does not validate loss categories
 (reports/A4-7-blind-classification.md).
+
+A12 fresh blind classification: agreement 9/25, kappa 0.161;
+supplementary, A4.7 unchanged, categories not human-validated
+(reports/A12-fresh-blind-classification.md).

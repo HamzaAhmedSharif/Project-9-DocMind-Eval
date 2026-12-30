@@ -245,7 +245,7 @@ verdict changes.
    2026-12-31, but exact-label agreement was only 4/25
    (kappa 0.028), with non-identical label sets and no retrieved
    context shown; it does not validate the loss categories
-   (reports/A4-7-blind-classification.md). RAGAS was dropped as
+   (reports/A4-7-blind-classification.md). A supplementary fresh-case run (A12) reached 9/25 agreement, kappa 0.161 (reports/A12-fresh-blind-classification.md). RAGAS was dropped as
    unreliable, so no judge-based
    quality claim is made. Non-CC-BY evidence text is hash-only
    in this repo (see License), so bearing cannot be recomputed
