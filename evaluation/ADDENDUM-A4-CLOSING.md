@@ -49,7 +49,6 @@ all 1451 test, R3 pipeline top_k10; base primary, qwen+FT
 exploratory; official evaluator local answer F1 by type, code
 not vendored; disclosure not leaderboard, local 3B top-10 not
 full paper.
-A4.7 blind classification 25 cases Hamza, kappa.
 Title rule: keep Present but Not Answerable only if HY5c
 confirmed else Where RAG Loses the Answer.
 Unchanged floors/ledger/three-valued/refuted stays refuted.

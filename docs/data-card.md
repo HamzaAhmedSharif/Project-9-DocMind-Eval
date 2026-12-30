@@ -83,8 +83,10 @@
   assembled paper text (323 float/table/figure markers); absent
   evidence cannot be bearing or fragment and is counted, not
   dropped silently (A6.1 census).
-- Human blind gap classification (25 cases) is prepared and
-  pending; its labels are kept outside this repository.
+- Human blind gap classification (A12, 25 cases) was completed
+  2026-12-31: exact-label agreement 9/25, kappa 0.161, so the
+  loss categories are not human-validated and remain
+  descriptive (reports/A12-blind-classification.md).
 - A capped RAGAS sample was dropped as unreliable by the
   pre-registered rule (judge self-agreement kappa 0.282 below
   the 0.80 threshold); no judge-based quality claim is made.

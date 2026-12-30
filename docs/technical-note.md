@@ -173,8 +173,10 @@ this setting; labels stay separate.
    (0.8484 on QASPER R3) is not attainable headroom: the stack's
    own candidate pool@100 = 0.345, and both pool constructions
    are reported in `docs/FACTS.md`.
-5. Blind human gap classification (25 cases) is pending; labels
-   are outside this repository. RAGAS was dropped as unreliable
+5. Blind human gap classification (A12, 25 cases) reached 9/25
+   exact-label agreement (kappa 0.161); the loss categories are
+   not human-validated and remain descriptive. RAGAS was
+   dropped as unreliable
    (kappa 0.282 < 0.80); no judge-based claim is made.
 6. Greedy generation through Ollama failed the registered
    determinism gate twice (14/20); see `docs/model-card.md`.

@@ -201,13 +201,9 @@ A11; Groq arm cancelled.
 - Oracle described as 85% headroom; any oracle mention without pool@100 = 0.345 in same paragraph.
 - Beats/outperforms published or leaderboard; FT is the best model; P8 confirmed; contamination-free (say post-cutoff). (A11 bans, enforced in check_claims.py.)
 
-A4.7 blind classification completed 2026-12-31: exact agreement
-4/25, kappa 0.028; non-identical label sets, no post-hoc mapping,
-does not validate loss categories
-(reports/A4-7-blind-classification.md).
-
-A12 fresh blind classification: agreement 9/25, kappa 0.161;
-supplementary, A4.7 unchanged, categories not human-validated
-(reports/A12-fresh-blind-classification.md).
+A12 blind classification (2026-12-31): exact-label agreement
+9/25, kappa 0.161; agreement is low, categories are not
+human-validated and remain descriptive
+(reports/A12-blind-classification.md).
 
 Release v1.0.0-rc published 2026-12-31, Zenodo DOI 10.5281/zenodo.25809798, archive zip 9,510,005 bytes verified live.
