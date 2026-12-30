@@ -200,3 +200,8 @@ A11; Groq arm cancelled.
   caveat (tuned on the same 12 evaluation questions).
 - Oracle described as 85% headroom; any oracle mention without pool@100 = 0.345 in same paragraph.
 - Beats/outperforms published or leaderboard; FT is the best model; P8 confirmed; contamination-free (say post-cutoff). (A11 bans, enforced in check_claims.py.)
+
+A4.7 blind classification completed 2026-12-31: exact agreement
+4/25, kappa 0.028; non-identical label sets, no post-hoc mapping,
+does not validate loss categories
+(reports/A4-7-blind-classification.md).

@@ -241,9 +241,12 @@ verdict changes.
    reranker models may have been exposed to its source corpus.
    Abstention is descriptive on 12 absent HOLD + 4 control
    questions (corrected 2026-12-24, see ERRATA.md).
-4. Human blind gap classification (25 cases) is prepared in
-   reports/E5-gap-sheet.md and pending; labels are kept outside
-   the repo. RAGAS was dropped as unreliable, so no judge-based
+4. Human blind gap classification (25 cases) was completed
+   2026-12-31, but exact-label agreement was only 4/25
+   (kappa 0.028), with non-identical label sets and no retrieved
+   context shown; it does not validate the loss categories
+   (reports/A4-7-blind-classification.md). RAGAS was dropped as
+   unreliable, so no judge-based
    quality claim is made. Non-CC-BY evidence text is hash-only
    in this repo (see License), so bearing cannot be recomputed
    for those facts from the repo alone; sealed traces remain.
