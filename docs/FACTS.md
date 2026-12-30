@@ -209,3 +209,5 @@ does not validate loss categories
 A12 fresh blind classification: agreement 9/25, kappa 0.161;
 supplementary, A4.7 unchanged, categories not human-validated
 (reports/A12-fresh-blind-classification.md).
+
+Release v1.0.0-rc published 2026-12-31, Zenodo DOI 10.5281/zenodo.25809798, archive zip 9,510,005 bytes verified live.
