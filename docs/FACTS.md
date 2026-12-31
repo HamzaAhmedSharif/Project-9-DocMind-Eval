@@ -206,4 +206,4 @@ A12 blind classification (2026-12-31): exact-label agreement
 human-validated and remain descriptive
 (reports/A12-blind-classification.md).
 
-Release v1.0.0-rc published 2026-12-31.
+Release v1.0.0-rc published 2026-12-31. Zenodo DOI: 10.5281/zenodo.25831127.

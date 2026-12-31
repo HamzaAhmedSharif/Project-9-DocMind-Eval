@@ -25,7 +25,7 @@ Abstention figures were corrected on 2026-12-24: see [ERRATA.md](ERRATA.md).
 
 **Reproduce:** `pip install pytest ruff`, then `python scripts/reproduce.py --check`
 
-Part of the DocMind series (evaluation chapter). Release v1.0.0-rc.
+Part of the DocMind series (evaluation chapter). Release v1.0.0-rc. Archive DOI: 10.5281/zenodo.25831127.
 
 ## Headline results — HOLD (85 key facts, sealed traces)
 
