@@ -2,7 +2,7 @@
 
 ## DocMind Eval: a pre-registered evaluation of evidence loss in retrieval-augmented generation
 
-**Project 9 in the DocMind series · Release v1.0.0 · Archive DOI: [10.5281/zenodo.25831126](https://doi.org/10.5281/zenodo.25831126)**
+**Project 9 in the DocMind series · Release v1.0.0 · Archive DOI: [10.5281/zenodo.258809797](https://doi.org/10.5281/zenodo.258809797)**
 
 Retrieval can return the answer text without returning it in a form a generator can use. This project measures where evidence is lost: during search, at a chunk boundary, or during generation.
 
@@ -282,7 +282,7 @@ Abstention values were corrected on 2026-12-24 after an incorrect matcher was id
 
 ## Citation and release
 
-Release **v1.0.0** is archived with DOI [10.5281/zenodo.25831126](https://doi.org/10.5281/zenodo.25831126). Citation metadata is provided in [CITATION.cff](CITATION.cff).
+Release **v1.0.0** is archived with DOI [10.5281/zenodo.258809797](https://doi.org/10.5281/zenodo.258809797). Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ## Licence
 
