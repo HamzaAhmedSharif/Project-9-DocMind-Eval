@@ -24,7 +24,7 @@ repository log states them;
 | `evaluation/ADDENDUM-A9-NOISE-A46.md` | 2026-12-25 | Hamza, 2026-12-25, Class C | Any A9 / A4.6 result | Noise audit flips 0/200; determinism gate 14/20 failed twice, A4.6 stopped at gate (`reports/A9-noise-gate.md`) |
 | `evaluation/ADDENDUM-A10-GATE-PROBES.md` | 2026-12-25 | Hamza, 2026-12-25, Class C | Any probe result; head `56890e5` | Probes 11/20 and 10/20 against a 19/20 bar; A4.6 ran under the pre-registered A10.5 fallback, all three arms reported (`reports/A4-6-perpaper.md`) |
 | `evaluation/ADDENDUM-A11-LAST-ANALYSIS.md` | 2026-12-26 | Hamza, 2026-12-26, Class C | Any A11 result | Descriptive recompute of sealed A4.6, no verdict (`reports/A11-last-analysis.md`); experiments frozen after A11 |
-| `evaluation/ADDENDUM-A12-BLIND.md` | 2026-12-31 | Hamza, 2026-12-31 | Any A12 label | Blind classification agreement 9/25, kappa 0.161; categories not human-validated (`reports/A12-blind-classification.md`) |
+| `evaluation/ADDENDUM-A12-BLIND.md` | 2026-12-31 | Hamza, 2026-12-31 | Any A12 label | Blind classification agreement 20/25, kappa 0.738; categories descriptive only, not human-validated (`reports/A12-blind-classification.md`) |
 
 `docs/PREREGISTRATION.md` is a retired draft that never locked;
 it is kept for history and must not be cited. The binding
