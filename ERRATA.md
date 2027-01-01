@@ -1,9 +1,5 @@
 # Errata
 
-## 2027-01-02 — A12 result superseded
-
-The A12 blind-classification result was superseded by 20/25 exact-label agreement and Cohen's kappa 0.738. The conclusion is unchanged: the loss categories are descriptive only, not human-validated, and no headline result depends on them.
-
 ## 2026-12-24 — Abstention numbers corrected (Addendum A7)
 
 The abstention numbers first published in E5, A4.5 and A6.5
