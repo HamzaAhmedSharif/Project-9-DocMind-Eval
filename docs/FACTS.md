@@ -206,4 +206,4 @@ A12 blind classification (2026-12-31): exact-label agreement
 The categories remain descriptive only.
 (reports/A12-blind-classification.md).
 
-Release v1.0.0 published 2027-01-02. Zenodo concept DOI: 10.5281/zenodo.258809797.
+Release v1.0.0 published 2027-01-02. Zenodo version DOI: 10.5281/zenodo.25876721.
