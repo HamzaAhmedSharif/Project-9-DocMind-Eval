@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="sans-serif" fill="#222222" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="512" viewBox="0 0 920 512" font-family="sans-serif" fill="#222222" role="img">
 <title>Question-unit bearing against searchable corpus size</title>
 <desc>R3 bearing falls from 0.6868 at N=1 paper to 0.2159 at N=414; R0 falls from 0.5652 to 0.1060. A6.6 four-seed means track the sealed curve.</desc>
-<rect width="920" height="480" fill="white"/>
+<rect width="920" height="512" fill="white"/>
 <text x="460.0" y="30.0" font-size="16" text-anchor="middle" fill="#222222" font-weight="bold">Bearing falls as the searchable corpus grows (QASPER, descriptive)</text>
 <line x1="80" y1="390.0" x2="860" y2="390.0" stroke="#cccccc"/>
 <text x="72.0" y="394.0" font-size="11" text-anchor="end" fill="#222222">0.00</text>
@@ -84,6 +84,6 @@
 <path d="M 777.3 324.9 L 783.3 330.9 L 777.3 336.9 L 771.3 330.9 Z" fill="white" stroke="#0072B2" stroke-width="2"/>
 <line x1="777.3" y1="281.6" x2="777.3" y2="278.5" stroke="#009E73" stroke-width="1"/>
 <path d="M 777.3 273.6 L 783.3 279.6 L 777.3 285.6 L 771.3 279.6 Z" fill="white" stroke="#009E73" stroke-width="2"/>
-<text x="80.0" y="436.0" font-size="11" text-anchor="start" fill="#222222">Open diamonds: A6.6 mean over seeds 20261212-15 (whisker = min-max), offset right.</text>
-<text x="80.0" y="452.0" font-size="11" text-anchor="start" fill="#222222">Descriptive curve, no verdict and no selection (Addendum A5). HOLD is a separate</text>
-<text x="80.0" y="468.0" font-size="11" text-anchor="start" fill="#222222">24-paper point with a different question style and is not plotted on this curve.</text></svg>
+<text x="80.0" y="468.0" font-size="11" text-anchor="start" fill="#222222">Open diamonds: A6.6 mean over seeds 20261212-15 (whisker = min-max), offset right.</text>
+<text x="80.0" y="484.0" font-size="11" text-anchor="start" fill="#222222">Descriptive curve, no verdict and no selection (Addendum A5). HOLD is a separate</text>
+<text x="80.0" y="500.0" font-size="11" text-anchor="start" fill="#222222">24-paper point with a different question style and is not plotted on this curve.</text></svg>

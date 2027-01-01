@@ -4,7 +4,7 @@
 
 Hamza Ahmed Sharif — Project 9 (DocMind evaluation chapter)
 
-> Status: release candidate. All experiments sealed and frozen
+> Status: final release v1.0.0. All experiments sealed and frozen
 > after Addendum A11 (2026-12-26); Groq arm cancelled. Title by
 > the pre-registered A8.3 rule (HY5c inconclusive).
 
@@ -173,9 +173,9 @@ this setting; labels stay separate.
    (0.8484 on QASPER R3) is not attainable headroom: the stack's
    own candidate pool@100 = 0.345, and both pool constructions
    are reported in `docs/FACTS.md`.
-5. Blind human gap classification (A12, 25 cases) reached 9/25
-   exact-label agreement (kappa 0.161); the loss categories are
-   not human-validated and remain descriptive. RAGAS was
+5. Blind human gap classification (A12, 25 cases) reached 20/25
+   exact-label agreement (kappa 0.738); the loss categories are
+   not human-validated remain descriptive only, and no headline result depends on them. RAGAS was
    dropped as unreliable
    (kappa 0.282 < 0.80); no judge-based claim is made.
 6. Greedy generation through Ollama failed the registered

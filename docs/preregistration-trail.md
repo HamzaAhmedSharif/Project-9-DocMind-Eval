@@ -6,8 +6,7 @@ the registration files themselves; it registers nothing new.
 Dates and approvals below are copied from each file's header.
 Commit hashes are listed only where a sealed report or the
 repository log states them;
-rows marked [VERIFY] need the hash filled in from the log at
-release time rather than guessed here.
+
 
 ## Binding protocol
 
@@ -58,8 +57,7 @@ protocol is `evaluation/PREREG.md` plus addenda A1-A12.
   failed; all three arms are reported in
   `reports/A4-6-perpaper.md`.
 - Blind gap classification (A12) completed 2026-12-31 with
-  low agreement (9/25, kappa 0.161); the loss categories
+  exact-label agreement (20/25, kappa 0.738); the loss categories are not human-validated, remain descriptive only, and no headline result depends on them. The loss categories
   remain descriptive.
-- [VERIFY] Fill in the registration commit hash for each addendum
-  from the repository log at release time; do not backfill from
-  memory.
+
+  

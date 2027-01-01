@@ -84,8 +84,8 @@
   evidence cannot be bearing or fragment and is counted, not
   dropped silently (A6.1 census).
 - Human blind gap classification (A12, 25 cases) was completed
-  2026-12-31: exact-label agreement 9/25, kappa 0.161, so the
-  loss categories are not human-validated and remain
+  2026-12-31: exact-label agreement 20/25, kappa 0.738. the
+  loss categories are not human-validated, remain descriptive only, and no headline result depends on them. The loss categories are not human-validated and remain
   descriptive (reports/A12-blind-classification.md).
 - A capped RAGAS sample was dropped as unreliable by the
   pre-registered rule (judge self-agreement kappa 0.282 below

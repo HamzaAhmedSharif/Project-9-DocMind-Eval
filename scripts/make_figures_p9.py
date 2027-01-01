@@ -162,7 +162,7 @@ SCALE_A66 = [
 
 
 def scale_figure():
-    width, height = 920, 480
+    width, height = 920, 512
     left, top, plot_w, plot_h = 80, 60, 780, 330
     parts = svg_open(
         width,

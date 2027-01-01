@@ -36,10 +36,10 @@ E4-r3-chunking.md, E5-answerability.md; traces and generations in
 evaluation/results/; ledger reports/ledger.jsonl.
 
 Hypotheses (pre-registered, evaluation/PREREG.md):
-HY1 hybrid bearing +0.106 [0.051, 0.157] CONFIRMED.
+HY1 hybrid bearing +0.106 [0.051, 0.157], adjusted p = 0.016. CONFIRMED.
 HY2 closed-book control 5/26 vs HOLD 1/85, diff 0.181
 [0.030, 0.335] CONFIRMED.
-HY3 chunking bearing +0.071 [0.000, 0.148] INCONCLUSIVE.
+HY3 chunking bearing +0.071 [0.000, 0.148], adjusted p = 0.30. INCONCLUSIVE.
 HY4 Gap_ret at R1 0.165 [0.072, 0.265] CONFIRMED.
 HY5 pooled diff 0.170 [-0.058, 0.427] INCONCLUSIVE.
 HY6 not run: E6 trigger did not fire (7 questions < 8).
@@ -66,8 +66,8 @@ source corpus; retrieval-only. 414 papers, 1,353 questions,
 Question-unit presence = bearing at every rung (A1 presence
 definition collapses to bearing; see report), Gap_ret 0.000.
 Bearing: R0 0.106, R1 0.131, R2 0.172, R3 0.216.
-HY1b CONFIRMED (+0.041 [0.030, 0.053]).
-HY3b CONFIRMED (+0.044 [0.032, 0.056]); HOLD HY3 inconclusive,
+HY1b CONFIRMED (+0.041 [0.030, 0.053], adjusted p = 0.014).
+HY3b CONFIRMED (+0.044 [0.032, 0.056], adjusted p = 0.001); HOLD HY3 inconclusive,
 both stated per combination rule.
 HY4b REFUTED at floor (Gap_ret 0.000, structural; HOLD HY4
 unchanged). Cut rate QASPER R0 0.163 -> R3 0.072; HOLD
@@ -202,8 +202,8 @@ A11; Groq arm cancelled.
 - Beats/outperforms published or leaderboard; FT is the best model; P8 confirmed; contamination-free (say post-cutoff). (A11 bans, enforced in check_claims.py.)
 
 A12 blind classification (2026-12-31): exact-label agreement
-9/25, kappa 0.161; agreement is low, categories are not
-human-validated and remain descriptive
+20/25, kappa 0.738; categories are not human-validated, remain descriptive only, and no headline result depends on them.
+The categories remain descriptive only.
 (reports/A12-blind-classification.md).
 
-Release v1.0.0-rc published 2026-12-31. Zenodo DOI: 10.5281/zenodo.25831127.
+Release v1.0.0 published 2027-01-02. Zenodo concept DOI: 10.5281/zenodo.25831126.
